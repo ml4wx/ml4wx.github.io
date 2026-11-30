@@ -5,10 +5,11 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/hybrid-parameterization/)
 
-423 papers (30 ⭐). Newest first.
+424 papers (30 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-24 | [Development of a Transformer‐based cloud‐fraction parametrization scheme for the Korean Integrated Model](https://doi.org/10.1002/qj.70365)<br><sub>Hyeon-Ju Jeon, Rae‐Seol Park, Gil Lee et al. · Quarterly Journal of the Royal Meteorological Society</sub> |  |  |
 | 2026-10-19 | [From Physics-Based Parameterization to Data-Driven Emulation of Planetary Boundary Layer Turbulence in BAM- 1D](https://doi.org/10.21203/rs.3.rs-10620663/v1)<br><sub>Antonio Vicente Pereira Neto, Enver Manuel Amador, Ramirez Gutierrez et al. · Research Square</sub> |  |  |
 | 2026-10-19 | [Physics-anchored residual quantum neural networks for cloud-cover parameterization](https://arxiv.org/abs/2610.26279)<br><sub>Zhuo Wang, Ce Yu, Bin Yang</sub> |  |  |
 | 2026-10-14 | ⭐ [Improved Precipitation Variability in the Community Atmosphere Model through Implementation of a Neural-Network Deep Convection Scheme](https://arxiv.org/abs/2610.20405)<br><sub>Xavier J. Levine, Griffin Mooers, Judith Berner et al.</sub> | Columbia University (LEAP, Lamont-Doherty), Google Research, Massachusetts Institute of Technology (MIT), NSF NCAR / UCAR, University of Cambridge (Aardvark) |  |
@@ -435,6 +436,8 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 ## Also relevant
 
+- [MPC-Net: A Physics-Coupled Deep Learning Framework for Boundary Layer Parameterization Correction in Radiation Fog](https://doi.org/10.1109/tpami.2026.3756982) (2026)
+- [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866) (2026)
 - [Physics-informed and data-efficient machine learning for storm surge forecasting during typhoons](https://doi.org/10.1126/sciadv.aeh5673) (2026)
 - [The calibration deficit: a challenge for Earth system simulation and emulation](https://doi.org/10.5194/egusphere-2026-6437) (2026)
 - [Rescene-ESM: an Earth system model built around a frozen AI weather model](https://arxiv.org/abs/2611.11066) (2026)

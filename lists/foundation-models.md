@@ -5,10 +5,12 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/foundation-models/)
 
-51 papers (5 ⭐). Newest first.
+53 papers (5 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-27 | [Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review](https://doi.org/10.1038/s41612-026-01595-2)<br><sub>Abdellah Ben Yahia, Iman Kadir, El Fadil El Harrak et al. · npj Climate and Atmospheric Science</sub> |  |  |
+| 2026-11-20 | [Adapting AI Weather Foundation Models to a Changing Climate](https://arxiv.org/abs/2611.27605)<br><sub>Xinlei Xiong, Wenbo Hu, Shuxun Zhou et al.</sub> | Huawei (Huawei Cloud) |  |
 | 2026-10-15 | [Atmospheric Chemistry-Climate Modeling with an AI Foundation Model](https://arxiv.org/abs/2610.22555)<br><sub>James Weber, Makoto Kelp</sub> | University of Reading |  |
 | 2026-10-10 | [Spatio-temporal graph foundation models for earth system intelligence: an end-to-end, continual, and multimodal learning framework](https://doi.org/10.1007/s12145-026-02264-x)<br><sub>Mohit Sheode, Saurabh Kumar Anuragi, D. Kishan · Earth Science Informatics</sub> |  |  |
 | 2026-09-24 | [LoRA Adaptation Strength in Aurora-WRF: Trade-offs in Regional Heavy-Rainfall Forecasting](https://arxiv.org/abs/2610.03747)<br><sub>Boyan Liu, Xiaoyuan Zhang</sub> |  |  |
@@ -63,6 +65,8 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 ## Also relevant
 
+- [Artificial intelligence and machine learning for short-to-medium range weather prediction](https://doi.org/10.1038/s43017-026-00849-0) (2026)
+- [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296) (2026)
 - [Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model](https://arxiv.org/abs/2611.24020) (2026)
 - [Machine learning weather prediction at the operational threshold: architectures, data, evaluation, and the observation-interface frontier](https://doi.org/10.5281/zenodo.23788895) (2026)
 - [Generative modelling for multivariate spatio-temporal downscaling of monthly climate fields](https://arxiv.org/abs/2610.19885) (2026)

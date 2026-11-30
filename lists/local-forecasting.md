@@ -5,10 +5,11 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/local-forecasting/)
 
-1160 papers (0 ⭐). Newest first.
+1161 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-24 | [WEATHER FORECASTING USING A ONE-DIMENSIONAL CONVOLUTIONAL NEURAL NETWORK WITH ATTENTION-BASED GATED RECURRENT UNIT AND ADAPTIVE WILD HORSE ALGORITHM OPTIMIZATION](https://doi.org/10.47163/agrociencia.v61i1.3688)<br><sub>Sreedevi Balasubramanian, Senduru Srinivasulu, Chitra Devarajulu et al. · Agrociencia</sub> |  |  |
 | 2026-11-20 | [Optimized Deep Learning Ensembles for Urban Air Temperature Forecasting Using SLSQP](https://doi.org/10.1007/s42979-026-05441-3)<br><sub>Aditya Kumar, Ravi Patel, Niharika Koch et al. · SN Computer Science</sub> |  |  |
 | 2026-11-19 | [Explainable Machine Learning for Rare Fog Prediction at Ivato Airport](https://doi.org/10.5281/zenodo.24362147)<br><sub>Valisoa Nantenaina Iangotiana Andriafalimanana · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-11-18 | [DTCN-RevIN: A Densely Temporal Causal Network with reversible instance normalization for enhanced weather forecasting via multi-scale feature integration](https://doi.org/10.1371/journal.pone.0362741)<br><sub>Xixiang Yin, Sheng Shu, Minglei Yuan · PLoS ONE</sub> |  |  |
@@ -1172,6 +1173,8 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 ## Also relevant
 
+- [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680) (2026)
+- [Wind-conditioned short-lead typhoon rainfall forecasting at inland-plain and coastal sites in northeastern Taiwan](https://doi.org/10.1016/j.ejrh.2026.104248) (2026)
 - [Observation-Free Representation Learning for Aerodrome Forecasting: The STATTCast and STATTTAF Pipeline](https://doi.org/10.22541/essoar.15012534/v1) (2026)
 - [Evaluation of machine-learning and deep-learning SPEI drought forecasts against persistence across timescales and lead times in Bangladesh](https://arxiv.org/abs/2611.25075) (2026)
 - [Multi-scale assessment of wavelet-guided deep learning for reference evapotranspiration forecasting to support vineyard water management](https://doi.org/10.1016/j.agwat.2026.110892) (2026)

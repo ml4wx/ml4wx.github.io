@@ -5,10 +5,15 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-emulation/)
 
-247 papers (14 ⭐). Newest first.
+252 papers (15 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-26 | [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052)<br><sub>Verena Kain, Niklas Schwind, Annika Högner et al.</sub> | ETH Zurich |  |
+| 2026-11-25 | [Emulator‐Expanded Projections Reveal Structure in Antarctic Sea Level Uncertainty](https://doi.org/10.1029/2026gl123774)<br><sub>Peter Van Katwyk, Baylor Fox‐Kemper, Sophie Nowicki et al. · Geophysical Research Letters</sub> |  |  |
+| 2026-11-25 | [Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections](https://arxiv.org/abs/2611.35198)<br><sub>Shahine Bouabid, Pedram Hassanzadeh, Raffaele Ferrari</sub> | Massachusetts Institute of Technology (MIT), University of Chicago |  |
+| 2026-11-23 | [World Models Are the Right Foundation for Simulating Mars Terraforming](https://arxiv.org/abs/2611.29856)<br><sub>Sameera S Kashyap, Akshitha Nagaraj, Razvan Marinescu</sub> | Google DeepMind, NVIDIA, ECMWF, NASA |  |
+| 2026-11-20 | ⭐ [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315)<br><sub>Jeremy McGibbon, Troy Arcomano, Spencer K. Clark et al.</sub> | Allen Institute for AI (Ai2, ACE) |  |
 | 2026-11-16 | ⭐ [FASTMIP-CMIP7: A Coordinated Multi-Emulator Ensemble for Rapid, Spatially Resolved Climate Projections under CMIP7 Scenarios](https://doi.org/10.5194/egusphere-2026-6328)<br><sub>Sarah Schöngart, Marit Sandstad, Christopher B. Womack et al.</sub> | Met Office, ETH Zurich, Massachusetts Institute of Technology (MIT), University of Washington |  |
 | 2026-11-09 | [The calibration deficit: a challenge for Earth system simulation and emulation](https://doi.org/10.5194/egusphere-2026-6437)<br><sub>Peter M. Cox, Dale R. Durran, Veronika Eyring et al.</sub> | California Institute of Technology (Caltech), University of Washington |  |
 | 2026-11-08 | ⭐ [Rescene-ESM: an Earth system model built around a frozen AI weather model](https://arxiv.org/abs/2611.11066)<br><sub>Minjong Cheon, Kaoru Kakinuma</sub> | NVIDIA |  |

@@ -5,12 +5,17 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/downscaling/)
 
-843 papers (7 ⭐). Newest first.
+848 papers (7 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-27 | [Physically guided air temperature downscaling via causally informed spatial feature transformation](https://doi.org/10.6084/m9.figshare.35141888)<br><sub>Xiang Zhang, Jinxin Wu, Dunyue Cui et al. · GIScience & Remote Sensing</sub> | China Meteorological Administration (CMA) |  |
+| 2026-11-25 | [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1)<br><sub>A. Valencia, T. Fenske, B. Kirtman et al. · Artificial Intelligence for the Earth Systems</sub> |  |  |
+| 2026-11-24 | [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092)<br><sub>Alejandro Hermoso, Philipp Hess, Lucas Ferreira Correa et al.</sub> | Technical University of Munich (TUM) |  |
+| 2026-11-23 | [MUNDO: a multiresolution generative framework for temporal downscaling](https://arxiv.org/abs/2611.30868)<br><sub>Aymeric Delefosse, Manon Tavernier, Julie Keisler et al.</sub> | Inria |  |
 | 2026-11-20 | [Multivariate deep-learning based regional climate model emulators and the impact of temporal awareness](https://doi.org/10.1175/aies-d-26-0008.1)<br><sub>Christina Carty, Antoine Doury, Julien Boé · Artificial Intelligence for the Earth Systems</sub> | Météo-France (incl. CNRM) |  |
 | 2026-11-20 | [Urbanization Doubles Future Compound Heatwave Risk in the Yangtze River Delta Urban Agglomeration Based on a Machine Learning‐Statistical Hybrid Framework](https://doi.org/10.1029/2026gl123497)<br><sub>Sisi Chen, Peng Ji, Shanshui Yuan et al. · Geophysical Research Letters</sub> | Nanjing University of Information Science & Technology (NUIST), University of California, Los Angeles (UCLA) |  |
+| 2026-11-20 | [Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling](https://arxiv.org/abs/2611.27641)<br><sub>Luca Glawion, Julius Polz, Harald Kunstmann et al.</sub> | Karlsruhe Institute of Technology (KIT) |  |
 | 2026-11-16 | [A physically constrained framework for reconstructing high-resolution solar irradiance from accumulated radiation in machine-learning weather forecasts](https://doi.org/10.5194/egusphere-2026-6594)<br><sub>Zekai Dai, Man Wang, Yongwei Wang et al.</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
 | 2026-11-11 | [Deep-learning downscaling of CMIP6 heatwave projections for Greece and comparison with a regional climate model](https://doi.org/10.5194/egusphere-2026-6743)<br><sub>Georgios Fragkoulidis, Giorgos Kyros, Petros Kyriakou et al.</sub> |  |  |
 | 2026-11-11 | [Joint near-surface wind downscaling and hub-height estimation for wind power projections](https://doi.org/10.1186/s40537-026-01569-4)<br><sub>Antigoni Moira, Stelios Karozis, Effrosyni Karakitsou et al. · Journal Of Big Data</sub> |  |  |
@@ -855,6 +860,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 ## Also relevant
 
+- [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)
 - [Projected changes in precipitation and temperature over the KKSD river basin using a machine-learning-based selective CMIP6 multimodel ensemble](https://doi.org/10.2166/wcc.2026.649) (2026)
 - [Mapping microclimatic spring frost risk through high-resolution spatial modeling in STYRIAN fruit- and winegrowing regions](https://doi.org/10.1016/j.cliser.2026.100757) (2026)
@@ -895,7 +901,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 - [From Drops to Grid: Noise-Aware Spatio-Temporal Neural Process for Rainfall Estimation](https://arxiv.org/abs/2605.05912) (2026)
 - [Bayesian Rain Field Reconstruction using Commercial Microwave Links and Diffusion Model Priors](https://arxiv.org/abs/2605.05520) (2026)
 - [A 3-km high-resolution daily temperature dataset over the Tibetan Plateau (1993–2023) based on artificial intelligence downscaling and station calibration](https://doi.org/10.1016/j.atmosres.2026.109100) (2026)
-- [A Differentiable Framework for Global Circulation Model Precipitation Bias Correction](https://arxiv.org/abs/2604.23045) (2026)
+- [A Differentiable Framework for Global Circulation Model Precipitation Bias Correction](https://doi.org/10.5194/gmd-19-11225-2026) (2026)
 - [Identification and correction of snow depth bias in ERA5 datasets over Central Europe using machine learning](https://doi.org/10.5194/tc-20-2295-2026) (2026)
 - [Evaluating statistical and machine learning bias-correction methods for CMIP6 rainfall projections in a tropical megacity](https://doi.org/10.1007/s00704-026-06223-w) (2026)
 - [A visual analytics approach to exploring regional physical processes reflected in generative climate downscaling models](https://doi.org/10.1177/14738716261434910) (2026)

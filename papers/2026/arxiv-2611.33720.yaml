@@ -1,0 +1,55 @@
+id: arxiv-2611.33720
+title: 'BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed
+  Stochastic Interpolants'
+authors:
+- Aditya Sai Pranith Ayapilla
+- Yuki Yasuda
+- Ryo Onishi
+date: '2026-11-25'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.33720'
+  openalex: W7240064484
+links:
+  paper: https://arxiv.org/abs/2611.33720
+  pdf: https://arxiv.org/pdf/2611.33720
+orgs:
+- ecmwf
+- jma
+topic: data-assimilation
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+data:
+- other
+status: research
+summary: BridgeSRDA uses stochastic interpolants to create ensemble high-resolution analyses for quasi-geostrophic
+  flow, cutting error 32.5% versus deterministic SRDA.
+abstract: 'High-resolution ensemble data assimilation is computationally demanding because it requires
+  repeated forecasts and updates of many flow states. We introduce BridgeSRDA, a probabilistic super-resolution
+  data assimilation framework that combines low-resolution numerical forecasts with sparse, noisy observations
+  to generate high-resolution analysis windows. A neural network learns forecast-informed stochastic transport,
+  which is sampled to produce an ensemble of reconstructions. Each current analysis initializes the next
+  low-resolution forecast, while the same window provides retrospective reconstructions and short-range
+  nowcasts. We evaluate BridgeSRDA over ten independently initialized trajectories of a three-dimensional
+  quasi-geostrophic flow in a narrow-jet regime different from training. At the training observation spacing,
+  BridgeSRDA approaches the mean and structural reconstruction accuracy of a high-resolution local ensemble
+  transform Kalman filter and reduces the mean absolute error ratio by approximately 32.5% relative to
+  deterministic four-dimensional SRDA. With 30 ensemble members, BridgeSRDA requires approximately 17
+  s per analysis, compared with 31 s for the filter under the recorded conditions. Ten members reduce
+  the cost to approximately 6.6 s with little change in mean accuracy, though fine-scale accuracy and
+  interval coverage are affected. BridgeSRDA achieves a competitive continuous ranked probability score,
+  but its ensembles are underdispersed: nominal 90% intervals contain approximately 62% of reference values.
+  Boundary spread artifacts and reduced skill under sparser observations also warrant attention. These
+  results demonstrate the potential of forecast-informed stochastic transport for probabilistic data assimilation,
+  while highlighting the need to improve uncertainty calibration and robustness to changing observation
+  networks.'
+significance: 4
+cited_by: 0
+score: 51
+highlight: false
+added: '2026-11-30'
+source: weekly

@@ -5,11 +5,13 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-850 papers (1 ⭐). Newest first.
+852 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
-| 2026-11-20 | [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2)<br><sub>Lei Jin, Yixiong Lu, Jianping Tang et al. · Environmental Research Letters</sub> | Tsinghua University (NowcastNet), Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
+| 2026-11-26 | [Short-term PV power forecasting using numerical weather prediction data](https://doi.org/10.1016/j.ecmx.2026.102495)<br><sub>Jakub Hampejs, Martin Kozelka, Jan Štěrba et al. · Energy Conversion and Management X</sub> |  |  |
+| 2026-11-23 | [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](https://arxiv.org/abs/2611.30198)<br><sub>Parastoo Farajpoor, Mohammadreza Narimani</sub> |  |  |
+| 2026-11-20 | [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2)<br><sub>Lei Jin, Yixiong Lu, Jianping Tang et al. · Environmental Research Letters</sub> | China Meteorological Administration (CMA), Nanjing University of Information Science & Technology (NUIST), Tsinghua University (NowcastNet) |  |
 | 2026-11-20 | [Predictability of solar irradiance declines with forecast horizon and limits hourly forecasting yet preserves monthly scale photovoltaic energy estimates for industrial rooftop planning in Bangladesh](https://doi.org/10.1007/s43937-026-00222-8)<br><sub>Rakib Ahammed Diptho, Pial Ghosh, Sarnali Basak · Discover Energy</sub> |  |  |
 | 2026-11-20 | [A data-driven machine learning approach to typhoon evacuation decision-making and system reliability evaluation of stochastic evacuation networks](https://doi.org/10.1007/s10479-026-07484-4)<br><sub>Ding‐Hsiang Huang, Kai-Hsiang Huang, Yi‐Kuei Lin · Annals of Operations Research</sub> |  |  |
 | 2026-11-19 | [Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment](https://arxiv.org/abs/2611.25894)<br><sub>Nuzhat Khan, Muhammad Paend Bakht, Ab Al-Hadi Ab Rahman et al.</sub> | ECMWF, NASA |  |
@@ -862,6 +864,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 ## Also relevant
 
+- [Post-processing solar irradiance forecasts using deep learning with gridded numerical weather prediction inputs](https://doi.org/10.1016/j.adapen.2026.100325) (2026)
 - [A physically constrained framework for reconstructing high-resolution solar irradiance from accumulated radiation in machine-learning weather forecasts](https://doi.org/10.5194/egusphere-2026-6594) (2026)
 - [Joint near-surface wind downscaling and hub-height estimation for wind power projections](https://doi.org/10.1186/s40537-026-01569-4) (2026)
 - [A Digital Twin Framework Integrating Multiscale Signal Decomposition and Hybrid Deep Learning for Intelligent Water Storage Control on Remote Islands](https://doi.org/10.3390/su182111291) (2026)

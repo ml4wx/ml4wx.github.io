@@ -1,0 +1,54 @@
+id: doi-10.1038-s41612-026-01591-6
+title: 'UniCast: a universal model for multi-lead-time and modality-specific predictions'
+authors:
+- Jiaqi Zheng
+- Qing Hua Ling
+- Yerong Feng
+date: '2026-11-27'
+year: 2026
+venue: npj Climate and Atmospheric Science
+venue_type: journal
+ids:
+  doi: 10.1038/s41612-026-01591-6
+  openalex: W7213361459
+links:
+  paper: https://doi.org/10.1038/s41612-026-01591-6
+  pdf: https://www.nature.com/articles/s41612-026-01591-6_reference.pdf
+  code: https://github.com/Yumenomae/UniCast
+topic: global-medium-range
+topics:
+- nowcasting
+type: model
+method:
+- transformer
+timescale:
+- short
+spatial:
+- global
+status: research
+summary: UniCast uses semi-autoregressive lead times so one model delivers hourly precipitation and 6-hourly
+  upper-air forecasts, beating retrained DLWP baselines.
+abstract: 'Existing Deep Learning Weather Prediction (DLWP) models typically rely on fixed-lead-time (e.g.,
+  6-h) autoregression, creating a temporal conflict: precipitation demands rapid updates to provide timely
+  warning, while upper-air variables require longer lead times to reduce accumulation of autoregressive
+  errors. Such a conflict leads to separate, resource-intensive models for the two modalities, ignoring
+  the naturally coupled atmospheric state. To address this issue, we propose UniCast, a universal model
+  that delivers multi-lead-time and modality-specific predictions. Based on a semi-autoregressive strategy,
+  UniCast predicts weather variables autoregressively at different lead times (e.g., 1 h or 6 h), simultaneously
+  satisfying the high-frequency requirement of precipitation predictions and the long-lead-time requirement
+  of upper-air predictions. To guarantee high accuracies across the two modalities, UniCast tailors model
+  training tasks to their specific challenges. For upper-air predictions, UniCast employs a large, backbone
+  generalist that integrates advanced spatial and temporal operators, Window Multi-head Self-attention
+  (W-MSA) and adaptive Layer Normalization (adaLN), to capture local atmospheric processes within the
+  semi-autoregressive strategy; for precipitation predictions, UniCast introduces a small, pluggable specialist
+  that utilizes the Adjusted Cosine Similarity Loss (ACSL) to improve spatial structure and a water-vapor-related
+  constraint to encourage physical consistency. Via jointly handling the two modalities, UniCast fully
+  leverages atmospheric correlations while reducing computational overhead. Experimental results demonstrate
+  that UniCast outperforms mainstream DLWP baselines retrained on the same training set on both precipitation
+  and upper-air forecasting. The code is available in https://github.com/Yumenomae/UniCast .'
+significance: 4
+cited_by: 0
+score: 26
+highlight: false
+added: '2026-11-30'
+source: weekly

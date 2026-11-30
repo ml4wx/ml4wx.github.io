@@ -8,7 +8,7 @@ updated every week from arXiv, journals and lab blogs.
 
 | Papers | ⭐ Highlights | Topics | Last update |
 |---:|---:|---:|---|
-| 10086 | 197 | 20 | 2026-11-23 |
+| 10124 | 200 | 20 | 2026-11-30 |
 
 ## Topics
 
@@ -16,29 +16,29 @@ updated every week from arXiv, journals and lab blogs.
 
 | Topic | Papers | ⭐ |
 |---|---:|---:|
-| [Nowcasting](lists/nowcasting.md) | 844 | 8 |
-| [Global medium-range NWP](lists/global-medium-range.md) | 314 | 21 |
+| [Nowcasting](lists/nowcasting.md) | 849 | 8 |
+| [Global medium-range NWP](lists/global-medium-range.md) | 316 | 22 |
 | [Probabilistic & ensemble forecasting](lists/probabilistic-ensembles.md) | 109 | 19 |
-| [Regional & km-scale models](lists/regional-km-scale.md) | 89 | 7 |
-| [Local & station forecasting](lists/local-forecasting.md) | 1160 | 0 |
-| [Sub-seasonal to seasonal](lists/s2s-seasonal.md) | 523 | 19 |
-| [Climate emulation](lists/climate-emulation.md) | 247 | 14 |
+| [Regional & km-scale models](lists/regional-km-scale.md) | 90 | 7 |
+| [Local & station forecasting](lists/local-forecasting.md) | 1161 | 0 |
+| [Sub-seasonal to seasonal](lists/s2s-seasonal.md) | 524 | 19 |
+| [Climate emulation](lists/climate-emulation.md) | 252 | 15 |
 
 **Modelling chain**
 
 | Topic | Papers | ⭐ |
 |---|---:|---:|
-| [Hybrid physics-ML & parameterization](lists/hybrid-parameterization.md) | 423 | 30 |
-| [Data assimilation](lists/data-assimilation.md) | 260 | 23 |
-| [Downscaling & super-resolution](lists/downscaling.md) | 843 | 7 |
-| [Post-processing & calibration](lists/post-processing.md) | 690 | 3 |
-| [Foundation models](lists/foundation-models.md) | 51 | 5 |
+| [Hybrid physics-ML & parameterization](lists/hybrid-parameterization.md) | 424 | 30 |
+| [Data assimilation](lists/data-assimilation.md) | 261 | 23 |
+| [Downscaling & super-resolution](lists/downscaling.md) | 848 | 7 |
+| [Post-processing & calibration](lists/post-processing.md) | 693 | 3 |
+| [Foundation models](lists/foundation-models.md) | 53 | 5 |
 
 **Hazards & observations**
 
 | Topic | Papers | ⭐ |
 |---|---:|---:|
-| [Extremes & hazards](lists/extremes-hazards.md) | 1380 | 11 |
+| [Extremes & hazards](lists/extremes-hazards.md) | 1386 | 11 |
 | [Observations & remote sensing](lists/observations-remote-sensing.md) | 1150 | 2 |
 
 **Science & cross-cutting**
@@ -46,20 +46,23 @@ updated every week from arXiv, journals and lab blogs.
 | Topic | Papers | ⭐ |
 |---|---:|---:|
 | [Climate analysis & attribution](lists/climate-analysis-attribution.md) | 575 | 4 |
-| [Explainability, uncertainty & physics](lists/xai-uq-physics.md) | 197 | 4 |
+| [Explainability, uncertainty & physics](lists/xai-uq-physics.md) | 199 | 4 |
 | [Benchmarks, datasets & evaluation](lists/benchmarks-data-eval.md) | 200 | 14 |
-| [Software, scaling & compression](lists/infra-software.md) | 88 | 5 |
-| [Applications & impacts](lists/applications-impacts.md) | 850 | 1 |
+| [Software, scaling & compression](lists/infra-software.md) | 89 | 6 |
+| [Applications & impacts](lists/applications-impacts.md) | 852 | 1 |
 | [LLMs & agents](lists/llms-agents.md) | 93 | 0 |
 
 Coming later: Ocean & sea ice, Hydrology & floods, Atmospheric composition & air quality.
-Papers for these topics are collected in [`parked/`](parked/) (3407 so far) and will be
+Papers for these topics are collected in [`parked/`](parked/) (3422 so far) and will be
 classified when the topics are switched on.
 
 ## Latest highlights
 
 | Date | Paper | From |
 |---|---|---|
+| 2026-11-25 | [Artificial intelligence and machine learning for short-to-medium range weather prediction](https://doi.org/10.1038/s43017-026-00849-0) | NVIDIA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), NSF NCAR / UCAR, Colorado State University (incl. CIRA), University of Oklahoma (AI2ES), Brightband |
+| 2026-11-23 | [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866) | NSF NCAR / UCAR |
+| 2026-11-20 | [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315) | Allen Institute for AI (Ai2, ACE) |
 | 2026-11-18 | [Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model](https://arxiv.org/abs/2611.24020) | NVIDIA, ECMWF, University of Washington |
 | 2026-11-16 | [FASTMIP-CMIP7: A Coordinated Multi-Emulator Ensemble for Rapid, Spatially Resolved Climate Projections under CMIP7 Scenarios](https://doi.org/10.5194/egusphere-2026-6328) | Met Office, ETH Zurich, Massachusetts Institute of Technology (MIT), University of Washington |
 | 2026-11-15 | [GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors](https://arxiv.org/abs/2611.19978) | NASA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Colorado State University (incl. CIRA) |
@@ -69,9 +72,6 @@ classified when the topics are switched on.
 | 2026-11-08 | [Rescene-ESM: an Earth system model built around a frozen AI weather model](https://arxiv.org/abs/2611.11066) | NVIDIA |
 | 2026-11-06 | [Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost](https://arxiv.org/abs/2611.09573) | Google DeepMind, NVIDIA, Microsoft Research (AI for Science), ECMWF, Met Office, MeteoSwiss, The Alan Turing Institute |
 | 2026-11-01 | [Sonny-ENS: demystifying machine-learning ensemble weather forecasting](https://arxiv.org/abs/2611.01614) | ECMWF |
-| 2026-10-28 | [Skillful and realistic precipitation forecasting with reinforced diffusion](https://arxiv.org/abs/2610.38775) | ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Met Office, ETH Zurich, Colorado State University (incl. CIRA) |
-| 2026-10-26 | [FASST: A Compact Stateless Atmosphere Model for Long-Term Ocean Coupling](https://arxiv.org/abs/2610.36297) | NVIDIA |
-| 2026-10-26 | [Towards operational data-driven regional weather forecasting: extreme-event skill and near-real-time verification with HRRRCast](https://arxiv.org/abs/2610.36186) | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Colorado State University (incl. CIRA) |
 
 ## Resources
 

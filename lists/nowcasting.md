@@ -5,10 +5,15 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/nowcasting/)
 
-844 papers (8 ⭐). Newest first.
+849 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-27 | [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107)<br><sub>Junzhe Ren, Qi Liu, Weiwei Wang et al. · Remote Sensing</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
+| 2026-11-26 | [Short-Term Lightning Forecasting with Multi-Source Data Fusion: A Comparative Study of Graph Neural Networks](https://doi.org/10.3390/rs18234073)<br><sub>Lu Zhang, Jiping Guan, Zeming Zhou et al. · Remote Sensing</sub> |  |  |
+| 2026-11-25 | [C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting over Northwest China](https://doi.org/10.3390/rs18234062)<br><sub>Dong Wei, Qiaoyi Lv, Hongfei Xie et al. · Remote Sensing</sub> |  |  |
+| 2026-11-25 | [AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting](https://arxiv.org/abs/2611.34101)<br><sub>Demin Yu, Kenghong Lin, Xutao Li</sub> |  |  |
+| 2026-11-23 | [Wind-conditioned short-lead typhoon rainfall forecasting at inland-plain and coastal sites in northeastern Taiwan](https://doi.org/10.1016/j.ejrh.2026.104248)<br><sub>Chih‐Chiang Wei · Journal of Hydrology Regional Studies</sub> |  |  |
 | 2026-11-16 | [HM-SimVP: Hyperedge Interaction and Intensity Refinement for Heavy Precipitation Nowcasting](https://doi.org/10.3390/atmos17111129)<br><sub>Yongjie Ma, Xuan Liu, Bingjian Lu et al. · Atmosphere</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-11-16 | [ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting](https://arxiv.org/abs/2611.20815)<br><sub>Xudong Ling, Wenjie Luo, Chaorong Li et al.</sub> |  |  |
 | 2026-11-11 | [Physics-constrained transformer for medium-to-low altitude wind speed and precipitation short-range forecasting](https://doi.org/10.1016/j.engappai.2026.116680)<br><sub>Wenwei Zhang, Shu Chen, Chao Wang et al. · Engineering Applications of Artificial Intelligence</sub> |  |  |
@@ -83,7 +88,7 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 | 2026-06-29 | [Deep Learning for Precipitation Nowcasting](https://doi.org/10.54691/b8ex5b27)<br><sub>Yifan Tao · Scientific Journal of Intelligent Systems Research</sub> |  |  |
 | 2026-06-29 | [RainODE: Continuous-Time Precipitation Forecasting with Latent Neural ODEs](https://arxiv.org/abs/2606.29855)<br><sub>Yeeun Seong, Doyi Kim, Minseok Seo et al.</sub> |  | [code](https://github.com/SeongYE/RainODE) |
 | 2026-06-23 | [Meteosat third generation (MTG) cloud mask for high-resolution cloud cover nowcasting with artificial intelligence](https://doi.org/10.1088/2515-7620/ae8153)<br><sub>Décio Alves · Environmental Research Communications</sub> |  |  |
-| 2026-06-16 | [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://arxiv.org/abs/2606.18436)<br><sub>Ophélia Miralles, Máté Mile, Christoffer Artturi et al.</sub> | MET Norway (Norwegian Meteorological Institute) |  |
+| 2026-06-16 | [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://doi.org/10.1127/metz/202615)<br><sub>Ophélia Miralles, Máté Mile, Christoffer Artturi et al. · Meteorologische Zeitschrift</sub> | MET Norway (Norwegian Meteorological Institute) |  |
 | 2026-06-15 | [Lightning nowcasting using an interpretable deep learning model in the southwestern region, China](https://doi.org/10.1007/s40808-026-02834-4)<br><sub>Dan Xie, Fei Luo, Ziyu Zhang · Modeling Earth Systems and Environment</sub> |  |  |
 | 2026-06-15 | [When the Past Matters: FlashBack Memory for Precipitation Nowcasting](https://arxiv.org/abs/2606.16342)<br><sub>Yuhao Du, Boxiao Huang, Chengrong Wu et al.</sub> |  |  |
 | 2026-06-11 | [Synergistic Fusion of GNSS-PWV and Radar for Precipitation Nowcasting: An AI-Empowered Spatio-Temporal Attention Network](https://doi.org/10.3390/rs18121929)<br><sub>Sun Jing, Yi You, 区梅芳 et al. · Remote Sensing</sub> |  |  |
@@ -856,6 +861,7 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 ## Also relevant
 
+- [UniCast: a universal model for multi-lead-time and modality-specific predictions](https://doi.org/10.1038/s41612-026-01591-6) (2026)
 - [CorrectCast: Selective Multimodal Context for Scale-Aware Residual Correction in Precipitation Nowcasting](https://arxiv.org/abs/2611.22178) (2026)
 - [Probabilistic high-temporal resolution surface wind nowcasting with deep learning models](https://doi.org/10.1175/aies-d-26-0063.1) (2026)
 - [Evaluation of a Multi-Link Machine Learning Approach for Rainfall Detection Using Satellite Microwave Links](https://arxiv.org/abs/2611.09156) (2026)

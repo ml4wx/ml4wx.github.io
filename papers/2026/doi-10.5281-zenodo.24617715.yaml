@@ -1,0 +1,64 @@
+id: doi-10.5281-zenodo.24617715
+title: Physics-Informed Multimodal Machine Learning and Cross-Basin Generalization for Tropical Cyclone
+  Rapid Intensification (1980–2026)
+authors:
+- Kepler Tsang
+date: '2026-11-28'
+year: 2026
+venue: Zenodo (CERN European Organization for Nuclear Research)
+venue_type: preprint
+ids:
+  doi: 10.5281/zenodo.24617715
+  openalex: W7240545788
+links:
+  paper: https://doi.org/10.5281/zenodo.24617715
+topic: extremes-hazards
+topics:
+- observations-remote-sensing
+type: benchmark
+method:
+- cnn
+- classical-ml
+timescale:
+- short
+spatial:
+- global
+data:
+- era5
+- satellite
+status: research
+summary: Multi-basin tropical cyclone rapid-intensification benchmark fusing ERA5 physics, satellite imagery
+  and ocean heat content; stacked ensemble reaches PR-AUC 0.518 on held-out storms.
+abstract: Rapid intensification (RI; 24-h maximum sustained wind increase of at least 30 kt) remains one
+  of the most consequential and difficult phenomena in tropical cyclone (TC) forecasting. We present a
+  strictly leakage-free, 47-year (1980–2026) multi-basin predictability benchmark spanning 76,607 six-hourly
+  synoptic fixes across the Western North Pacific (WP; 36,878 fixes), North Atlantic (NA; 17,983 fixes),
+  and Eastern North Pacific (EP; 21,746 fixes). Rather than relying solely on black-box imagery or basic
+  environmental scalars, our framework fuses (i) thermodynamic and dynamic physics derived from ERA5 reanalysis—including
+  Emanuel maximum potential intensity, potential intensity disequilibrium, Tang–Emanuel midlevel ventilation
+  index, 200-hPa divergence, and 850-hPa vorticity; (ii) lagged subsurface ocean heat content (GODAS TCHP
+  and 26°C isotherm depth coupled with storm translation speed); (iii) passive microwave inner-core ice-scattering
+  and warm-rain structure from TC PRIMED (89/37 GHz); (iv) shear-relative geostationary 11-μm infrared
+  quadrant diagnostics from GridSat-B1; and (v) a multi-timestep, 11-channel shear-coordinate dual-head
+  convolutional neural network (ResNet34) jointly trained to predict RI occurrence and continuous 24-h
+  intensity change. Evaluated strictly on held-out, finalized best-track, over-water-only fixes during
+  2020–2024 (n = 6,725; 332 storms; excluding both landfalling 24-h windows and 2025–2026 provisional
+  tracks), a unified three-basin out-of-fold stacked ensemble (Pan-3 M5, LightGBM + XGBoost + CatBoost,
+  61 features) achieves a pooled PR-AUC of 0.5181, ROC-AUC of 0.9250, Brier Skill Score of 0.3000, and
+  expected calibration error of 0.0070, significantly outperforming single-basin Track+ERA5 baselines
+  (ΔPR-AUC = +0.0400, 95% storm-block bootstrap CI [+0.0027, +0.0783], p = 0.0176). On matched finalized
+  over-water fixes using the identical ensemble architecture, Pan-3 M5 outperforms official CIRA SHIPS
+  predictors in all three basins, with statistically significant gains in NA (0.4851 vs. 0.4091, p = 0.0119)
+  and EP (0.5429 vs. 0.4552, p = 0.0062; Pan-3 M4 0.5603, p = 0.0022). Leave-one-basin-out transfer experiments
+  reveal that a satellite CNN trained only on WP and NA transfers zero-shot to unseen EP storms with higher
+  solo vision skill (ROC-AUC = 0.8495, PR-AUC = 0.2787) than an EP-only CNN (ROC-AUC = 0.8255, PR-AUC
+  = 0.2549). TreeSHAP attribution confirms that the model is anchored in physical intensification theory,
+  led by potential intensity disequilibrium (8.88%), shear-aligned satellite vision logits (8.01%), short-term
+  persistence, ventilation index, and deep-layer shear. We frame this study transparently as a reanalysis-based
+  predictability benchmark and discuss the concrete requirements for real-time operational transition.
+significance: 4
+cited_by: 0
+score: 16
+highlight: false
+added: '2026-11-30'
+source: weekly

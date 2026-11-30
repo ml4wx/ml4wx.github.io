@@ -5,12 +5,13 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/data-assimilation/)
 
-260 papers (23 ⭐). Newest first.
+261 papers (23 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-25 | [BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants](https://arxiv.org/abs/2611.33720)<br><sub>Aditya Sai Pranith Ayapilla, Yuki Yasuda, Ryo Onishi</sub> | ECMWF, Japan Meteorological Agency (JMA) |  |
 | 2026-11-18 | ⭐ [Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model](https://arxiv.org/abs/2611.24020)<br><sub>Eliot J. Kim, Eric J. Mei, Peter D. Ivatt et al.</sub> | NVIDIA, ECMWF, University of Washington |  |
-| 2026-11-17 | [An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast](https://arxiv.org/abs/2611.22024)<br><sub>Yash Diggikar, Milton Halem, Aishwarya Raman</sub> |  |  |
+| 2026-11-17 | [An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast](https://arxiv.org/abs/2611.22024)<br><sub>Yash Diggikar, Milton Halem, Aishwarya Raman</sub> | NASA |  |
 | 2026-11-13 | ⭐ [WeatherDreamer: Learning a World Model from Multimodal Earth Observations](https://arxiv.org/abs/2611.18393)<br><sub>Kate Duffy, Elise Penn, Tristan Ballard et al.</sub> | Google DeepMind, Google Research, ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
 | 2026-11-09 | ⭐ [Ensemble Covariance Propagation with Machine Learning Weather Prediction Models in a Realistic Data Assimilation System](https://arxiv.org/abs/2611.11918)<br><sub>Simon Toedtli, David Ahijevych, Wei Wang et al.</sub> | NSF NCAR / UCAR |  |
 | 2026-11-08 | [Analysis increments for model bias diagnosis and correction: Theoretical foundations](https://arxiv.org/abs/2611.11162)<br><sub>Eviatar Bach</sub> | University of Reading |  |

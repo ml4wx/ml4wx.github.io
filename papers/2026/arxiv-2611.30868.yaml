@@ -1,0 +1,50 @@
+id: arxiv-2611.30868
+title: 'MUNDO: a multiresolution generative framework for temporal downscaling'
+authors:
+- Aymeric Delefosse
+- Manon Tavernier
+- Julie Keisler
+- Anastase Charantonis
+- Dominique Béréziat
+date: '2026-11-23'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.30868'
+links:
+  paper: https://arxiv.org/abs/2611.30868
+  pdf: https://arxiv.org/pdf/2611.30868
+orgs:
+- inria
+topic: downscaling
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+spatial:
+- regional
+data:
+- era5
+- other
+status: research
+summary: Generative temporal downscaling with exact observation consistency via null-space parameterization;
+  outperforms flow baselines on Lorenz-96 and ERA5 reanalysis interpolation.
+abstract: Dynamical systems are often observed at coarse temporal resolution through sparse states or
+  temporal aggregates, leaving the underlying fine-scale trajectories unresolved. Recovering these trajectories
+  requires probabilistic models that capture the unresolved variability while remaining consistent with
+  the observations. We present MUNDO (Multiresolution UNified DOwnscaling), a generative framework for
+  temporal downscaling under general linear observation operators. MUNDO introduces a null-space parameterization
+  that enforces exact observation consistency in a single network evaluation, unifying temporal interpolation
+  and disaggregation. To capture complex multiscale dynamics, we leverage reverse Markov learning to factorize
+  the observation operator into a hierarchy of successive coarsenings. Each level models only the degrees
+  of freedom lost between adjacent resolutions. We evaluate MUNDO on two-scale Lorenz-96, four two-dimensional
+  physical systems, and multivariate ERA5 reanalysis over Europe, for both temporal interpolation and
+  disaggregation. Across datasets and tasks, MUNDO generally outperforms flow-based baselines. Single-step
+  MUNDO achieves strong predictive skill, while recursive MUNDO generally improves temporal realism and
+  ensemble calibration, with better spread-skill agreement and predictive coverage.
+significance: 3
+score: 22
+highlight: false
+added: '2026-11-30'
+source: weekly

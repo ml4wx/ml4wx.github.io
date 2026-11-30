@@ -5,10 +5,11 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/regional-km-scale/)
 
-89 papers (7 ⭐). Newest first.
+90 papers (7 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-27 | [Deep-learning prediction of low-altitude three-dimensional wind fields over the middle and lower Yangtze River Basin using surface meteorological predictors](https://doi.org/10.5194/egusphere-2026-7434)<br><sub>Yuchen Ye, Hong Yan Liang, Zixuan Qi et al.</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
 | 2026-11-17 | [Artificial Intelligence Applications in Earth System Modeling and Geoscience: A Hybrid Deep Learning Framework for Precipitation and Soil Moisture Prediction](https://doi.org/10.59075/tamsaal.v4i11.280)<br><sub>Zohair Aman Khan, Faizan Ur Rehman Qaiser, Sami Ullah Tahir · TAMSAAL</sub> |  |  |
 | 2026-11-03 | [Towards Rapid and Data-Efficient Urban Climate Assessment using Machine Learning Frameworks](https://doi.org/10.21203/rs.3.rs-11241479/v1)<br><sub>Nisha Patel, Lester W. Mackey, Jian Zhong et al. · Research Square</sub> | Microsoft Research (AI for Science) |  |
 | 2026-10-27 | [Scale-aware and spatially-localised optimisation of kilometre-scale MLWP models](https://arxiv.org/abs/2610.37325)<br><sub>James Chappell, Sophie Luise Arana, Jack Bowyer et al.</sub> | Met Office, The Alan Turing Institute |  |

@@ -1,0 +1,58 @@
+id: doi-10.5194-egusphere-2026-7434
+title: Deep-learning prediction of low-altitude three-dimensional wind fields over the middle and lower
+  Yangtze River Basin using surface meteorological predictors
+authors:
+- Yuchen Ye
+- Hong Yan Liang
+- Zixuan Qi
+- Yanpeng Cai
+- 潮霞 袁
+- Mingyu Li
+- Aoqi Zhou
+date: '2026-11-27'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-7434
+  openalex: W7240213274
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-7434
+  pdf: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7434/egusphere-2026-7434.pdf
+orgs:
+- nuist
+- cma
+topic: regional-km-scale
+type: model
+method:
+- transformer
+- cnn
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- era5
+- other
+status: research
+summary: DA-TransUNet forecasts 3D low-level winds over the Yangtze basin from surface ERA5 predictors,
+  beating direct and persistence baselines at 1–6 h leads.
+abstract: We used hourly ERA5 surface pressure, 2-m air temperature and 2-m dewpoint for 2000–2023 to
+  forecast horizontal winds and pressure vertical velocity at 850, 925 and 1000 hPa over the middle and
+  lower Yangtze River Basin. Among seven networks, DA-TransUNet achieved the highest mean correlation
+  and lowest mean range-normalized root mean square error across forecast leads. The two-stage model outperformed
+  6-h-input direct forecasts on both metrics at every lead and generally outperformed 11-h-input direct
+  forecasts for horizontal winds. Averaged across pressure levels, it outperformed persistence for horizontal
+  winds at 3–6 h and vertical motion at 2–6 h. Its 6-h forecasts reproduced the northward movement of
+  Typhoon Lekima’s 850-hPa circulation. Surface pressure dominated first-stage attribution for horizontal
+  winds, while air temperature contributed most to vertical motion at 1000 hPa. Physical regularization
+  was sensitive to training seed at 1 h, and gains from input gradients and variational mode decomposition
+  varied with lead or scale. Gridded zenith wet delay consistently improved both horizontal components
+  at 850 hPa at 2–5 h. These findings provide a basis for forecasting three-dimensional winds from surface
+  station networks where wind profiles are sparse and identify the levels and lead times at which GNSS
+  moisture observations merit further testing.
+significance: 3
+cited_by: 1
+score: 22
+highlight: false
+added: '2026-11-30'
+source: weekly

@@ -1,0 +1,53 @@
+id: arxiv-2611.27605
+title: Adapting AI Weather Foundation Models to a Changing Climate
+authors:
+- Xinlei Xiong
+- Wenbo Hu
+- Shuxun Zhou
+- Lingxi Xie
+- Richang Hong
+- Qi Tian
+date: '2026-11-20'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.27605'
+links:
+  paper: https://arxiv.org/abs/2611.27605
+  pdf: https://arxiv.org/pdf/2611.27605
+orgs:
+- huawei
+topic: foundation-models
+topics:
+- global-medium-range
+type: model
+timescale:
+- short
+spatial:
+- global
+data:
+- era5
+status: research
+summary: An online adaptation framework for Aurora-1.3B combines flow-dependent corrections and a residual
+  memory, reducing six-to-72-hour MSE by 6.9% against the strongest online adaptation baseline.
+abstract: 'AI weather foundation models learn from historical archives, while the climate distribution
+  encountered during deployment continues to evolve. This growing model--climate mismatch motivates continual
+  adaptation without repeated full-model retraining, but the structure of weather forecast errors determines
+  how such adaptation should be performed. We develop an online adaptation framework that exploits two
+  complementary error structures: geographically persistent biases and flow-dependent errors that vary
+  with the atmospheric state. Analysis of Aurora-1.3B reveals strongly concentrated forecast-loss sensitivity
+  in its decoder, motivating flow-dependent corrections within fixed low-dimensional sensitivity subspaces.
+  A residual memory tracks persistent errors remaining after this correction, while a variable-wise online
+  gate controls the contribution of the persistent component. We evaluate Aurora-1.3B using ERA5 from
+  1959--1968 for offline initialization and a strictly chronological 1969--2022 stream for online evaluation,
+  with updates restricted to previously available verification targets. For 2-metre temperature, distributional
+  departure from the historical reference, measured directly from ERA5, is associated with larger frozen-model
+  errors and greater adaptation gains, while the adapted model maintains more stable skill across evaluation
+  periods. Across 69 output fields and five lead times from 6 to 72 hours, our method reduces MSE and
+  MAE by 6.90\% and 6.45\%, respectively, relative to $δ$-Adapter, the strongest of six online adaptation
+  baselines.'
+significance: 5
+score: 55
+highlight: false
+added: '2026-11-30'
+source: weekly
