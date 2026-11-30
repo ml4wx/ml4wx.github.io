@@ -105,6 +105,7 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 ## Also relevant
 
+- [Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review](https://doi.org/10.1038/s41612-026-01595-2) (2026)
 - [Evaluating LLMs for Translating Legacy Fortran Atmospheric Physics to GPU-Accelerated JAX](https://arxiv.org/abs/2610.12662) (2026)
 - [WeatherDiagFlow: Evidence-Grounded Radar Nowcasting with Diagnostic Flow Refinement](https://arxiv.org/abs/2609.29772) (2026)
 - [A Hybrid AI–Ontology Framework for Tropical Cyclone Forecasting, Risk Assessment, and Intelligent Disaster Decision Support](https://doi.org/10.21203/rs.3.rs-10728416/v1) (2026)

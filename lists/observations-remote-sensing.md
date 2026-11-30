@@ -1162,6 +1162,8 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 ## Also relevant
 
+- [Physics-Informed Multimodal Machine Learning and Cross-Basin Generalization for Tropical Cyclone Rapid Intensification (1980–2026)](https://doi.org/10.5281/zenodo.24617715) (2026)
+- [C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting over Northwest China](https://doi.org/10.3390/rs18234062) (2026)
 - [Forecasting precipitable water vapor at unmonitored coastal sites using a sparse GNSS network and NWP forecasts](https://doi.org/10.21203/rs.3.rs-11322350/v1) (2026)
 - [Machine Learning-Based Bias Correction Scheme for FY-4A AGRI Radiance Assimilation and Its Impact on Typhoon Forecasting](https://doi.org/10.3390/rs18213810) (2026)
 - [Comparative assessment of deep learning techniques for spatial downscaling of GPM IMERG satellite precipitation data for Jeju Island in South Korea](https://doi.org/10.1016/j.jher.2026.100741) (2026)

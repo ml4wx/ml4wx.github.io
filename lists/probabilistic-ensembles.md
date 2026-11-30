@@ -121,6 +121,12 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 ## Also relevant
 
+- [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107) (2026)
+- [AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting](https://arxiv.org/abs/2611.34101) (2026)
+- [BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants](https://arxiv.org/abs/2611.33720) (2026)
+- [MUNDO: a multiresolution generative framework for temporal downscaling](https://arxiv.org/abs/2611.30868) (2026)
+- [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315) (2026)
+- [Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling](https://arxiv.org/abs/2611.27641) (2026)
 - [ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting](https://arxiv.org/abs/2611.20815) (2026)
 - [WeatherDreamer: Learning a World Model from Multimodal Earth Observations](https://arxiv.org/abs/2611.18393) (2026)
 - [Guiding future global temperature distributions with simulations and observations](https://arxiv.org/abs/2611.10882) (2026)
@@ -188,7 +194,7 @@ ML models that produce ensembles or full forecast distributions: generative mode
 - [A Three-Stage Deep Learning Framework for Short-Term Tropical Cyclone Track Prediction](https://doi.org/10.3390/jmse14131159) (2026)
 - [Decision-oriented wind power scenario generation considering meteorological uncertainty](https://doi.org/10.1016/j.energy.2026.141677) (2026)
 - [Rigorous uncertainty quantification of probabilistic AI weather forecasts with conformal prediction](https://arxiv.org/abs/2606.19642) (2026)
-- [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://arxiv.org/abs/2606.18436) (2026)
+- [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://doi.org/10.1127/metz/202615) (2026)
 - [Regional Climate Model Emulation with Diffusion Approaches: What is the Added Value of Generative Machine Learning?](https://arxiv.org/abs/2606.14570) (2026)
 - [HiResCastNet: A 3D Deep Learning Model for Probabilistic Regional High-Resolution Subseasonal Forecasting through Downscaling](https://doi.org/10.1029/2026jh001400) (2026)
 - [Probabilistic Forecast of Tropical Cyclone Precipitation Based on Diffusion Model](https://doi.org/10.3390/rs18111786) (2026)

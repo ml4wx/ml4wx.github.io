@@ -5,10 +5,12 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/xai-uq-physics/)
 
-197 papers (4 ⭐). Newest first.
+199 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-26 | [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1)<br><sub>Le Duc, Izza Nur Rahman, Yohei Sawada · Research Square</sub> |  |  |
+| 2026-11-23 | [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064)<br><sub>Jacob B. Landsberg, Devin M. McAfee, M. A. Fernandez et al.</sub> |  |  |
 | 2026-11-18 | [Auditing Learned Dynamics in Weather Models](https://arxiv.org/abs/2611.25119)<br><sub>Skylar Gu, Christina Last</sub> | Google DeepMind |  |
 | 2026-11-18 | [Distribution-Free Uncertainty Quantification for Weather Forecasting: Conformal Prediction Under Spatiotemporal Dependence](https://arxiv.org/abs/2611.24329)<br><sub>Mariya</sub> | ECMWF | [code](https://github.com/Mariyaaleem/conformal-wx) |
 | 2026-11-11 | [PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models](https://arxiv.org/abs/2611.15053)<br><sub>Anjan Mahapatra, Nikhil Raj</sub> |  |  |
@@ -210,6 +212,8 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 ## Also relevant
 
 - [From prediction to resilience: transferable and equitable AI for climate extremes in a data-unequal Anthropocene](https://doi.org/10.1016/j.cosust.2026.101734) (2026)
+- [Emulator‐Expanded Projections Reveal Structure in Antarctic Sea Level Uncertainty](https://doi.org/10.1029/2026gl123774) (2026)
+- [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680) (2026)
 - [Interpretable Prototype-Conditioned Adaptation for Weather Forecasting](https://arxiv.org/abs/2611.25848) (2026)
 - [TRACE: Spatial Transferability of Explainable Machine-Learning Bias Correction of ERA5-Land Daily Temperature and Precipitation from Station-Rich Lowlands to High-Mountain Terrain](https://doi.org/10.1175/jhm-d-26-0122.1) (2026)
 - [An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast](https://arxiv.org/abs/2611.22024) (2026)

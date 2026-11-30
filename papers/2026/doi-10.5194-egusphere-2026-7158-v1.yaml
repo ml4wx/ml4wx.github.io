@@ -1,0 +1,59 @@
+id: doi-10.5194-egusphere-2026-7158-v1
+title: Spatially explicit assessment of machine learning post-processing of daily precipitation forecasts
+  – a multimodel approach
+authors:
+- Gabriel Stachura
+- Bogdan Bochenek
+- Piotr Sekuła
+- Anna Jurczyk
+- Zbigniew Ustrnul
+date: '2026-11-24'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-7158-v1
+  openalex: W7239365957
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-7158-v1
+  pdf: https://doi.org/10.5194/egusphere-2026-7158-v1
+topic: post-processing
+type: evaluation
+method:
+- cnn
+timescale:
+- short
+spatial:
+- regional
+data:
+- nwp-analysis
+- stations
+- radar
+- satellite
+status: research
+summary: U-Net post-processing of IFS, ALARO and AROME daily precipitation improves amplitude and location
+  errors and cuts false alarms, but underestimates heavy events.
+abstract: Accurate precipitation forecasting is crucial from both meteorological and hydrological points
+  of view. Numerical weather prediction (NWP) models, however, still suffer from biases in this regard.
+  In this paper, a machine-learning-based post-processing method is proposed and thoroughly evaluated
+  using the object-based Structure-Amplitude-Location (SAL) method. For that purpose, a U-Net model is
+  trained to combine 24-h precipitation forecasts from three deterministic NWP models (IFS, ALARO and
+  AROME) over south-central Poland for the period 2018–2024. A dataset combining rain-gauge, radar and
+  satellite measurements is used as the reference. Overall, U-Net slightly outperforms the input models,
+  mainly due to improvements in the amplitude and location components. The structure component of U-Net
+  forecasts exhibits a significant seasonal cycle, with the greatest bias during summer due to oversmoothing
+  of precipitation objects, likely associated with convective events. The structural bias of the NWP models
+  for that season corresponds to their horizontal resolution with IFS being the most biased and AROME
+  – the least. In winter, however, all the NWP models suffer from overestimation of the structure component,
+  while U-Net is barely biased. Substantial positive bias for the input models in winter also occurs in
+  the amplitude component, whereas U-Net shows only slight underestimation for this season. However, considerable
+  underestimation of the domain-maximum precipitation for warning-relevant precipitation sums severely
+  limits the applicability of U-Net in supporting forecasters in predicting heavy precipitation events.
+  At the same time, U-Net substantially reduces the number of false alarms, however, at the expense of
+  an increased number of misses. Analysis of the relative importance of the NWP models indicates a dominant
+  contribution from IFS, suggesting that high-resolution information from AROME might not be fully utilized
+  by U-Net.
+significance: 3
+score: 12
+highlight: false
+added: '2026-11-30'
+source: weekly

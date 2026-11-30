@@ -5,10 +5,13 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/post-processing/)
 
-690 papers (3 ⭐). Newest first.
+693 papers (3 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-24 | [Spatially explicit assessment of machine learning post-processing of daily precipitation forecasts – a multimodel approach](https://doi.org/10.5194/egusphere-2026-7158-v1)<br><sub>Gabriel Stachura, Bogdan Bochenek, Piotr Sekuła et al.</sub> |  |  |
+| 2026-11-24 | [MPC-Net: A Physics-Coupled Deep Learning Framework for Boundary Layer Parameterization Correction in Radiation Fog](https://doi.org/10.1109/tpami.2026.3756982)<br><sub>Ling Tan, Zixuan Xiong, Sen Qian · IEEE Transactions on Pattern Analysis and Machine Intelligence</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
+| 2026-11-24 | [Post-processing solar irradiance forecasts using deep learning with gridded numerical weather prediction inputs](https://doi.org/10.1016/j.adapen.2026.100325)<br><sub>Shanlin Chen, Jiannong Fang, Fernando Porté‐Agel · Advances in Applied Energy</sub> |  |  |
 | 2026-11-20 | [Observation-Free Representation Learning for Aerodrome Forecasting: The STATTCast and STATTTAF Pipeline](https://doi.org/10.22541/essoar.15012534/v1)<br><sub>Quenton Hurdal</sub> | Environment and Climate Change Canada (ECCC) |  |
 | 2026-11-19 | [Forecasting precipitable water vapor at unmonitored coastal sites using a sparse GNSS network and NWP forecasts](https://doi.org/10.21203/rs.3.rs-11322350/v1)<br><sub>Peng Min, Jie Zhao, Linrui Liu et al. · Research Square</sub> |  |  |
 | 2026-11-18 | [TRACE: Spatial Transferability of Explainable Machine-Learning Bias Correction of ERA5-Land Daily Temperature and Precipitation from Station-Rich Lowlands to High-Mountain Terrain](https://doi.org/10.1175/jhm-d-26-0122.1)<br><sub>Ertuğrul Gül · Journal of Hydrometeorology</sub> |  |  |
@@ -114,7 +117,7 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 | 2026-05-05 | [Advances in Remote Sensing and Machine Learning for Land Use/Land Cover Change Detection and Climate Model Bias Correction: Methods and Applications](https://doi.org/10.59122/ejwst842)<br><sub>Teshale Tirulo, Dagnachew Daniel Molla, Ayano Hirbo Gelebo · Ethiopian Journal of Water Science and Technology</sub> |  |  |
 | 2026-04-29 | [Neural network atmospheric bias correction on heterogeneous data with fine‐scale dynamics preservation](https://doi.org/10.1002/qj.70209)<br><sub>Viktor Golikov, Mikhail Krinitskiy, Alexander Gavrikov et al. · Quarterly Journal of the Royal Meteorological Society</sub> |  |  |
 | 2026-04-26 | [Enhancing the Temperature Forecast Accuracy of the ZJOCF Model Using AI-Based Station-Level Bias Correction](https://doi.org/10.3390/atmos17050439)<br><sub>Yifan Wang, Yiwen Shi, Tu Qian et al. · Atmosphere</sub> |  |  |
-| 2026-04-24 | [A Differentiable Framework for Global Circulation Model Precipitation Bias Correction](https://arxiv.org/abs/2604.23045)<br><sub>Kamlesh Sawadekar, Seth McGinnis, Peijun Li et al.</sub> |  |  |
+| 2026-04-24 | [A Differentiable Framework for Global Circulation Model Precipitation Bias Correction](https://doi.org/10.5194/gmd-19-11225-2026)<br><sub>Kamlesh Sawadekar, Seth McGinnis, Peijun Li et al. · Geoscientific model development</sub> | NSF NCAR / UCAR |  |
 | 2026-04-23 | [XGBoost-Based Corrections for Road Surface Temperature Forecasts](https://doi.org/10.1175/jamc-d-25-0189.1)<br><sub>Virve Karsisto, Leila Hieta, Matti Kämäräinen · Journal of Applied Meteorology and Climatology</sub> |  |  |
 | 2026-04-22 | [Complementary error structures of AI and numerical models in forecasting boundary-layer jets over the South China Sea](https://doi.org/10.1038/s41612-026-01419-3)<br><sub>Hui Li, Y Du · npj Climate and Atmospheric Science</sub> |  |  |
 | 2026-04-22 | [StormNet: Improving storm surge predictions with a GNN-based spatio-temporal offset forecasting model](https://arxiv.org/abs/2604.20688)<br><sub>Noujoud Nader, Stefanos Giaremis, Clint Dawson et al.</sub> |  |  |

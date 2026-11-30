@@ -1,0 +1,51 @@
+id: arxiv-2611.29856
+title: World Models Are the Right Foundation for Simulating Mars Terraforming
+authors:
+- Sameera S Kashyap
+- Akshitha Nagaraj
+- Razvan Marinescu
+date: '2026-11-23'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.29856'
+  openalex: W7239433876
+links:
+  paper: https://arxiv.org/abs/2611.29856
+  pdf: https://arxiv.org/pdf/2611.29856
+orgs:
+- google-deepmind
+- nvidia
+- ecmwf
+- nasa
+topic: climate-emulation
+type: position
+method:
+- rnn
+- physics-constrained
+timescale:
+- climate
+spatial:
+- global
+data:
+- other
+status: research
+summary: Position paper arguing physics-regularized recurrent state-space world models are the best foundation
+  for action-conditioned Mars atmospheric simulation, and proposes a MarsWorld benchmark.
+abstract: 'Terraforming Mars is a long-horizon, action-conditioned control problem that requires predicting
+  atmospheric responses to interventions over centuries to identify effective policies. This position
+  paper argues that physics-regularized recurrent state-space world models are the most promising foundation
+  for this setting. Data-driven climate emulators lack action-conditioning, and physics-based general
+  circulation models (GCMs) are too expensive for policy search. Among learned world models, recurrent
+  state-space architectures with physics constraints are better suited than transformer-based alternatives:
+  they provide native uncertainty quantification through their stochastic-deterministic decomposition,
+  remain stable under sparse non-terrestrial training data, and enforce physical consistency at each rollout
+  step. To make this position concrete, we describe a potential architecture combining JEPA-inspired latent
+  encoding, universal differential equation constraints, and a Dreamer-lineage planning head. We also
+  introduce MarsWorld, an open benchmark proposal for intervention-conditioned planetary world models,
+  and discuss broader implications and objections.'
+significance: 2
+score: 43
+highlight: false
+added: '2026-11-30'
+source: weekly

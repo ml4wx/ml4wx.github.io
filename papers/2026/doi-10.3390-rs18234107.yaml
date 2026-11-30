@@ -1,0 +1,63 @@
+id: doi-10.3390-rs18234107
+title: A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting
+authors:
+- Junzhe Ren
+- Qi Liu
+- Weiwei Wang
+- Xunlai Chen
+- Huiqi You
+- Ya Wang
+- Tianyuehan Zhou
+- Deming Zhao
+- Fei Zheng
+- Zhiheng Tang
+- Xiaodong He
+- Jiangjiang Xia
+date: '2026-11-27'
+year: 2026
+venue: Remote Sensing
+venue_type: journal
+ids:
+  doi: 10.3390/rs18234107
+  openalex: W7240252519
+links:
+  paper: https://doi.org/10.3390/rs18234107
+orgs:
+- iap-cas
+topic: nowcasting
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- radar
+status: research
+summary: Cascaded residual diffusion model yields probabilistic VIL nowcasts on SEVIR, reducing CRPS by
+  14.1% relative to VMRNN.
+abstract: Accurate nowcasting of convective weather systems is essential for severe weather warning and
+  disaster response. Deep learning-based deterministic models can effectively capture the overall evolution
+  of convective structures but often produce overly smooth predictions and fail to represent forecast
+  uncertainty. To address these limitations, we propose a Cascaded Residual Diffusion Model (CasResDM)
+  for probabilistic nowcasting of radar-derived vertically integrated liquid (VIL). The framework first
+  employs a deterministic forecasting model trained with a weighted loss function to generate background
+  predictions. Conditional diffusion models then learn lead-time-specific residual distributions between
+  deterministic forecasts and observed VIL fields. Multiple residual realizations are sampled and combined
+  with the deterministic backgrounds to construct probabilistic ensembles, aiming to improve fine-scale
+  structural representation and uncertainty characterization. Experiments on the SEVIR dataset demonstrate
+  that CasResDM achieves higher threshold-based skill than CasCast and PySTEPS-STEPS. At the VIL threshold
+  of 219, the 16-km max-pooling CSI reaches 0.224, compared with 0.193 for CasCast and 0.202 for PySTEPS-STEPS,
+  representing an 11.4% improvement over the deterministic VMRNN baseline (0.201). CasResDM also reduces
+  CRPS by 14.1%, from 7.46 to 6.41, relative to VMRNN. These results demonstrate the potential of conditional
+  residual diffusion for improving probabilistic VIL nowcasting, particularly in representing fine-scale
+  convective structures and enhancing the spatial coverage of high-VIL events.
+significance: 4
+cited_by: 0
+score: 26
+highlight: false
+added: '2026-11-30'
+source: weekly

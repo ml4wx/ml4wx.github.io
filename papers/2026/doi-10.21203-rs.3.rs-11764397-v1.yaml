@@ -1,0 +1,53 @@
+id: doi-10.21203-rs.3.rs-11764397-v1
+title: Why Neural Emulators of the Atmosphere Lose the Butterfly
+authors:
+- Le Duc
+- Izza Nur Rahman
+- Yohei Sawada
+date: '2026-11-26'
+year: 2026
+venue: Research Square
+venue_type: preprint
+ids:
+  doi: 10.21203/rs.3.rs-11764397/v1
+  openalex: W7240038262
+links:
+  paper: https://doi.org/10.21203/rs.3.rs-11764397/v1
+  pdf: https://www.researchsquare.com/article/rs-11764397/latest.pdf
+topic: xai-uq-physics
+topics:
+- global-medium-range
+type: evaluation
+method:
+- differentiable
+timescale:
+- short
+spatial:
+- global
+data:
+- other
+status: research
+summary: Differentiable GCM experiments show neural atmospheric emulators grow small disturbances over
+  100 times too slowly, because squared-error training averages away weather dependence.
+abstract: 'Neural emulators forecast the weather as well as the physical models they imitate, yet they
+  grow small disturbances far too slowly. The usual explanations blame the data: the analyses are too
+  noisy, and too coarse in time, to contain the butterfly effect. Both can be tested only where the data
+  are exact. We therefore train an emulator on a general circulation model made fully differentiable,
+  so that its training data are exact, the true response to a disturbance is known rather than inferred,
+  and every discrepancy belongs to the emulator. The defect survives. Disturbance energy grows more than
+  two orders of magnitude less than in the model it imitates, and the failure is not weak growth alone
+  but blindness to the weather: the true amplification varies more than tenfold between atmospheres, where
+  the emulator''s hardly varies. No training objective we tested restores it, and the one that comes closest
+  grows the wrong structures and worsens the forecast. We trace the failure to what fitting by squared
+  error returns: the average of the futures of the atmospheres a network cannot tell apart. Averaging
+  the true response over such atmospheres removes its dependence on the weather, and the emulator''s own
+  response points along that average rather than along the one it was given. Neither a change of loss
+  nor the architectures and capacity we could reach escapes this. Restoring the butterfly effect asks
+  instead for a model that can tell such atmospheres apart, or one that samples them rather than averaging
+  them. An accurate forecast is therefore no evidence of an accurate sensitivity.'
+significance: 5
+cited_by: 0
+score: 20
+highlight: false
+added: '2026-11-30'
+source: weekly

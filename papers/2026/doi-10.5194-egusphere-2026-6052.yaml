@@ -1,0 +1,73 @@
+id: doi-10.5194-egusphere-2026-6052
+title: 'SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation'
+authors:
+- Verena Kain
+- Niklas Schwind
+- Annika Högner
+- Alexander Nauels
+- Tessa Möller
+- Raffaela Langer
+- Yi-Ling Hwong
+- Sarah Schöngart
+- Zebedee Nicholls
+- Marco Zecchetto
+- Carl‐Friedrich Schleussner
+date: '2026-11-26'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-6052
+  openalex: W7240084656
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-6052
+orgs:
+- eth-zurich
+topic: climate-emulation
+topics:
+- downscaling
+type: model
+method:
+- diffusion
+timescale:
+- climate
+spatial:
+- regional
+data:
+- cmip
+status: research
+summary: SCALES-MESH chains score-based and diffusion models to emulate regional climate projections from
+  global warming, with downscaling to 2.5° grids.
+abstract: An integrated perspective on mitigation and adaptation decision making requires rapid access
+  to large ensembles of climate projections for a wide range of emissions scenarios, including overshoot,
+  peak and decline scenarios. While Earth System Models (ESMs) provide physically consistent projections,
+  their high computational cost limits scenario exploration at scale. To provide for scenario and computational
+  flexibility, spatially explicit climate emulators (SCEs), statistical or machine-learning-based models
+  trained on ESM output, have emerged. Yet, existing SCE approaches are subject to several methodological
+  and practical challenges. Firstly, SCEs commonly fail to reproduce dynamical Earth System Model responses
+  beyond peak global warming. And secondly, while SCEs provide for substantial computational improvements,
+  storage and data-management challenges of dealing with large volumes of spatially explicit climate data
+  persist. Here we present the novel modular and hierarchical SCALES–MESH emulator framework, that combines
+  AI-based regional projections with local downscaling. The SCALES module translates projections of global
+  mean surface air temperature change into regional climate variable projections aggregated over the AR6-IPCC
+  regions using conditional score-based generative models as well as state space modelling approaches.
+  The MESH module performs diffusion-model based spatial downscaling to gridded fields of 2.5° resolution.
+  To evaluate emulator performance, we developed emuvaluate, an evaluation package for climate emulators
+  that we release alongside SCALES–MESH and document here. Using a leave-one-out design, we compare emulated
+  and simulated realizations for SSP2-4.5 and SSP1-2.6. We find that SCALES output is almost indistinguishable
+  from the parent ESM in emulated trends and distributions. This includes emerging path-dependent features
+  in overshoot, peak and decline scenarios that most existing SCEs cannot capture by design. SCALES also
+  reproduces ESM modelled distributions of natural variability along with its temporal and spatial correlation
+  structure. In the equatorial Pacific region dominated by the El Niño Southern Oscillation (ENSO), the
+  emulated and simulated autocorrelation functions for precipitation match closely, with a normalized
+  mean absolute error of 3 %. The MESH module reproduces trends, variability, and spatial correlations
+  accurately. As a combined summary metric of trend and variability, its continuous ranked probability
+  score (CRPS) between emulated and simulated fields is nearly indistinguishable from the CRPS between
+  two independent sets of simulations. We further demonstrate the potential of using a neural process
+  model for scalable multi-ESM emulation. Together, SCALES–MESH enable rapid, flexible, and physically
+  grounded exploration of climate futures, supporting decision-relevant climate risk assessment at an
+  unprecedented scope.
+significance: 4
+score: 26
+highlight: false
+added: '2026-11-30'
+source: weekly

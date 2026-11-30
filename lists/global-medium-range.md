@@ -5,10 +5,12 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/global-medium-range/)
 
-314 papers (21 ⭐). Newest first.
+316 papers (22 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-27 | [UniCast: a universal model for multi-lead-time and modality-specific predictions](https://doi.org/10.1038/s41612-026-01591-6)<br><sub>Jiaqi Zheng, Qing Hua Ling, Yerong Feng · npj Climate and Atmospheric Science</sub> |  | [code](https://github.com/Yumenomae/UniCast) |
+| 2026-11-25 | ⭐ [Artificial intelligence and machine learning for short-to-medium range weather prediction](https://doi.org/10.1038/s43017-026-00849-0)<br><sub>Marina Astitha, Sue Ellen Haupt, Imme Ebert‐Uphoff et al. · Nature Reviews Earth & Environment</sub> | NVIDIA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), NSF NCAR / UCAR, Colorado State University (incl. CIRA), University of Oklahoma (AI2ES), Brightband |  |
 | 2026-11-19 | [Interpretable Prototype-Conditioned Adaptation for Weather Forecasting](https://arxiv.org/abs/2611.25848)<br><sub>Zhixuan Li, Hao Jiang, Chen Hui et al.</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-11-06 | [Leveraging transport theory to advance machine learning for weather forecasting](https://doi.org/10.14288/1.0457075)<br><sub>Siddharth Rout · Open Collections</sub> |  |  |
 | 2026-11-04 | [Regional Evaluation of Pangu-Weather Driven by Multiple NWP Initial Fields over Shandong Province, China](https://doi.org/10.3390/atmos17111087)<br><sub>Cheng Zhou, Chengfang Yang, Junjian Guo et al. · Atmosphere</sub> |  |  |
@@ -74,7 +76,7 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 | 2026-04-30 | [PINN-Cast: Exploring the Role of Continuous-Depth NODE in Transformers and Physics Informed Loss as Soft Physical Constraints in Short-term Weather Forecasting](https://arxiv.org/abs/2604.27313)<br><sub>Hira Saleem, Flora Salim, Cormac Purcell</sub> |  |  |
 | 2026-04-28 | ⭐ [Representing the Surface Ocean in ECMWF's data-driven forecasting system AIFS](https://arxiv.org/abs/2604.25559)<br><sub>Sara Hahner, Lorenzo Zampieri, Jean-Raymond Bidlot et al.</sub> | ECMWF |  |
 | 2026-04-24 | [Hybrid weather prediction using spectral nudging toward machine-learning forecasts](https://arxiv.org/abs/2604.22522)<br><sub>I. Polichtchouk, M. C. A. Clare, M. Chantry et al.</sub> | ECMWF |  |
-| 2026-04-14 | [Enhancing Data-Driven Weather Forecasting via Gated Relative Position Encoding and Spatial-Aware Feed-Forward Network](https://doi.org/10.5194/egusphere-2026-1990)<br><sub>Leyi Wang, D Zhang, Jerry Zhijian Yang et al.</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
+| 2026-04-14 | [Enhancing Data-Driven Weather Forecasting via Gated Relative Position Encoding and Spatial-Aware Feed-Forward Network](https://doi.org/10.5194/gmd-19-11149-2026)<br><sub>Leyi Wang, D Zhang, Jerry Zhijian Yang et al. · Geoscientific model development</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-04-08 | [Options for framing NOAA weather and water modeling as a foundational component of the broader US weather and water enterprise](https://doi.org/10.25923/9arp-jx60)<br><sub>Environmental Information Services Working Group · NOAA Institutional Repository</sub> |  |  |
 | 2026-04-06 | [Towards Scaling Law Analysis For Spatiotemporal Weather Data](https://arxiv.org/abs/2604.05068)<br><sub>Alexander Kiefer, Prasanna Balaprakash, Xiao Wang</sub> | Oak Ridge National Laboratory |  |
 | 2026-04-02 | [The Primacy of Physical Simulation in the Age of AI: A Critique of ML for Weather Forecasting](https://doi.org/10.1175/bams-d-25-0214.1)<br><sub>Leonard A. Smith, Alan J. Thorpe · Bulletin of the American Meteorological Society</sub> | University of Reading |  |
@@ -326,6 +328,10 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 ## Also relevant
 
+- [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1) (2026)
+- [Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments](https://arxiv.org/abs/2611.31564) (2026)
+- [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315) (2026)
+- [Adapting AI Weather Foundation Models to a Changing Climate](https://arxiv.org/abs/2611.27605) (2026)
 - [Resolution-adaptive generative ensemble prediction with integrated global-to-regional modelling on unstructured meshes](https://doi.org/10.1038/s41612-026-01579-2) (2026)
 - [Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens](https://arxiv.org/abs/2611.25570) (2026)
 - [Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review](https://arxiv.org/abs/2611.23863) (2026)

@@ -5,10 +5,11 @@ Frameworks, training and inference at scale, HPC, and compression of weather and
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/infra-software/)
 
-88 papers (5 ⭐). Newest first.
+89 papers (6 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-23 | ⭐ [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866)<br><sub>John S. Schreck, John Dennis, Iris Linck et al.</sub> | NSF NCAR / UCAR |  |
 | 2026-11-06 | ⭐ [Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost](https://arxiv.org/abs/2611.09573)<br><sub>Stefan Siegert</sub> | Google DeepMind, NVIDIA, Microsoft Research (AI for Science), ECMWF, Met Office, MeteoSwiss, The Alan Turing Institute | [code](https://github.com/sieste/ai-nwp-fp16) |
 | 2026-11-05 | [How Much Lossy Compression of Training Data Can An Atmosphere Emulator Tolerate?](https://doi.org/10.5194/egusphere-2026-6708)<br><sub>Finn O'neill Rebassoo, Peter Caldwell, Peter Lindström et al.</sub> | Allen Institute for AI (Ai2, ACE), NSF NCAR / UCAR |  |
 | 2026-11-02 | [Reproducibility Challenges and Provenance in a Multi-Machine Learning Workflow for Climate Downscaling](https://doi.org/10.5281/zenodo.23879132)<br><sub>Christian Pagé · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |

@@ -1,0 +1,57 @@
+id: doi-10.1038-s43247-026-04229-w
+title: Typhoon intensity forecasting using deep learning and physics-guided SHIPS-based predictors
+authors:
+- Xuhang Li
+- Jianfang Fei
+- Xiaogang Huang
+- Xiaoping Cheng
+date: '2026-11-26'
+year: 2026
+venue: Communications Earth & Environment
+venue_type: journal
+ids:
+  doi: 10.1038/s43247-026-04229-w
+  openalex: W7240079029
+links:
+  paper: https://doi.org/10.1038/s43247-026-04229-w
+  pdf: https://www.nature.com/articles/s43247-026-04229-w_reference.pdf
+orgs:
+- nuist
+- cma
+topic: extremes-hazards
+type: model
+method:
+- transformer
+timescale:
+- short
+- medium
+spatial:
+- regional
+data:
+- nwp-analysis
+- era5
+status: research
+summary: Attention-based network on physically screened SHIPS predictors reaches 24-h typhoon intensity
+  MAE of 3.85 m/s and beats official forecasts at 24-48 h.
+abstract: 'Current tropical cyclone intensity forecasting faces a dilemma: deep learning often dilutes
+  explicit physical features by ingesting raw data, while traditional statistical models lose critical
+  spatial structures by compressing screened predictors into 1-Dimentional scalars. To address this, we
+  propose an attention-based deep learning framework that ingests physically screened predictors reconstructed
+  into explicit 2-Dimentional spatial fields. Quantitatively, the proposed model achieves a highly competitive
+  24-hour mean absolute error of 3.85 m·s⁻¹, outperforming most advanced deep learning baselines. Notably,
+  it demonstrates superior predictive skill over official operational forecasts at 24–48 hour, and maintains
+  robust accuracy comparable to leading official agencies during 72–120 hour. Beyond yielding steady 48–120
+  hour predictions, our spatial attention analysis reveals that the network intrinsically recognizes the
+  distinct thermodynamic roles of different oceanic variables. Autonomously, the model focuses on the
+  inner-core Sea Surface Temperature for immediate intensity potential, while progressively shifting its
+  attention toward broader Ocean Heat Content to capture long-term environmental interactions. These findings
+  emphasize that the inherent physical meaning of input variables is paramount in meteorological deep
+  learning training. Integrating domain-knowledge-guided feature screening compels black-box models to
+  capture genuine thermodynamic mechanisms, ensuring predictions are physically sound rather than merely
+  statistically driven.'
+significance: 4
+cited_by: 0
+score: 26
+highlight: false
+added: '2026-11-30'
+source: weekly

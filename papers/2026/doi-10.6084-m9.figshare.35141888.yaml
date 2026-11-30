@@ -1,0 +1,67 @@
+id: doi-10.6084-m9.figshare.35141888
+title: Physically guided air temperature downscaling via causally informed spatial feature transformation
+authors:
+- Xiang Zhang
+- Jinxin Wu
+- Dunyue Cui
+- Yuanyuan Liu
+- Aminjon Gulakhmadov
+- Meilin Li
+- Xihui Gu
+- Rabindra Kumar Panda
+- Mahlatse Kganyago
+- Veber Afonso Figueiredo Costa
+- 남원호
+- José Marengo
+- Nengcheng Chen
+date: '2026-11-27'
+year: 2026
+venue: GIScience & Remote Sensing
+venue_type: journal
+ids:
+  doi: 10.6084/m9.figshare.35141888
+  openalex: W7240266989
+links:
+  paper: https://doi.org/10.6084/m9.figshare.35141888
+  pdf: https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2768580?needAccess=true
+orgs:
+- cma
+topic: downscaling
+type: model
+method:
+- rnn
+- cnn
+spatial:
+- regional
+data:
+- era5
+- stations
+status: research
+summary: Causally informed spatial-feature-transform network with LSTM residual correction downscales
+  daily 500 m air temperature, reaching RMSE 2.241 °C over 47 stations.
+abstract: High-resolution near-surface air temperature data are needed to characterize thermal variability
+  across heterogeneous landscapes. Integrating relationships among environmental predictors into deep
+  learning remains a challenge for meteorological downscaling. This study proposes a physically guided
+  causal spatial feature transform network (PGC-SFTNet) that combines causally informed predictor organization,
+  spatial feature modulation, and temporal residual correction. The Peter and Clark Momentary Conditional
+  Independence (PCMCI) algorithm identifies lagged conditional associations to organize dynamic predictors,
+  while static terrain covariates provide additional conditioning information. These predictor groups
+  guide hierarchical Spatial Feature Transform (SFT) layers within residual blocks, complemented by squeeze-and-excitation
+  channel recalibration. A long short-term memory (LSTM) network subsequently corrects prediction residuals
+  using seven-day sequences. Applied to the Pan-Yangtze River Delta, the framework generated daily air-temperature
+  fields on a nominal 500 m grid. Five-fold station-held-out evaluation for 2017 yielded a root-mean-square
+  error (RMSE) of 2.241 °C and a coefficient of determination (R2) of 0.937 across 16,039 station–day
+  pairs from 47 stations. Among the four learning-based models evaluated without contemporaneous air-temperature
+  input during base-model inference, corrected PGC-SFTNet achieved the lowest RMSE, compared with 2.489
+  °C for the corrected adapted terrain-guided attention network (A-TGAN). Residual correction reduced
+  RMSE by 11.8% on matched samples. Station-level diagnostics based on out-of-fold predictions further
+  showed a weaker association between elevation and prediction error than ERA5-Land, with correlation
+  coefficients of 0.426 and 0.941, respectively. A July 2017 heatwave case study illustrated regional
+  temperature evolution and local spatial variability. These findings support the integration of PCMCI-informed
+  predictor organization with spatial feature modulation for multi-source air-temperature downscaling
+  and regional thermal-environment assessment.
+significance: 3
+score: 22
+highlight: false
+added: '2026-11-30'
+source: weekly

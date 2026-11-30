@@ -5,11 +5,17 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/extremes-hazards/)
 
-1380 papers (11 ⭐). Newest first.
+1386 papers (11 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
 | 2026-12-01 | [From prediction to resilience: transferable and equitable AI for climate extremes in a data-unequal Anthropocene](https://doi.org/10.1016/j.cosust.2026.101734)<br><sub>Sevim Gökalp, Cavit Yeşilyurt · Current Opinion in Environmental Sustainability</sub> |  |  |
+| 2026-11-28 | [Physics-Informed Multimodal Machine Learning and Cross-Basin Generalization for Tropical Cyclone Rapid Intensification (1980–2026)](https://doi.org/10.5281/zenodo.24617715)<br><sub>Kepler Tsang · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
+| 2026-11-27 | [Data-driven Thunderstorm Detection for Sofia Airport Using Random Forest Model](https://doi.org/10.7546/crabs.2026.11.09)<br><sub>Denislav Bonchev, Nikolay Penov, Guergana Guerova · Proceedings of the Bulgarian Academy of Sciences</sub> |  |  |
+| 2026-11-26 | [Typhoon intensity forecasting using deep learning and physics-guided SHIPS-based predictors](https://doi.org/10.1038/s43247-026-04229-w)<br><sub>Xuhang Li, Jianfang Fei, Xiaogang Huang et al. · Communications Earth & Environment</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
+| 2026-11-25 | [An explainable machine learning framework for projecting wildfire susceptibility under SSP scenarios: Inland expansion in the Aegean Region of Türkiye](https://doi.org/10.1007/s11069-026-08548-1)<br><sub>Osman Orhan, Halil İbrahim Gündüz, Mehmet Özgür Çelik · Natural Hazards</sub> |  |  |
+| 2026-11-24 | [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680)<br><sub>Quyet M. Le, Ta Huu Chinh, Phong Nguyen Thanh et al. · International Journal of Climatology</sub> |  |  |
+| 2026-11-23 | [Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments](https://arxiv.org/abs/2611.31564)<br><sub>Yiding Luo, Rui Yuan, Shetian Xia et al.</sub> | University of Washington |  |
 | 2026-11-18 | [Improving extreme rainfall forecasts over the Western Ghats through terrain-aware WRF ensembles and machine learning](https://doi.org/10.1007/s00704-026-06743-5)<br><sub>K. Athira, Sarmistha Singh, Akhil Srivastava et al. · Theoretical and Applied Climatology</sub> |  |  |
 | 2026-11-18 | [Evaluation of machine-learning and deep-learning SPEI drought forecasts against persistence across timescales and lead times in Bangladesh](https://arxiv.org/abs/2611.25075)<br><sub>Mahir Ahnaf, Showmitra Kumar Sarkar</sub> |  | [code](https://github.com/mahirahnaf1727/bangladesh-spei-drought-forecasting) |
 | 2026-11-18 | [Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review](https://arxiv.org/abs/2611.23863)<br><sub>Gabriele Messori, Hiu-Wang Lau, Chenyu Dong et al.</sub> |  |  |
@@ -1392,6 +1398,9 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 ## Also relevant
 
+- [Short-Term Lightning Forecasting with Multi-Source Data Fusion: A Comparative Study of Graph Neural Networks](https://doi.org/10.3390/rs18234073) (2026)
+- [Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections](https://arxiv.org/abs/2611.35198) (2026)
+- [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](https://arxiv.org/abs/2611.30198) (2026)
 - [Urbanization Doubles Future Compound Heatwave Risk in the Yangtze River Delta Urban Agglomeration Based on a Machine Learning‐Statistical Hybrid Framework](https://doi.org/10.1029/2026gl123497) (2026)
 - [A data-driven machine learning approach to typhoon evacuation decision-making and system reliability evaluation of stochastic evacuation networks](https://doi.org/10.1007/s10479-026-07484-4) (2026)
 - [Explainable Machine Learning for Rare Fog Prediction at Ivato Airport](https://doi.org/10.5281/zenodo.24362147) (2026)

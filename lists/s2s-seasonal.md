@@ -5,13 +5,14 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/s2s-seasonal/)
 
-523 papers (19 ⭐). Newest first.
+524 papers (19 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-25 | [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296)<br><sub>Milad Panahi, Annalisa Bracco</sub> | Columbia University (LEAP, Lamont-Doherty) |  |
 | 2026-11-17 | [SeasonRainBench: Global Seasonal Precipitation](https://arxiv.org/abs/2611.22281)<br><sub>Qiuyan Sun, Mengxuan Chen, Haoyuan Liang et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-11-13 | [Extending weather forecasts from hours to weeks with teleconnection-aware graph neural networks](https://doi.org/10.21203/rs.3.rs-11430274/v1)<br><sub>Shan Zhao, Zhitiong Xiong, Xiao Xiang Zhu · Research Square</sub> | Technical University of Munich (TUM) |  |
-| 2026-11-13 | [Tracing Uncertainties of Extreme El Niño Prediction to Mesoscale Ocean Currents](https://arxiv.org/abs/2611.17854)<br><sub>Bo Qin, Zeyun Yang, Qiaofei Xue et al.</sub> |  |  |
+| 2026-11-13 | [Tracing Uncertainties of Extreme El Niño Prediction to Mesoscale Ocean Currents](https://arxiv.org/abs/2611.17854)<br><sub>Bo Qin, Zeyun Yang, Qiaofei Xue et al.</sub> | Fudan University (FuXi), Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-11-01 | [Subseasonal prediction of tropical cyclone activity in the machine-learning model FuXi-S2S](https://doi.org/10.1016/j.atmosres.2026.109427)<br><sub>Bowen Zhao, Rui Jin, Hui Yu et al. · Atmospheric Research</sub> | Fudan University (FuXi), China Meteorological Administration (CMA) |  |
 | 2026-10-27 | [Seasonal Prediction of Summer Accumulated Cyclone Energy over the Western North Pacific Using Causality-Informed Predictor Selection and a Convolutional Neural Network](https://doi.org/10.21203/rs.3.rs-11313293/v1)<br><sub>Chuhan Zheng, Li Tao, Guoqing Dong · Research Square</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-10-23 | [Leveraging Machine Learning and Climate Phase Analysis to Enhance Seasonal Forecasts of Cold Extremes](https://doi.org/10.1088/2515-7620/aeb8ea)<br><sub>Maxwell R.W. Beal, Upmanu Lall, Paul Block · Environmental Research Communications</sub> |  |  |
@@ -535,6 +536,7 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1) (2026)
 - [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1) (2026)
 - [Combined climate-mode regimes and South American precipitation anomalies: statistical inference and interpretable machine learning](https://doi.org/10.1007/s00382-026-08447-y) (2026)
 - [Seasonal hydropower forecast framework using a combination of deep learning and physics-based methods](https://doi.org/10.1029/2026wr044598) (2026)

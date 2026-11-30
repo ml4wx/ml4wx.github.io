@@ -1,0 +1,59 @@
+id: arxiv-2611.30866
+title: An exact and differentiable rewrite of a coupled weather and fire model
+authors:
+- John S. Schreck
+- John Dennis
+- Iris Linck
+- Maria Frediani
+- Pedro A. Jimenez Munoz
+- Matthew Rehme
+- Nihanth Cherukuru
+- David John Gagne
+date: '2026-11-23'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.30866'
+  openalex: W7239435851
+links:
+  paper: https://arxiv.org/abs/2611.30866
+  pdf: https://arxiv.org/pdf/2611.30866
+orgs:
+- ncar
+topic: infra-software
+topics:
+- hybrid-parameterization
+type: model
+method:
+- differentiable
+- physics-constrained
+timescale:
+- short
+spatial:
+- local
+data:
+- km-scale-sim
+status: research
+summary: AI coding agents rebuild the WRF-fire coupled model in PyTorch, matching Fortran bit-for-bit,
+  running five times faster on GPU and providing end-to-end gradients of fire spread to wind.
+abstract: AI is changing weather and climate prediction by replacing physical models with learned ones.
+  Here we show a different path, in which AI coding agents rebuild the physical model itself in a machine-learning
+  framework and reproduce its forecast bit for bit. We reconstruct selected configurations of the Weather
+  Research and Forecasting model and its coupled fire physics in PyTorch, treating every difference from
+  the corrected Fortran code as a bug. Across twelve hours of a Marshall Fire simulation, the two independently
+  advancing codes agree bit for bit at all 365 checkpoints, in the atmosphere, fire and firebrand particles.
+  This agreement holds when the code runs one operation at a time, with the Fortran code's mathematical
+  library. On a separate fast route, the reconstructed model runs about five times faster on one GPU than
+  the double-precision Fortran code on a 128-core CPU node. One backward pass maps the fire's sensitivity
+  to the wind at every grid point. In synthetic tests, its derivatives show how to change wind and fuel
+  moisture to correct a misplaced fire front. Neural networks replace the radiation and fire-spread calculations
+  in 24-hour coupled forecasts, and we measure their effect against the physical calculation. An established
+  model thus becomes fast, differentiable and open to learned components, with its tested calculation
+  intact.
+significance: 7
+score: 63
+highlight: true
+highlight_reason: Bit-for-bit differentiable PyTorch rewrite of WRF-Fire by AI agents, about 5x faster
+  on GPU, opens a new route to hybrid physics-ML models.
+added: '2026-11-30'
+source: weekly

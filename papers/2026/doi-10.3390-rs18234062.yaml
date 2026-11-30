@@ -1,0 +1,54 @@
+id: doi-10.3390-rs18234062
+title: 'C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting
+  over Northwest China'
+authors:
+- Dong Wei
+- Qiaoyi Lv
+- Hongfei Xie
+- Wenjing Di
+- Ziyan Liu
+date: '2026-11-25'
+year: 2026
+venue: Remote Sensing
+venue_type: journal
+ids:
+  doi: 10.3390/rs18234062
+  openalex: W7239760225
+links:
+  paper: https://doi.org/10.3390/rs18234062
+topic: nowcasting
+topics:
+- observations-remote-sensing
+type: model
+method:
+- rnn
+- cnn
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- satellite
+status: research
+summary: Satellite-only ConvLSTM and U-Net pipeline gives 0–2 h heavy-rain nowcasts over Northwest China,
+  but heavy-rain skill is zero on an unseen event.
+abstract: 'Heavy-rainfall nowcasting over the complex terrain of Northwest China is constrained by sparse
+  weather-radar coverage. We propose C2Rain, a satellite-only deep-learning method taking the brightness
+  temperatures (BTs) of seven FY-4B AGRI infrared and water-vapor channels as its sole input and producing
+  gridded 0–2 h precipitation through two stages: a Convolutional Long Short-Term Memory (ConvLSTM) extrapolates
+  the BT fields, and a dual-head U-Net retrieves the rain rate. Within-sample verification on 23 heavy
+  rainfall events (May–July 2024 FY-4B AGRI and CMPAS 1 h precipitation, dynamic boxes around rain cores)
+  gives a mean absolute error of 1.118 mm h−1 and critical success indices (CSIs) of 0.580, 0.491, 0.319,
+  and 0.151 at 0.1, 1, 5, and 10 mm h−1, versus 0.562, 0.395, 0, and 0 for persistence. Retraining with
+  all nine verification-event dates removed lowers the scores markedly (MAE 1.351; CSI 0.320, 0.069, 0,
+  0), revealing an in-sample component and the scarcity of independent heavy-rainfall supervision in a
+  single season. On an unseen out-of-season event (6 August 2024, all-true input), only limited light-rainfall
+  skill remains (CSI(0.1) = 0.121), and heavy-rainfall skill (≥5 mm h−1) is zero. C2Rain thus demonstrates
+  a feasible pure-satellite 0–2 h nowcasting pathway; multi-season data and event-wise separation are
+  required to establish skill beyond the warm season.'
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-11-30'
+source: weekly

@@ -587,6 +587,8 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 ## Also relevant
 
+- [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092) (2026)
+- [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)
 - [A hybrid BAG–CARIMA–GPM model for climate-induced shifts in the solar power potential based on PV and CPV technologies](https://doi.org/10.1016/j.nxener.2026.101195) (2026)
 - [Loss of snow persistence during late season drives snow-season shortening in Northeast China under global warming](https://doi.org/10.1038/s43247-026-04156-w) (2026)
