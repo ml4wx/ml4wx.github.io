@@ -1,0 +1,54 @@
+id: arxiv-2611.37369
+title: Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions
+authors:
+- Lewis Blunn
+- Alfie Bull Green
+- Tomas Wetherell
+- Ben Booth
+date: '2026-11-27'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.37369'
+  openalex: W7241672750
+links:
+  paper: https://arxiv.org/abs/2611.37369
+  pdf: https://arxiv.org/pdf/2611.37369
+orgs:
+- met-office
+topic: downscaling
+topics:
+- regional-km-scale
+type: model
+method:
+- cnn
+spatial:
+- regional
+- local
+data:
+- km-scale-sim
+status: research
+summary: A deep-learning downscaler trained on a few small patches transfers to unseen Paris-region areas,
+  improving 2.2 km temperature to 300 m by 5.6%.
+abstract: High-resolution weather information is needed to understand local variations in hazards and
+  impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning
+  downscaling offers a faster alternative by learning to reconstruct fine-scale weather patterns from
+  coarser model output. However, potential training datasets are available for only limited spatial domains,
+  especially as we move to higher-resolution, urban-scale predictions, and it remains unclear whether
+  the relationships they learn can be transferred reliably to locations with different land-surface and
+  topographic characteristics. Here we show that a deep-learning model trained on only a few small areas
+  can downscale near-surface air temperature from 2.2 km to 300 m resolution across previously unseen
+  locations within the Paris region. Fine-scale temperature patterns associated with urban surfaces, water
+  and terrain generalise rapidly, while overall performance stabilises after training on approximately
+  five spatial patches and improves on the 2.2 km model by 5.6%. Successful transfer requires explicit
+  high-resolution information about the land surface and the differences between coarse- and fine-resolution
+  topography. The model generalises well to slopes outside its training range, but training solely on
+  low-lying areas produces a warm bias over higher terrain, showing that representative elevation regimes
+  remain necessary. These results identify the physical information and modest spatial diversity needed
+  for transferable machine-learning downscaling, supporting its use to extend high-resolution weather
+  information across regions where local training simulations are limited.
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-07'
+source: weekly

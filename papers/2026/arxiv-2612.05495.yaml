@@ -1,0 +1,57 @@
+id: arxiv-2612.05495
+title: 'IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral
+  sensors'
+authors:
+- Simone Raciti
+- Michele Martinazzo
+- Giovanni De Cillis
+- Alberto Ortolani
+- Cristina Sgattoni
+- Stefano Della Fera
+- Tiziano Maestri
+- Guido Masiello
+- Alberto Carrassi
+date: '2026-12-03'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.05495'
+  openalex: W7242643614
+links:
+  paper: https://arxiv.org/abs/2612.05495
+  pdf: https://arxiv.org/pdf/2612.05495
+orgs:
+- university-of-reading
+topic: observations-remote-sensing
+topics:
+- data-assimilation
+type: model
+method:
+- transformer
+- rnn
+spatial:
+- global
+data:
+- satellite
+- other
+status: research
+summary: IRRADIA, an attention and LSTM emulator of an infrared radiative transfer model, reproduces hyperspectral
+  radiances within instrument noise for 90% of tests in about 0.3 ms.
+abstract: Neural emulators of radiative transfer are attractive observation operators for data assimilation
+  because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a deep-learning
+  emulator of Radiative Transfer Model (RTM) that encodes the atmospheric state into a physically consistent
+  latent representation, built by combining an MLP and an LSTM, from which the radiance spectrum is generated.
+  The MLP encodes the surface variables and initialises an LSTM, which then processes the vertical profiles.
+  A cross-attention mechanism finally links this latent representation with the spectral channels. The
+  loss function is augmented with a Spectral Angle Mapper (SAM) term that constrains spectral shape, which
+  we show to be instrumental in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere
+  radiances over 100--1\,600~$\mathrm{cm^{-1}}$ (4\,167 channels) simulated by RTM $σ$-FORUM, in the context
+  of ESA's FORUM mission. The SAM term roughly halves the error spread in every band; 90\% of test errors
+  fall within instrument noise, and a full spectrum takes $\approx 0.3$~ms. Attention proves essential
+  for reproducing the reference Jacobians, which emerge without explicit supervision. The design transfers
+  directly to other hyperspectral infrared sounders. fammi testo da copiare ed incollare, non codice.
+significance: 3
+score: 22
+highlight: false
+added: '2026-12-07'
+source: weekly

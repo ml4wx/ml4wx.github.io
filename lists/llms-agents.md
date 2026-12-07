@@ -5,10 +5,14 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/llms-agents/)
 
-93 papers (0 ⭐). Newest first.
+97 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-02 | [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729)<br><sub>Valentine G. Anantharaj, Isabella Maria Dulá Razzolini</sub> | ECMWF, Stanford University, Oak Ridge National Laboratory | [code](https://github.com/anantharajvg/xnr1k-vod2uv-recovery) |
+| 2026-12-02 | [Axolotl: Generation of Area Forecast Discussions From AI Weather Models](https://arxiv.org/abs/2612.03043)<br><sub>Aristeidis Panos, John Bronskill, Rupert Menneer et al.</sub> | Google DeepMind, Microsoft Research (AI for Science), NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), University of Cambridge (Aardvark) |  |
+| 2026-12-01 | [A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences](https://arxiv.org/abs/2612.00613)<br><sub>Bayley Knights, Erick Giovani Sperandio Nascimento</sub> | Microsoft Research (AI for Science), ECMWF |  |
+| 2026-11-30 | [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428)<br><sub>Dmitrii Pantiukhin, Ivan Kuznetsov, Kacper Nowak et al.</sub> |  |  |
 | 2026-11-14 | [Does a completed simulation run mean a usable urban wind result for AI agents?](https://arxiv.org/abs/2611.19385)<br><sub>Zhongke Qu, Yunwei Zhang, Junwei Su et al.</sub> |  |  |
 | 2026-11-03 | [Can Large Language Models Review the Scientific Literature? A Test Against a 102-Article Benchmark](https://arxiv.org/abs/2611.05459)<br><sub>Abdullah Al Kalbani, David M. Schultz, Alexandra K. Anderson-Frey et al.</sub> | Google Research, University of Washington | [code](https://github.com/abx40/spanish-plume-llm-literature-review) |
 | 2026-11-03 | [False Reassurance in LLM Severe-Weather Guidance: A Replayable Evaluation Against Real NWS Alerts](https://arxiv.org/abs/2611.05290)<br><sub>Kadharmoideen Fadurudeen</sub> |  |  |

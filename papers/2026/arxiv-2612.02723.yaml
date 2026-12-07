@@ -1,0 +1,63 @@
+id: arxiv-2612.02723
+title: Observation-space verification of AI weather models in JEDI
+authors:
+- Clémentine Hardy Gas
+- Yannick Trémolet
+- François Hébert
+- Liam Adams
+- Fábio Diniz
+- Steven Vahl
+- Thomas Auligné
+- Dale M. Barker
+date: '2026-12-01'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.02723'
+  openalex: W7242345843
+links:
+  paper: https://arxiv.org/abs/2612.02723
+  pdf: https://arxiv.org/pdf/2612.02723
+orgs:
+- ncar
+topic: benchmarks-data-eval
+topics:
+- data-assimilation
+type: evaluation
+timescale:
+- short
+spatial:
+- global
+data:
+- nwp-analysis
+- satellite
+- stations
+status: research
+summary: Adds an AI-model interface to JEDI to compare AIFS and NeuralGCM against radiosonde, aircraft
+  and satellite observations, showing AIFS often matches or beats MPAS in observation space.
+abstract: 'Machine-learning weather models now forecast the atmosphere about as well as conventional physics-based
+  models when both are compared with gridded reanalyses. Using them in data assimilation, where forecasts
+  are combined with observations to estimate the state of the atmosphere, requires a stricter test: their
+  forecasts must reproduce what real instruments measure when converted into the observed quantities by
+  the same software that the assimilation system uses. We add to the Joint Effort for Data assimilation
+  Integration (JEDI) a generic interface through which a forecast model is run while JEDI computes the
+  simulated observations along the forecast. We use it to compare two versions of the European Centre
+  for Medium-Range Weather Forecasts Artificial Intelligence Forecasting System (AIFS), with 13 pressure
+  levels and 137 model levels, and the hybrid NeuralGCM model with a physics-based model, the Model for
+  Prediction Across Scales (MPAS). Observation-minus-forecast (O-F) departures for radiosondes, aircraft,
+  satellite winds and satellite radiances are computed over daily 30-hour forecasts in July 2026, without
+  assimilating any observations. For cloud-free scenes over the ocean and below the stratosphere, the
+  machine-learning forecasts are as close to or closer to the observations than the physics-based reference
+  for most observation types, and this is not explained by a loss of forecast variability. Elsewhere,
+  the differences come mainly from how the model state is presented to the observation calculations: the
+  number of vertical levels, the height of the model top, how often forecast states are provided, and
+  quantities the models do not predict, cloud in particular. The 137-level AIFS meets our screening criteria
+  for most observation types. The results show which observations each model can already support in data
+  assimilation and which require further development.'
+significance: 6
+score: 59
+highlight: true
+highlight_reason: Observation-space verification of AIFS and NeuralGCM in JEDI is a key step toward using
+  AI models in data assimilation.
+added: '2026-12-07'
+source: weekly

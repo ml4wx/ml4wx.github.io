@@ -5,10 +5,13 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/benchmarks-data-eval/)
 
-200 papers (14 ⭐). Newest first.
+203 papers (16 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-03 | [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939)<br><sub>Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten et al.</sub> | NASA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Columbia University (LEAP, Lamont-Doherty), Environment and Climate Change Canada (ECCC) |  |
+| 2026-12-01 | ⭐ [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723)<br><sub>Clémentine Hardy Gas, Yannick Trémolet, François Hébert et al.</sub> | NSF NCAR / UCAR |  |
+| 2026-11-28 | ⭐ [Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency](https://arxiv.org/abs/2611.38495)<br><sub>Ian Baxter, Katharine Rucker, Bingrui Wu et al.</sub> | ECMWF, University of Chicago |  |
 | 2026-11-12 | [A Validation Framework for Machine Learning Emulation of Integrated Assessment Models](https://doi.org/10.5281/zenodo.24157785)<br><sub>Georgia Ray, Rossella Arcucci, Hamish Beath et al. · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-11-02 | [Tropical Cyclone-Following Dataset for Limited-Area Machine Learning Applications](https://arxiv.org/abs/2611.03925)<br><sub>Minh-Khanh Luong, Chanh Kieu</sub> | Google DeepMind |  |
 | 2026-10-31 | [AI for Climate Change Prediction and Environmental Monitoring: A Systematic Review 2018-2026](https://doi.org/10.5281/zenodo.23971438)<br><sub>Nidhi Raghav, Meenakshi Singh · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
@@ -212,6 +215,10 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 ## Also relevant
 
+- [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729) (2026)
+- [Validation of the atmospheric emulator AI2 Climate Emulator v2 (ACE2) for climate studies](https://doi.org/10.5194/egusphere-2026-5686) (2026)
+- [Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges](https://arxiv.org/abs/2611.40450) (2026)
+- [AI Climate Emulators Reproduce Their Parents' Temperature Extremes but Lose Land Memory](https://arxiv.org/abs/2611.40084) (2026)
 - [Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review](https://arxiv.org/abs/2611.23863) (2026)
 - [SeasonRainBench: Global Seasonal Precipitation](https://arxiv.org/abs/2611.22281) (2026)
 - [Trade-offs in deep learning approaches for precipitation downscaling across weather regimes](https://doi.org/10.1038/s41598-026-80185-x) (2026)

@@ -5,11 +5,20 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/extremes-hazards/)
 
-1386 papers (11 ⭐). Newest first.
+1395 papers (11 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [Multi-source hail size estimation in Germany using tree-based machine learning](https://doi.org/10.5194/egusphere-2026-5854)<br><sub>Amruta Vurakaranam, Christian Berndt, Katharina Lengfeld et al.</sub> | Deutscher Wetterdienst (DWD) |  |
+| 2026-12-04 | [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z)<br><sub>Wei Dong, XiaoJing Jia, Ruowen Yang et al. · npj Clean Air</sub> | Tsinghua University (NowcastNet) |  |
+| 2026-12-04 | [Hybrid statistical–machine learning framework for trend analysis and extreme monthly rainfall frequency modeling in Delhi](https://doi.org/10.1007/s44274-026-01223-z)<br><sub>Owais Ahmad Parray, Adnan Ilahi Bhat, Ajmal Hussain et al. · Discover Environment</sub> |  |  |
+| 2026-12-04 | [Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control](https://arxiv.org/abs/2612.06740)<br><sub>Pumeng Lyu, Nicholas Chin, James Franke et al.</sub> | University of Chicago |  |
+| 2026-12-03 | [Integrated Rainfall Prediction and Hydrometeorological Hazard Assessment in Sikkim](https://doi.org/10.64388/ire1726191)<br><sub>Anjana Timsina, Sumitra Das · Iconic Research and Engineering Journals</sub> |  |  |
+| 2026-12-02 | [Wildfire Occurrence Prediction for CONUS Using the UNet3+ Deep Learning Model and Weather Data](https://doi.org/10.1175/aies-d-25-0127.1)<br><sub>Bethany L. Earnest, Amy McGovern, Christopher D. Karstens · Artificial Intelligence for the Earth Systems</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), University of Oklahoma (AI2ES) |  |
+| 2026-12-01 | [Enhanced Deep Learning-Based Tropical Cyclone Detection Using Multi-Spectral Himawari-8/9 Satellite Imagery and Temporal Information Derived from Atmospheric Motion Vectors over the Western North Pacific](https://doi.org/10.5194/egusphere-2026-5790)<br><sub>Thanh Ha Do, The Son Phan, Tien Du Duc</sub> |  |  |
+| 2026-12-01 | [A physics-enhanced cascade deep learning framework for retrieving fine-scale tropical cyclone surface winds over complex terrain](https://doi.org/10.1038/s44304-026-00288-3)<br><sub>Sirong Huang, Peiyan Chen, Hui Yu et al. · npj natural hazards.</sub> | China Meteorological Administration (CMA) |  |
 | 2026-12-01 | [From prediction to resilience: transferable and equitable AI for climate extremes in a data-unequal Anthropocene](https://doi.org/10.1016/j.cosust.2026.101734)<br><sub>Sevim Gökalp, Cavit Yeşilyurt · Current Opinion in Environmental Sustainability</sub> |  |  |
+| 2026-11-29 | [Observation‐Constrained Projections Reveal Reduced Intensification of Humid Heat Extremes Under Climate Change](https://doi.org/10.1029/2026ef008337)<br><sub>Lei Yao, Guoyong Leng, Linfei Yu et al. · Earth s Future</sub> |  |  |
 | 2026-11-28 | [Physics-Informed Multimodal Machine Learning and Cross-Basin Generalization for Tropical Cyclone Rapid Intensification (1980–2026)](https://doi.org/10.5281/zenodo.24617715)<br><sub>Kepler Tsang · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-11-27 | [Data-driven Thunderstorm Detection for Sofia Airport Using Random Forest Model](https://doi.org/10.7546/crabs.2026.11.09)<br><sub>Denislav Bonchev, Nikolay Penov, Guergana Guerova · Proceedings of the Bulgarian Academy of Sciences</sub> |  |  |
 | 2026-11-26 | [Typhoon intensity forecasting using deep learning and physics-guided SHIPS-based predictors](https://doi.org/10.1038/s43247-026-04229-w)<br><sub>Xuhang Li, Jianfang Fei, Xiaogang Huang et al. · Communications Earth & Environment</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
@@ -1398,6 +1407,12 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 ## Also relevant
 
+- [Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage](https://arxiv.org/abs/2612.06178) (2026)
+- [DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting](https://arxiv.org/abs/2612.05292) (2026)
+- [Explainable Machine Learning for Climate Risk Forecasting: Interpretable Analysis of Extreme Climate Events Using SHAP and LIME](https://doi.org/10.63503/j.ijssic.2026.277) (2026)
+- [Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events](https://arxiv.org/abs/2612.00839) (2026)
+- [Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates](https://arxiv.org/abs/2612.00055) (2026)
+- [Subseasonal Predictability and Atmospheric Dynamics of the 2025 Los Angeles Wildfires Revealed by Hybrid Machine-Learning Simulations](https://arxiv.org/abs/2611.40166) (2026)
 - [Short-Term Lightning Forecasting with Multi-Source Data Fusion: A Comparative Study of Graph Neural Networks](https://doi.org/10.3390/rs18234073) (2026)
 - [Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections](https://arxiv.org/abs/2611.35198) (2026)
 - [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](https://arxiv.org/abs/2611.30198) (2026)

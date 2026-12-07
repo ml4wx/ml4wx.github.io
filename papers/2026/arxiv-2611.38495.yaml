@@ -1,0 +1,58 @@
+id: arxiv-2611.38495
+title: 'Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply
+  physical consistency'
+authors:
+- Ian Baxter
+- Katharine Rucker
+- Bingrui Wu
+- Pedram Hassanzadeh
+- Tiffany Shaw
+date: '2026-11-28'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.38495'
+links:
+  paper: https://arxiv.org/abs/2611.38495
+  pdf: https://arxiv.org/pdf/2611.38495
+orgs:
+- ecmwf
+- university-of-chicago
+topic: benchmarks-data-eval
+topics:
+- climate-analysis-attribution
+type: evaluation
+timescale:
+- climate
+spatial:
+- global
+data:
+- era5
+- cmip
+status: research
+summary: Evaluates AIMIP climate emulators on 1981-2014 trends, finding good training-period fit does
+  not guarantee physical consistency, e.g. CO2-driven trends and stratospheric cooling errors.
+abstract: AI-based weather and climate models (AIWCMs) from the AI Model Intercomparison Project (AIMIP),
+  capable of stable decadal emulation, are evaluated against 1981-2014 temperature and circulation trends
+  in ERA5 and physics-based simulations, and over their 2015-2024 testing period. The best AIWCMs capture
+  land warming and the vertical structure of tropical warming comparably to physics-based models, while
+  others produce little warming. This results in an AIWCM intermodel spread in thermodynamic trends 2-6
+  times that of physics-based models. AIWCMs reproduce the patterns of observed circulation trends, including
+  the poleward shift of the austral summer jet, a European summer wave train trend, and the Matsuno-Gill
+  response to tropical Pacific sea surface temperatures (SSTs), with comparable spread to physics-based
+  models. Most AIWCMs shift the jet poleward consistently with their upper-level subtropical warming,
+  as in reanalysis, though some do so without the accompanying temperature-gradient trend. However, they
+  systematically underestimate the magnitudes of regional circulation trends, even with these trends present
+  in their training data. Because ERA5 contains the full forced response, agreement with observed trends
+  does not by itself imply physical consistency. Most AIWCMs cool the lower stratosphere despite lacking
+  the forcing inputs that cause it. Only cBottle-1-3 reproduces the quasi-biennial oscillation, and only
+  during its training period. A CO2-ablation test shows that ACE2-ERA5 reproduces the thermodynamic and
+  jet trends shown here through CO2, whereas physics-based models primarily attribute them to SSTs. Reproducing
+  the training record is therefore necessary but not sufficient for trusting AIWCMs outside it.
+significance: 7
+score: 63
+highlight: true
+highlight_reason: First broad benchmark of AIMIP AI climate models' trends and physical consistency; reveals
+  large spread and caveats about training-record skill.
+added: '2026-12-07'
+source: weekly

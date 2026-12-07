@@ -5,10 +5,14 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/post-processing/)
 
-693 papers (3 ⭐). Newest first.
+697 papers (3 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-01 | [A Sensitivity Study of Conditional Density Estimators for Bias-Correcting Climate Model Data](https://scholarworks.uark.edu/mascuht/15)<br><sub>Colin Fisher · Journal of the Arkansas Academy of Science</sub> |  |  |
+| 2026-12-01 | [Quantile U-Net-Based Correction of 10-m Wind Speed Forecasts in Hunan Incorporating Terrain Constraints and an Adaptive Damping Mechanism](https://doi.org/10.3390/atmos17121192)<br><sub>Pei Wu, Fei Huo, Lintao Li et al. · Atmosphere</sub> |  |  |
+| 2026-12-01 | [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898)<br><sub>Lin Wang, Hong‐Li Ren, Yaqiang Wang et al. · Environmental Research Letters</sub> | China Meteorological Administration (CMA) |  |
+| 2026-11-29 | [Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration](https://arxiv.org/abs/2611.39581)<br><sub>Ziyu Zhou, Jianyu Lai, Tian Zhou et al.</sub> |  |  |
 | 2026-11-24 | [Spatially explicit assessment of machine learning post-processing of daily precipitation forecasts – a multimodel approach](https://doi.org/10.5194/egusphere-2026-7158-v1)<br><sub>Gabriel Stachura, Bogdan Bochenek, Piotr Sekuła et al.</sub> |  |  |
 | 2026-11-24 | [MPC-Net: A Physics-Coupled Deep Learning Framework for Boundary Layer Parameterization Correction in Radiation Fog](https://doi.org/10.1109/tpami.2026.3756982)<br><sub>Ling Tan, Zixuan Xiong, Sen Qian · IEEE Transactions on Pattern Analysis and Machine Intelligence</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-11-24 | [Post-processing solar irradiance forecasts using deep learning with gridded numerical weather prediction inputs](https://doi.org/10.1016/j.adapen.2026.100325)<br><sub>Shanlin Chen, Jiannong Fang, Fernando Porté‐Agel · Advances in Applied Energy</sub> |  |  |
@@ -705,6 +709,8 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 ## Also relevant
 
+- [Climate change impacts on potato late blight and early blight risk in northwestern Spain: A bias-corrected regional climate and epidemiological modelling approach](https://doi.org/10.1016/j.cliser.2026.100768) (2026)
+- [Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model](https://arxiv.org/abs/2612.02711) (2026)
 - [Improving extreme rainfall forecasts over the Western Ghats through terrain-aware WRF ensembles and machine learning](https://doi.org/10.1007/s00704-026-06743-5) (2026)
 - [Distribution-Free Uncertainty Quantification for Weather Forecasting: Conformal Prediction Under Spatiotemporal Dependence](https://arxiv.org/abs/2611.24329) (2026)
 - [Improving Tropical Cyclone Forecasts through Objective Ensemble Track-Error Reduction](https://arxiv.org/abs/2611.20251) (2026)

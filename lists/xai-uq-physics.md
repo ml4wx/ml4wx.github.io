@@ -5,10 +5,13 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/xai-uq-physics/)
 
-199 papers (4 ⭐). Newest first.
+202 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-02 | [Explainable Machine Learning for Climate Risk Forecasting: Interpretable Analysis of Extreme Climate Events Using SHAP and LIME](https://doi.org/10.63503/j.ijssic.2026.277)<br><sub>Nidhi Malik, Purab Gupta, Rujul Bakshi · International Journal on Smart & Sustainable Intelligent Computing</sub> |  |  |
+| 2026-12-02 | [Causal collapse in autoregressive AI emulators of the coupled Earth system](https://arxiv.org/abs/2612.03601)<br><sub>Elizabeth A. Barnes, Lucas Howard, Karen A. McKinnon</sub> |  |  |
+| 2026-12-01 | [A stage-by-stage checklist for responsible AI in weather and climate modelling](https://arxiv.org/abs/2612.01953)<br><sub>Amirpasha Mozaffari, Filippo Dainelli, Marina Castaño et al.</sub> | Microsoft Research (AI for Science) |  |
 | 2026-11-26 | [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1)<br><sub>Le Duc, Izza Nur Rahman, Yohei Sawada · Research Square</sub> |  |  |
 | 2026-11-23 | [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064)<br><sub>Jacob B. Landsberg, Devin M. McAfee, M. A. Fernandez et al.</sub> |  |  |
 | 2026-11-18 | [Auditing Learned Dynamics in Weather Models](https://arxiv.org/abs/2611.25119)<br><sub>Skylar Gu, Christina Last</sub> | Google DeepMind |  |
@@ -211,7 +214,10 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 ## Also relevant
 
+- [UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction](https://doi.org/10.1029/2026jd048095) (2026)
 - [From prediction to resilience: transferable and equitable AI for climate extremes in a data-unequal Anthropocene](https://doi.org/10.1016/j.cosust.2026.101734) (2026)
+- [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) (2026)
+- [Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models](https://arxiv.org/abs/2611.38793) (2026)
 - [Emulator‐Expanded Projections Reveal Structure in Antarctic Sea Level Uncertainty](https://doi.org/10.1029/2026gl123774) (2026)
 - [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680) (2026)
 - [Interpretable Prototype-Conditioned Adaptation for Weather Forecasting](https://arxiv.org/abs/2611.25848) (2026)
@@ -376,7 +382,7 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 - [Adversarial Attacks on Downstream Weather Forecasting Models: Application to Tropical Cyclone Trajectory Prediction](https://arxiv.org/abs/2510.10140) (2025)
 - [Explainable deep learning for rainfall prediction: A CNN-XGBoost hybrid approach in the northern region of Bangladesh](https://doi.org/10.1007/s00521-025-11646-z) (2025)
 - [Uncertainty Analysis in Deep Evidential Learning for Radar-Based Weather Nowcasting](https://doi.org/10.1109/radarconf2559087.2025.11205055) (2025)
-- [Deep learning the sources of MJO predictability: a spectral view of learned features](https://arxiv.org/abs/2510.03582) (2025)
+- [Deep learning the sources of MJO predictability: a spectral view of learned features](https://doi.org/10.1093/pnasnexus/pgag401) (2025)
 - [Application of an Interpretable Prototypical-Part Network to Subseasonal to Seasonal Climate Prediction over North America](https://doi.org/10.1175/aies-d-24-0021.1) (2025)
 - [Interpretable Machine Learning‐Based Radiation Emulation for ICON](https://doi.org/10.1029/2024jh000501) (2025)
 - [Uncertainty-aware deep learning for wildfire danger forecasting](https://doi.org/10.1088/3049-4753/ae89b9) (2025)

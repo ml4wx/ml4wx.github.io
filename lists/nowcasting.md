@@ -5,10 +5,15 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/nowcasting/)
 
-849 papers (8 ⭐). Newest first.
+854 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-05 | [UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction](https://doi.org/10.1029/2026jd048095)<br><sub>Junlin Fang, Suting Chen, Xi Chen et al. · Journal of Geophysical Research Atmospheres</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
+| 2026-12-03 | [DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting](https://arxiv.org/abs/2612.05292)<br><sub>Kaiyi Xu, Junchao Gong, Wenxiao Zhao et al.</sub> | Shanghai Artificial Intelligence Laboratory |  |
+| 2026-12-02 | [Deep learning image-to-image methods for intraday solar forecasting using geostationary satellite imagery](https://doi.org/10.1016/j.solener.2026.115233)<br><sub>Nicolas Chea, Sylvain Cros, Amar Meddahi et al. · Solar Energy</sub> |  |  |
+| 2026-12-01 | [Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model](https://arxiv.org/abs/2612.02711)<br><sub>Chau-Lam Yu, Harish Baki, Sukanta Basu</sub> | NVIDIA, ECMWF |  |
+| 2026-12-01 | [Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events](https://arxiv.org/abs/2612.00839)<br><sub>Zhaowei Li, Yixiong Chen, Yin Tao et al.</sub> | Deutscher Wetterdienst (DWD) |  |
 | 2026-11-27 | [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107)<br><sub>Junzhe Ren, Qi Liu, Weiwei Wang et al. · Remote Sensing</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-11-26 | [Short-Term Lightning Forecasting with Multi-Source Data Fusion: A Comparative Study of Graph Neural Networks](https://doi.org/10.3390/rs18234073)<br><sub>Lu Zhang, Jiping Guan, Zeming Zhou et al. · Remote Sensing</sub> |  |  |
 | 2026-11-25 | [C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting over Northwest China](https://doi.org/10.3390/rs18234062)<br><sub>Dong Wei, Qiaoyi Lv, Hongfei Xie et al. · Remote Sensing</sub> |  |  |

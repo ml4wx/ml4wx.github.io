@@ -1,0 +1,55 @@
+id: doi-10.3390-rs18234156
+title: Sea Surface Wind Speed Estimation from Underwater Ambient Noise Using a Two-Dimensional Convolutional
+  Neural Network
+authors:
+- Lei Xie
+- Nianbo Jiang
+- Zongwei Liu
+- Liangqiu Zhang
+date: '2026-11-30'
+year: 2026
+venue: Remote Sensing
+venue_type: journal
+ids:
+  doi: 10.3390/rs18234156
+  openalex: W7241949413
+links:
+  paper: https://doi.org/10.3390/rs18234156
+  pdf: https://www.mdpi.com/2072-4292/18/23/4156/pdf
+topic: observations-remote-sensing
+type: model
+method:
+- cnn
+spatial:
+- regional
+data:
+- other
+- era5
+status: research
+summary: A 2D CNN estimates sea surface wind speed from underwater ambient noise spectra in the South
+  China Sea, reaching RMSE 1.37 m/s against ERA5.
+abstract: Sea surface wind speed is an important variable in momentum and energy exchange across the air–sea
+  interface. The underwater wind-related ambient noise spectrum varies with sea surface wind speed, which
+  provides an acoustic basis for wind speed estimation. Conventional empirical models estimate wind speed
+  from noise spectrum levels at an individual frequency using fixed empirical relationships, thereby limiting
+  the use of multiband spectral information and leaving the estimates sensitive to non-wind noise (such
+  as shipping and rainfall noise). This study develops a two-dimensional convolutional neural network
+  to estimate sea surface wind speed from time–frequency matrices of underwater noise spectrum levels.
+  The convolutional layers extract local patterns across adjacent time frames and frequency bands, and
+  the network is trained using a Huber loss. The evaluation uses approximately nine months of underwater
+  acoustic data acquired in the South China Sea. Under random and chronological data splits, the proposed
+  model estimates wind speed with root-mean-square errors (RMSEs) of 1.37 and 1.41 m/s, respectively,
+  using wind speed data at 10 m above the sea surface from the fifth-generation European Centre for Medium-Range
+  Weather Forecasts (ECMWF) reanalysis (ERA5 reanalysis wind speed) as the reference. By contrast, the
+  8 kHz empirical model yields an RMSE of 3.74 m/s when data quality control is applied to reduce non-wind
+  interference. Frequency-band masking and t-distributed stochastic neighbor embedding (t-SNE) visualization
+  are used to examine the sensitivity of the network and the relationship between learned features and
+  wind speed, respectively. The frequency-band masking experiment reveals the network sensitivity to different
+  input frequency bands, while t-SNE visualization suggests that the learned features distinguish samples
+  with different wind speeds.
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly
