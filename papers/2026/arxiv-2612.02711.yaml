@@ -1,0 +1,60 @@
+id: arxiv-2612.02711
+title: Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting
+  Using a Tabular Foundation Model
+authors:
+- Chau-Lam Yu
+- Harish Baki
+- Sukanta Basu
+date: '2026-12-01'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.02711'
+links:
+  paper: https://arxiv.org/abs/2612.02711
+  pdf: https://arxiv.org/pdf/2612.02711
+orgs:
+- nvidia
+- ecmwf
+topic: nowcasting
+topics:
+- post-processing
+type: model
+method:
+- transformer
+- classical-ml
+timescale:
+- nowcast
+spatial:
+- local
+- regional
+data:
+- stations
+- nwp-analysis
+status: research
+summary: TabPFN combines New York Mesonet observations with HRRR forecasts for six-hour wind gust nowcasting,
+  beating persistence, raw HRRR, and both single-source baselines.
+abstract: 'Nowcasting of extreme convective wind gusts remains challenging because of their rapid evolution
+  and highly localized occurrence. Existing approaches generally rely on two complementary sources of
+  predictability: recent surface observations, which capture local atmospheric boundary layer conditions,
+  and numerical weather prediction (NWP) forecasts, which provide forward-looking guidance on the mesoscale
+  and synoptic-scale evolution of the atmosphere. In this study, we develop a hybrid wind gust nowcasting
+  framework based on the Tabular Prior-data Fitted Network (TabPFN), a pretrained foundation model for
+  tabular prediction. The framework uses near-surface observations from the New York State Mesonet (NYSM)
+  in conjunction with archived forecasts from the High-Resolution Rapid Refresh (HRRR) model. To account
+  for spatial variability, we further augment the predictors with neighborhood-based lagged cross-correlations
+  derived from historical NYSM observations. We evaluate the framework against four baselines: (i) persistence,
+  (ii) raw HRRR gust potential, (iii) TabPFN-based statistical postprocessing of HRRR guidance, and (iv)
+  TabPFN-based prediction using NYSM observations alone. Backtesting results show that the hybrid framework
+  outperforms all four baselines over the entire six-hour forecast horizon and better captures the spatiotemporal
+  evolution of extreme wind gust events. Feature importance analysis reveals a gradual shift in predictor
+  importance with forecast lead time. Recent surface observations dominate the short-lead predictions,
+  whereas HRRR-derived predictors become increasingly important beyond 2-3 hours and eventually dominate.
+  These findings demonstrate the promise of pretrained tabular foundation models as computationally efficient
+  tools for wind gust nowcasting, because they integrate the complementary sources of predictability from
+  recent observations and NWP guidance.'
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-07'
+source: weekly

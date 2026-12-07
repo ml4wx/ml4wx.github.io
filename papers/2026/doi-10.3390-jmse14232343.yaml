@@ -1,0 +1,59 @@
+id: doi-10.3390-jmse14232343
+title: 'Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the
+  Bohai and Yellow Seas'
+authors:
+- Bin Wang
+- Wei Zhang
+- Song Gao
+- Donglin Guo
+- Wenbo Li
+- Rui Li
+date: '2026-12-04'
+year: 2026
+venue: Journal of Marine Science and Engineering
+venue_type: journal
+ids:
+  doi: 10.3390/jmse14232343
+  openalex: W7242578056
+links:
+  paper: https://doi.org/10.3390/jmse14232343
+topic: regional-km-scale
+topics:
+- global-medium-range
+type: model
+method:
+- transformer
+timescale:
+- medium
+spatial:
+- regional
+data:
+- era5
+- nwp-analysis
+status: pre-operational
+summary: Boundary-aware multi-step training for a FourCastNet-based regional model over the Bohai and
+  Yellow Seas cuts 120 h U10 RMSE from 2.2 to about 1.0 m/s.
+abstract: 'Regional high-resolution weather forecasting is crucial for complex coastal zones, but remains
+  highly sensitive to boundary conditions. Data-driven regional AI models often suffer from a training–inference
+  mismatch, leading to internal dynamic degradation. To address this, we propose a boundary-aware multi-step
+  training (BAMST) strategy based on the FourCastNet architecture and a 30-year WRF-ERA5 dataset. By integrating
+  a linear soft-blending buffer and a time-decayed loss, BAMST continuously injects target-time reference
+  boundary fields during the autoregressive rollout in the training phase, enforcing consistent boundary
+  handling between training and inference. Evaluated strictly over the interior domain to eliminate boundary
+  leakage under perfect future boundaries, BAMST suppresses error accumulation: at 120 h lead time, the
+  root-mean-square error (RMSE) for U10 is reduced to approximately 1.0 m/s (compared to 2.2 m/s for the
+  baseline), the RMSE for T2M is reduced to approximately 1.5 K (compared to 4.6 K for the baseline),
+  and the Z500 RMSE remains around 8 gpm (versus 42 gpm for the baseline). Spectral analysis indicates
+  that BAMST retains more high-frequency energy. However, under non-truth boundaries, the model’s skill
+  degrades to persistence levels at longer lead times (72–120 h), highlighting its reliance on high-quality
+  time-evolving boundary forcing. In an encouraging short-period operational test driven by the European
+  Centre for Medium-Range Weather Forecasts (ECMWF, hereafter EC) from August to September 2026, BAMST
+  exhibits comparable overall RMSE to EC while demonstrating potential for capturing localized strong-wind
+  peaks of 16.5 m/s (closely matching the observed 16.3 m/s, whereas EC underestimated it at 14 m/s).
+  Furthermore, the model generates a 120 h forecast on a single Nvidia L20 GPU in just 4 s.'
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly

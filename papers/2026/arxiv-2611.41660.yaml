@@ -1,0 +1,53 @@
+id: arxiv-2611.41660
+title: 'VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble'
+authors:
+- Zhewen Hou
+- Chuang Wang
+date: '2026-11-30'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.41660'
+  openalex: W7241983019
+links:
+  paper: https://arxiv.org/abs/2611.41660
+  pdf: https://arxiv.org/pdf/2611.41660
+orgs:
+- ecmwf
+topic: s2s-seasonal
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- neural-operator
+- diffusion
+timescale:
+- s2s
+spatial:
+- global
+data:
+- era5
+status: research
+summary: VistaCast pairs a Spherical Fourier Neural Operator with a one-step flow-matching generator,
+  trained with CRPS, to produce 44-day global ensemble forecasts matching leading models at lower cost.
+abstract: Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster
+  preparedness in a changing climate. However, it remains challenging due to the chaotic nature of the
+  atmosphere. Deterministic AI models suffer from oversmoothing and error accumulation, while generative
+  models are too costly for optimization and inference. In this paper, we present VistaCast, a global
+  forecasting model that couples a deterministic Spherical Fourier Neural Operator with a one-step generator
+  to produce 44-day ensemble forecasts. With flow matching, our generator maps source noise to state-dependent
+  forecast residuals in a single network evaluation, making it computationally tractable to finetune multi-member
+  ensembles across long autoregressive trajectories using the continuous ranked probability score (CRPS).
+  We initialize generation from a physics-informed source distribution that encodes the cross-variable
+  spectral covariance, spatial error variance, and temporal correlation of forecast residuals. Extensive
+  experiments on the ERA5 reanalysis dataset demonstrate that our model matches or exceeds the forecast
+  skill of traditional numerical methods and leading data-driven models, with only a fraction of the training
+  and inference cost. Ablation studies show that our ensemble finetuning over long rollouts improves accuracy
+  and that our noise source design better preserves physical consistency.
+significance: 6
+score: 59
+highlight: true
+highlight_reason: One-step generative ensemble with SFNO gives efficient 44-day S2S forecasts competitive
+  with NWP and leading ML models.
+added: '2026-12-07'
+source: weekly

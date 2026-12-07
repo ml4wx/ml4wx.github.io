@@ -1,0 +1,62 @@
+id: arxiv-2612.06594
+title: Km-scale weather forecasts in regions with little to no data
+authors:
+- Björn Lütjens
+- Paolo Giani
+- Campbell D Watson
+- Sujit Roy
+- Johannes Jakubik
+- Ildar Khabibrakhamanov
+- Juan Bernabé-Moreno
+- Rahul Ramachandran
+- Johannes Schmude
+date: '2026-12-03'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.06594'
+links:
+  paper: https://arxiv.org/abs/2612.06594
+  pdf: https://arxiv.org/pdf/2612.06594
+orgs:
+- ibm-research
+- nasa
+- mit
+topic: regional-km-scale
+topics:
+- foundation-models
+type: model
+method:
+- transformer
+timescale:
+- short
+spatial:
+- regional
+data:
+- km-scale-sim
+- era5
+status: research
+summary: Prithvi-WxCv2 km-scale emulator pretrained on WRF data generalizes zero-shot to unseen regions
+  and cuts few-shot data needs by up to 97% versus training from scratch.
+abstract: Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to
+  forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill
+  and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis
+  datasets that are unavailable across much of the world. So, km-scale emulators only exist in a few regions.
+  We propose a km-scale emulator that can generalize outside of its training region. In a "zero-shot"
+  setting the emulator has never seen the test regions during training and can simulate mesoscale atmospheric
+  phenomena, match a weather model's (HRRRv1) mean surface forecasting skill, and resolve mountain winds
+  better than most global ML weather emulators (represented by ERA5). In a "few-shot" setting in which
+  limited km-scale reanalysis data over the test regions is available, we show that pretraining on other
+  regions can reduce data requirements by up to 97% in comparison to training a region-specific emulator
+  from scratch. We achieved these results by pretraining our emulator, Prithvi-WxCv2, on randomly sampled
+  tiles from km-scale WRF data in North and South America, replacing lat-lon encodings with boundary forcings,
+  and introducing a hemisphere flip augmentation. Our results demonstrate that emulators can learn internal
+  representations of atmospheric dynamics that generalize to a new region -- even across hemispheres --
+  taking a step towards km-scale forecasts anywhere in the world.
+significance: 6
+score: 59
+highlight: true
+highlight_reason: Prithvi-WxCv2 km-scale emulator generalizes zero-shot and few-shot to unseen regions,
+  cutting data needs by up to 97%; relevant for regions without km-scale data.
+added: '2026-12-07'
+source: weekly

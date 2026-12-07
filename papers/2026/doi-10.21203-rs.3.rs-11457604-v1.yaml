@@ -1,0 +1,48 @@
+id: doi-10.21203-rs.3.rs-11457604-v1
+title: Learning the uncertain physics of weather and climate models
+authors:
+- Peter Ukkonen
+- Hannah M. Christensen
+date: '2026-11-30'
+year: 2026
+venue: Research Square
+venue_type: preprint
+ids:
+  doi: 10.21203/rs.3.rs-11457604/v1
+  openalex: W7241666143
+links:
+  paper: https://doi.org/10.21203/rs.3.rs-11457604/v1
+  pdf: https://www.researchsquare.com/article/rs-11457604/latest.pdf
+orgs:
+- university-of-oxford
+topic: hybrid-parameterization
+topics:
+- climate-emulation
+type: model
+method:
+- physics-constrained
+timescale:
+- climate
+data:
+- km-scale-sim
+status: research
+summary: Learns only uncertain sub-grid cloud perturbations inside a physics-based model, removing humidity
+  biases and staying stable in year-long simulations that match cloud-resolving runs.
+abstract: 'Much of the uncertainty in weather and climate simulations stems from simplified small-scale
+  processes like clouds. Efforts to learn more realistic sub-grid physics from data have found that instabilities
+  and biases often emerge when coupling neural networks to physical models. Meanwhile, purely data-driven
+  models have revolutionized weather forecasting, but limitations in generalisation, interpretability,
+  and long-term stability hinder their application to climate modelling. This begs the question: how exactly
+  should machine learning and physics be combined in Earth System Models? Here we propose a principled
+  answer: instead of learning both well-understood physics and uncertain processes like cloud formation,
+  we use machine learning only for uncertain terms lacking accurate physics-based solutions. We find that
+  incorporating conservation laws and radiative transfer equations is key to achieving robust and stable
+  results in year-long simulations. By learning perturbations that represent the unpredictability of sub-grid
+  clouds, systematic humidity biases reported in previous studies are removed. Our process-based model
+  with learned components closely reproduces cloud-resolving simulations at a fraction of the cost, paving
+  the way for realistic yet efficient weather and climate simulations that are rooted in known physics.'
+significance: 4
+score: 26
+highlight: false
+added: '2026-12-07'
+source: weekly
