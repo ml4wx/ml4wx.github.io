@@ -5,10 +5,13 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/s2s-seasonal/)
 
-524 papers (19 ⭐). Newest first.
+527 papers (19 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-09 | [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669)<br><sub>Tang Li, Alexey V. Fedorov, Soong‐Ki Kim et al. · Science Advances</sub> |  |  |
+| 2026-12-06 | [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865)<br><sub>Jia-Rui Shi, Laure Zanna, Alistair Adcroft</sub> | New York University (M2LInES) |  |
+| 2026-12-04 | [Skillful summer precipitation prediction in China with a lightweight gated-attention Bayesian deep learning model](https://doi.org/10.1007/s00382-026-08495-4)<br><sub>Zihan Yang, Shu Gui, Zhiqiang Gong et al. · Climate Dynamics</sub> |  |  |
 | 2026-11-25 | [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296)<br><sub>Milad Panahi, Annalisa Bracco</sub> | Columbia University (LEAP, Lamont-Doherty) |  |
 | 2026-11-17 | [SeasonRainBench: Global Seasonal Precipitation](https://arxiv.org/abs/2611.22281)<br><sub>Qiuyan Sun, Mengxuan Chen, Haoyuan Liang et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-11-13 | [Extending weather forecasts from hours to weeks with teleconnection-aware graph neural networks](https://doi.org/10.21203/rs.3.rs-11430274/v1)<br><sub>Shan Zhao, Zhitiong Xiong, Xiao Xiang Zhu · Research Square</sub> | Technical University of Munich (TUM) |  |
@@ -536,6 +539,8 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898) (2026)
+- [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637) (2026)
 - [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1) (2026)
 - [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1) (2026)
 - [Combined climate-mode regimes and South American precipitation anomalies: statistical inference and interpretable machine learning](https://doi.org/10.1007/s00382-026-08447-y) (2026)

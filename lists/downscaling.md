@@ -5,10 +5,15 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/downscaling/)
 
-848 papers (7 ⭐). Newest first.
+853 papers (7 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-12 | [Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale accuracy over complex terrain](https://doi.org/10.1038/s41612-026-01604-4)<br><sub>Zixin Xu, Shengcai Xie, Ling Yang et al. · npj Climate and Atmospheric Science</sub> |  |  |
+| 2026-12-09 | [DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling](https://doi.org/10.31223/x52n77)<br><sub>Carlota García-Fernández, José González-Abad, Jorge Baño‐Medina et al. · EarthArXiv (California Digital Library)</sub> |  |  |
+| 2026-12-09 | [Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data](https://arxiv.org/abs/2612.14729)<br><sub>Shivanshi Singh, Anirudh Avireddy, Manmeet Singh et al.</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
+| 2026-12-04 | [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224)<br><sub>Ruben Borgers, Claude Abiven, Sophia Buckingham et al. · Wind Energy Science Discussions</sub> |  |  |
+| 2026-12-04 | [Longer Training Data Improve Precipitation Extremes in Regional Climate Model Emulators](https://doi.org/10.1175/aies-d-26-0029.1)<br><sub>Peter B. Gibson, Laura E. Queen, Neelesh Rampal et al. · Artificial Intelligence for the Earth Systems</sub> | Karlsruhe Institute of Technology (KIT) |  |
 | 2026-11-27 | [Physically guided air temperature downscaling via causally informed spatial feature transformation](https://doi.org/10.6084/m9.figshare.35141888)<br><sub>Xiang Zhang, Jinxin Wu, Dunyue Cui et al. · GIScience & Remote Sensing</sub> | China Meteorological Administration (CMA) |  |
 | 2026-11-25 | [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1)<br><sub>A. Valencia, T. Fenske, B. Kirtman et al. · Artificial Intelligence for the Earth Systems</sub> |  |  |
 | 2026-11-24 | [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092)<br><sub>Alejandro Hermoso, Philipp Hess, Lucas Ferreira Correa et al.</sub> | Technical University of Munich (TUM) |  |

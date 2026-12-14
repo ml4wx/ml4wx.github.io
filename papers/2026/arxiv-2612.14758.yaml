@@ -1,0 +1,48 @@
+id: arxiv-2612.14758
+title: Variogram-based probabilistic forecast with mixed moving average fields
+authors:
+- Leonardo Bardi
+- Imma Valentina Curato
+- Lorenzo Proietti
+date: '2026-12-09'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.14758'
+links:
+  paper: https://arxiv.org/abs/2612.14758
+  pdf: https://arxiv.org/pdf/2612.14758
+orgs:
+- ecmwf
+topic: probabilistic-ensembles
+topics:
+- regional-km-scale
+type: model
+method:
+- classical-ml
+timescale:
+- short
+spatial:
+- regional
+data:
+- era5
+status: research
+summary: MMAF-guided learning trains PAC-Bayes ensembles of feed-forward networks for probabilistic ERA5
+  2m temperature forecasts over the Amazon.
+abstract: Mixed moving average fields (MMAF, in short) constitute a highly adaptable framework for modelling
+  spatio-temporal data and underlie the design of a novel probabilistic forecast methodology called MMAF-guided
+  learning. The latter employs a PAC-Bayesian generalisation bound to train an ensemble of stochastic
+  feed-forward neural networks using a specific sequence of input-output pairs extracted under the assumption
+  that an MMAF is the data-generating process. Such an assumption has as a consequence the introduction
+  in the learning algorithm of the fields' spatio-temporal dependence, which can be analysed without specifying
+  a data distribution, and of a causal structure based on a cone-shaped ambit set. Since the methodology
+  relies on estimating these latter quantities, a novel variogram-based weighted least squares estimator
+  is proposed to enable the application of MMAF-guided learning to 2D and 3D raster datasets. Asymptotic
+  properties of the proposed estimators are proven also in the special case of spatio-temporal Ornstein-Uhlenbeck
+  processes. In this setting, the forecasting methodology is then tested on a 2-meter temperature raster
+  dataset from ERA5 over a portion of the Amazon rainforest.
+significance: 2
+score: 43
+highlight: false
+added: '2026-12-14'
+source: weekly

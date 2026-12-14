@@ -5,10 +5,16 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-analysis-attribution/)
 
-575 papers (4 ⭐). Newest first.
+581 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-13 | [U-Net-based objective detection of atmospheric blocking](https://doi.org/10.1038/s41612-026-01626-y)<br><sub>Hayeon Noh, Hee-Jeong Park, Jeong-Hwan Kim et al. · npj Climate and Atmospheric Science</sub> | Korea Meteorological Administration (KMA) |  |
+| 2026-12-10 | [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee)<br><sub>Lina Rennstich, Sarah Wilson Kemsley, Paulo Ceppi et al. · Machine Learning Earth</sub> | University of Oxford, Karlsruhe Institute of Technology (KIT) |  |
+| 2026-12-09 | [Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations](https://arxiv.org/abs/2612.15752)<br><sub>Erik A. Bensen, Victor Alejandro Sanchez, Hamish Gordon et al.</sub> | NASA |  |
+| 2026-12-07 | [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841)<br><sub>Swetha Kamala Balyapelly · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
+| 2026-12-07 | [Explainable machine learning identification of oceanic and land-surface drivers of seasonal rainfall across Ghana's ecological zones](https://doi.org/10.1016/j.heliyon.2026.e45853)<br><sub>Albert Lawerh Ashie, Kwame Obeng, Jefferson-Aaron Ayerbi Totimeh et al. · Heliyon</sub> |  |  |
+| 2026-12-04 | [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z)<br><sub>Wei Dong, XiaoJing Jia, Ruowen Yang et al. · npj Clean Air</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-11-19 | [The Dynamics of the Southern African Droughts Under ENSO and IOD Impacts in ERA5 and CMIP6](https://doi.org/10.1002/joc.70663)<br><sub>Nkongho Ayuketang Arreyndip, Cedric Pizina, Vincent Kongo et al. · International Journal of Climatology</sub> |  |  |
 | 2026-11-10 | [Towards ML-Based Weather-Dependent Diagnostic Index for Urban Heat Island Intensity in the Arctic Cities](https://doi.org/10.3390/cli14110245)<br><sub>Kamil Nazmutdinov, Mikhail I. Varentsov, Alexander A. Baklanov · Climate</sub> |  |  |
 | 2026-11-09 | [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1)<br><sub>Dino Jeričević, Abdel Hannachi, Didier Paolo Monselesan et al. · Research Square</sub> |  |  |
@@ -587,6 +593,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 ## Also relevant
 
+- [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669) (2026)
 - [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092) (2026)
 - [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)
@@ -671,7 +678,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 - [Climate change and risk of cutaneous leishmaniasis: an artificial neural network-based approach](https://doi.org/10.1080/09603123.2026.2663985) (2026)
 - [Below‐Cloud CCN Concentrations Provide Better Constraints on the Twomey Effect Than Aerosol Optical Properties](https://doi.org/10.1029/2026gl122006) (2026)
 - [European Modes of Circulation Variability](https://doi.org/10.5281/zenodo.19702041) (2026)
-- [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.21203/rs.3.rs-9314260/v1) (2026)
+- [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.1007/s00704-026-06794-8) (2026)
 - [A Winter Predictability Barrier in the Far-Eastern Pacific](https://doi.org/10.1175/jcli-d-25-0542.1) (2026)
 - [Process‐Oriented Calibration of a Turbulence Scheme in the DOE's Global Storm‐Resolving Model Using Machine Learning](https://doi.org/10.1029/2025gl120241) (2026)
 - [Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns](https://arxiv.org/abs/2604.13028) (2026)
@@ -713,7 +720,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 - [CMIP6-Constrained Machine Learning Assessment of Pre-Monsoon Rainfall Variability and Near-Term Projection in Selected Districts of Telangana, India](https://doi.org/10.71350/tethysjournal.6) (2026)
 - [SIMILARITY MATCHING OF TYPHOONS USING DEEP LEARNING AND A LARGE ENSEMBLE DATASET FOR DISASTER PREPAREDNESS](https://doi.org/10.2208/journalofjscesp.25-16088) (2026)
 - [Modeling the multi-scale temporal variability of fog harvesting potential in the coastal Atacama region](https://doi.org/10.2139/ssrn.7306987) (2026)
-- [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.2139/ssrn.6929350) (2026)
+- [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.1016/j.envdev.2026.101598) (2026)
 - [Extreme Surface Wind Speed Prediction in Southeast Coastal China Considering Climate Change Impact: A Transformer-Based Approach](https://doi.org/10.2139/ssrn.6506922) (2026)
 - [Drought dynamics and climatic drivers in the Tarim Basin: Remote sensing indices and pixel-wise machine learning](https://doi.org/10.1038/s41598-026-72142-5) (2026)
 - [From Synoptic Forcing to Teleconnections: GWTC-2 Air-Mass Diagnostics and LSTM Predictability of Brazil’s November 2023 Heat Wave](https://doi.org/10.2139/ssrn.6072468) (2026)

@@ -5,10 +5,11 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-emulation/)
 
-252 papers (15 ⭐). Newest first.
+253 papers (15 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-08 | [Transferable machine-learning emulation of multi-index drought in a hyper-arid climate: Evidence across CMIP6 models and emission scenarios in Saudi Arabia](https://doi.org/10.1016/j.ejrh.2026.104307)<br><sub>Ahmed Alhomaidhi, Sadaf Javed · Journal of Hydrology Regional Studies</sub> |  |  |
 | 2026-11-26 | [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052)<br><sub>Verena Kain, Niklas Schwind, Annika Högner et al.</sub> | ETH Zurich |  |
 | 2026-11-25 | [Emulator‐Expanded Projections Reveal Structure in Antarctic Sea Level Uncertainty](https://doi.org/10.1029/2026gl123774)<br><sub>Peter Van Katwyk, Baylor Fox‐Kemper, Sophie Nowicki et al. · Geophysical Research Letters</sub> |  |  |
 | 2026-11-25 | [Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections](https://arxiv.org/abs/2611.35198)<br><sub>Shahine Bouabid, Pedram Hassanzadeh, Raffaele Ferrari</sub> | Massachusetts Institute of Technology (MIT), University of Chicago |  |
@@ -264,6 +265,10 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 ## Also relevant
 
+- [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865) (2026)
+- [Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation](https://doi.org/10.3390/atmos17121206) (2026)
+- [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)
+- [Longer Training Data Improve Precipitation Extremes in Regional Climate Model Emulators](https://doi.org/10.1175/aies-d-26-0029.1) (2026)
 - [Multivariate deep-learning based regional climate model emulators and the impact of temporal awareness](https://doi.org/10.1175/aies-d-26-0008.1) (2026)
 - [How Much Lossy Compression of Training Data Can An Atmosphere Emulator Tolerate?](https://doi.org/10.5194/egusphere-2026-6708) (2026)
 - [Towards Rapid and Data-Efficient Urban Climate Assessment using Machine Learning Frameworks](https://doi.org/10.21203/rs.3.rs-11241479/v1) (2026)
@@ -283,7 +288,7 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 - [SPIN (v1.0): A spontaneous synthetic tropical cyclone model empowered by NeuralGCM for hazard assessment](https://doi.org/10.5194/gmd-19-7303-2026) (2026)
 - [Inception UNet (IUNet) and Multi-scale Multi-branch (M&M) UNet Plug-In Neural Operators for Online Bias Correction in E3SM Atmosphere Model](https://doi.org/10.1016/j.jcp.2026.115294) (2026)
 - [Spatial Generalization Tests for Machine Learning-based Weather Models to Assess Physical Consistency](https://arxiv.org/abs/2607.20716) (2026)
-- [Hard conservation correctors can hide a degrading model when training autoregressive emulators](https://arxiv.org/abs/2607.18416) (2026)
+- [Hard conservation correctors can hide a degrading model when training autoregressive emulators](https://doi.org/10.1175/aies-d-26-0098.1) (2026)
 - [Comparing Machine Learning and Traditional Downscaling Methods for Climate Projections Under Stratospheric Aerosol Intervention](https://doi.org/10.22541/essoar.15005773/v1) (2026)
 - [Domain-Adaptive Climate Downscaling Under Temporal Distribution Shift](https://arxiv.org/abs/2607.05645) (2026)
 - [MESMER v1.0.0: consolidating the modular Earth system model emulator into a sustainable research software package](https://doi.org/10.5194/gmd-19-5669-2026) (2026)

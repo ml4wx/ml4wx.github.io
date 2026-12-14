@@ -5,10 +5,11 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/benchmarks-data-eval/)
 
-200 papers (14 ⭐). Newest first.
+201 papers (14 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [The verifying reference decides which weather ensemble looks calibrated for warm extremes](https://arxiv.org/abs/2612.07002)<br><sub>Mohammad G. Torghabeh, M. Reza Alizadeh</sub> |  |  |
 | 2026-11-12 | [A Validation Framework for Machine Learning Emulation of Integrated Assessment Models](https://doi.org/10.5281/zenodo.24157785)<br><sub>Georgia Ray, Rossella Arcucci, Hamish Beath et al. · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-11-02 | [Tropical Cyclone-Following Dataset for Limited-Area Machine Learning Applications](https://arxiv.org/abs/2611.03925)<br><sub>Minh-Khanh Luong, Chanh Kieu</sub> | Google DeepMind |  |
 | 2026-10-31 | [AI for Climate Change Prediction and Environmental Monitoring: A Systematic Review 2018-2026](https://doi.org/10.5281/zenodo.23971438)<br><sub>Nidhi Raghav, Meenakshi Singh · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
@@ -212,6 +213,7 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 ## Also relevant
 
+- [NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting](https://arxiv.org/abs/2612.10303) (2026)
 - [Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review](https://arxiv.org/abs/2611.23863) (2026)
 - [SeasonRainBench: Global Seasonal Precipitation](https://arxiv.org/abs/2611.22281) (2026)
 - [Trade-offs in deep learning approaches for precipitation downscaling across weather regimes](https://doi.org/10.1038/s41598-026-80185-x) (2026)

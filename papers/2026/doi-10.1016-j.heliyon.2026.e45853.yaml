@@ -1,0 +1,82 @@
+id: doi-10.1016-j.heliyon.2026.e45853
+title: Explainable machine learning identification of oceanic and land-surface drivers of seasonal rainfall
+  across Ghana's ecological zones
+authors:
+- Albert Lawerh Ashie
+- Kwame Obeng
+- Jefferson-Aaron Ayerbi Totimeh
+- Richmond Awotwe
+date: '2026-12-07'
+year: 2026
+venue: Heliyon
+venue_type: journal
+ids:
+  doi: 10.1016/j.heliyon.2026.e45853
+  openalex: W7247740737
+links:
+  paper: https://doi.org/10.1016/j.heliyon.2026.e45853
+  pdf: https://www.cell.com/heliyon/pdf/S2405-8440(26)01368-X.pdf
+topic: climate-analysis-attribution
+topics:
+- xai-uq-physics
+type: application
+method:
+- classical-ml
+timescale:
+- seasonal
+spatial:
+- regional
+data:
+- era5
+- satellite
+- other
+status: research
+summary: Explainable XGBoost with satellite land-surface and teleconnection predictors reproduces Ghana's
+  seasonal rainfall (R² 0.749) but does not beat a climatology baseline (R² 0.80).
+abstract: 'Seasonal rainfall variability across tropical ecological gradients is difficult to attribute
+  to surface conditions using conventional statistical methods, and interpretable frameworks capable of
+  exploiting multi-source satellite records at sub-national scale remain scarce, particularly for regional
+  decision-making in data-scarce settings. This study presents an explainable machine learning framework
+  combining land-surface remote sensing predictors with oceanic teleconnection indices for attributing
+  seasonal rainfall variability, demonstrated across the Forest, Forest-Savanna Transition, and Savanna
+  ecological zones of Ghana over 1995–2025 (31 years). Nine districts (three per zone) served as study
+  units. Predictors were lagged by one season to avoid reverse-causality contamination, and expanded to
+  include relative humidity and evapotranspiration (ERA5-Land), and the Niño 3.4, Atlantic Multidecadal
+  Oscillation (AMO), Tropical Southern Atlantic (TSA), and Tropical Northern Atlantic (TNA) teleconnection
+  indices, alongside NDVI, Land Surface Temperature, and Land Use/Land Cover. Random Forest, XGBoost,
+  and Ridge regression models were evaluated under rolling-origin temporal and leave-one-district-out
+  (LODO) spatial cross-validation, replacing the random k-fold design used previously. XGBoost achieved
+  a rolling-origin cross-validated R 2 of 0.749 (LODO R 2 = 0.745) and far exceeded a previous-season
+  persistence baseline (R 2 = −1.31), but it did not outperform a district-season climatology baseline
+  evaluated on the same folds (R 2 = 0.80; RMSE 77.9 mm versus 89.3 mm), so the models reproduce the seasonal
+  cycle rather than improve on it. Full-predictor-set SHAP attribution (correcting a previous top-five-only
+  percentage calculation) identified the explicit season indicator as the dominant predictor (48.1% of
+  total importance), followed by one-season-lagged evapotranspiration (10.3%) and land surface temperature
+  (9.4%); among oceanic indices, the Tropical Southern Atlantic index outranked any individual ENSO lag.
+  With the season indicator excluded to isolate non-trivial attribution, the model retained a CV-R 2 of
+  0.443 (still below the climatology baseline), with land-surface and oceanic predictor groups contributing
+  comparably (47% and 42% of importance respectively) - indicating that, once the explicit season label
+  is withheld, land-surface and oceanic predictors carry comparable shares of the remaining seasonally
+  informative signal; because no model exceeds climatology, this describes predictive association and
+  not validated interannual attribution. A variance inflation factor diagnostic (range 5.4–8.8 among land-surface
+  lags) explains the comparatively low importance of lagged NDVI as a consequence of collinearity with
+  other land-surface predictors rather than physical irrelevance. Mann-Kendall analysis detected no statistically
+  significant trend in any district; zone-mean Sen''s slopes were slightly negative in the Transition
+  (−0.23 mm/year) and Savanna (−0.29 mm/year) zones, but only one of three Transition districts and two
+  of three Savanna districts had negative slopes. The overall rainfall coefficient of variation was highest
+  in the Savanna (74.5%), but this largely reflects the seasonal cycle: season-adjusted values were similar
+  across zones (24-27%). These findings indicate that a substantial share of previously reported high
+  predictive skill in this domain reflects methodological artefacts - current-season predictor leakage,
+  unaccounted seasonal-cycle structure, and random cross-validation - and that correcting these artefacts
+  leaves a modest but methodologically defensible result: lagged land-surface and oceanic predictors reproduce
+  the seasonal cycle but do not demonstrably improve on a district-season climatology, so the predictors
+  that rank highly should be treated as hypotheses for process-based testing rather than as established
+  drivers of Ghana''s seasonal rainfall variability. Because the framework requires only freely available
+  multi-source satellite and reanalysis records and open-source algorithms, the same attribution pipeline
+  is directly transferable to other tropical regions spanning humid-to-dryland ecological gradients.'
+significance: 2
+cited_by: 0
+score: 8
+highlight: false
+added: '2026-12-14'
+source: weekly

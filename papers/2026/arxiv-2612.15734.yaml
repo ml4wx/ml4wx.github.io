@@ -1,0 +1,62 @@
+id: arxiv-2612.15734
+title: 'HealDA v2: Scaling AI data assimilation until it outperforms its own training target'
+authors:
+- Aayush Gupta
+- Alberto Carpentieri
+- Nicholas Geneva
+- Negin Sobhani
+- Mark Veillette
+- Karthik Kashinath
+- Michael S. Pritchard
+- Noah D. Brenowitz
+date: '2026-12-09'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.15734'
+links:
+  paper: https://arxiv.org/abs/2612.15734
+  pdf: https://arxiv.org/pdf/2612.15734
+orgs:
+- nvidia
+- ecmwf
+- noaa
+topic: data-assimilation
+topics:
+- global-medium-range
+type: model
+method:
+- transformer
+timescale:
+- medium
+spatial:
+- global
+data:
+- era5
+- other
+status: research
+summary: Learned data assimilation from about 200 million observations lets AI forecasts initialized by
+  HealDA gain over 3 hours of lead time versus ERA5 initialization.
+abstract: 'AI weather forecast models now rival leading numerical weather prediction (NWP) systems in
+  medium-range skill, yet most still depend on computationally expensive NWP data assimilation for their
+  initial conditions, limiting how quickly new observations can inform their forecasts. HealDA v1 showed
+  that analyses learned from observations alone could initialize independently trained AI forecast models,
+  but its forecasts lost about 12--24 hours of effective lead time relative to ERA5 initialization. HealDA
+  v2 scales this approach toward operationally useful initial conditions in three ways: (1) improving
+  analysis and forecast skill through an expanded observation suite and a redesigned video data-assimilation
+  architecture using $\approx$200 million observations over 48 hours; (2) broadening forecast-model compatibility
+  by predicting 104 fields natively on a regular $0.25^\circ$ grid; and (3) training directly on NNJA
+  BUFR archives of operationally available observations. At 06/18 UTC in 2025--2026, when HealDA v2 and
+  ERA5 have the same observation lookahead, HealDA-initialized forecasts gain over 3 hours of lead time
+  relative to ERA5-initialized forecasts across leading AI forecast models (FourCastNet3, Aurora 1.5,
+  and WeatherNext 2) when verified against ERA5. Verification against in situ observations with Aurora
+  1.5 supports the same conclusion. To our knowledge, this represents the first time a modular AI observation-to-state
+  method has yielded end-to-end medium-range forecast skill exceeding that of ERA5-initialization across
+  multiple independently trained AI forecast models---a milestone toward fully AI-driven weather prediction.'
+significance: 8
+score: 67
+highlight: true
+highlight_reason: AI data assimilation from observations alone yields forecasts beating ERA5 initialization
+  across several AI models, a major step toward end-to-end AI NWP.
+added: '2026-12-14'
+source: weekly

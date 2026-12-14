@@ -1,0 +1,53 @@
+id: doi-10.1038-s41612-026-01604-4
+title: Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale
+  accuracy over complex terrain
+authors:
+- Zixin Xu
+- Shengcai Xie
+- Ling Yang
+- Zhipeng Yang
+date: '2026-12-12'
+year: 2026
+venue: npj Climate and Atmospheric Science
+venue_type: journal
+ids:
+  doi: 10.1038/s41612-026-01604-4
+  openalex: W7250742312
+links:
+  paper: https://doi.org/10.1038/s41612-026-01604-4
+  pdf: https://www.nature.com/articles/s41612-026-01604-4_reference.pdf
+topic: downscaling
+topics:
+- observations-remote-sensing
+type: model
+method:
+- transformer
+spatial:
+- regional
+data:
+- era5
+- stations
+status: research
+summary: Terrain-guided attention injected into every transformer layer improves ERA5 wind downscaling
+  over Sichuan, cutting station RMSE 23% versus bicubic interpolation.
+abstract: 'Deep-learning downscaling of atmospheric reanalysis consistently improves grid-scale wind speed
+  accuracy but degrades station-scale accuracy relative to bicubic interpolation, a failure mode that
+  limits operational use against in-situ observation networks. We identify the mechanism: attention-based
+  models receive terrain information only at the input stage, so internal attention computations remain
+  insensitive to topographic structure throughout the transformer body. We propose Terrain-Guided Attention
+  (TGA) , which injects learned, elevation-derived terrain biases into every window-attention computation
+  of a Hybrid Attention Transformer (HAT) backbone, enabling the model to attend to terrain-relevant spatial
+  patterns at every layer. Applied to 4 × downscaling of ERA5 (0.25°– to CLDAS V2.0 (0.0625 ∘ ) over the
+  topographically extreme Sichuan domain (97°–109°– E, 26°–34°– N), HAT+TGA reduces grid-scale RMSE by
+  38.3% relative to bicubic interpolation (0.726 vs. 1.177 m s -1 ) and station-scale RMSE by 23.0% (0.880
+  vs. 1.143 m s -1 ) when station locations are incorporated into the training objective. Among deep-learning
+  field-downscaling models evaluated, HAT+TGA is the only one to improve accuracy at both scales simultaneously.
+  Ablation confirms that TGA specifically drives the station-scale gain: HAT+DEM with identical physics
+  losses but input-only terrain conditioning reaches a station RMSE of 1.225 m s -1 , while TGA reduces
+  this to 0.880 m s -1 ( − 28.2%) with a negligible change in grid RMSE (0.728 → 0.726 m s -1 ).'
+significance: 4
+cited_by: 0
+score: 16
+highlight: false
+added: '2026-12-14'
+source: weekly

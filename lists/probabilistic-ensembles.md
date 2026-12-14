@@ -5,10 +5,12 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/probabilistic-ensembles/)
 
-109 papers (19 ⭐). Newest first.
+111 papers (19 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-09 | [Variogram-based probabilistic forecast with mixed moving average fields](https://arxiv.org/abs/2612.14758)<br><sub>Leonardo Bardi, Imma Valentina Curato, Lorenzo Proietti</sub> | ECMWF |  |
+| 2026-12-07 | [Ensemble Precipitation Forecasting using Diffusion over the Western U.S](https://doi.org/10.21203/rs.3.rs-11977931/v1)<br><sub>Vesta Afzali Gorooh, Nazak Rouzegari, Agniv Sengupta et al. · Research Square</sub> |  |  |
 | 2026-11-19 | [Resolution-adaptive generative ensemble prediction with integrated global-to-regional modelling on unstructured meshes](https://doi.org/10.1038/s41612-026-01579-2)<br><sub>Meixia Ren, Tao Wu, Wei Sun et al. · npj Climate and Atmospheric Science</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
 | 2026-11-19 | [Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens](https://arxiv.org/abs/2611.25570)<br><sub>Jinhan Li, Zhisheng Chen, Yuxuan Li et al.</sub> | Tsinghua University (NowcastNet) | [code](https://github.com/Jinhan-Li/WeatherCraft) |
 | 2026-11-16 | [Run it Back: Autoregression vs. Video Diffusion for Final-Conditioned Weather Trajectories](https://arxiv.org/abs/2611.21521)<br><sub>Jerry Lin, Elizabeth A. Barnes</sub> |  |  |
@@ -121,6 +123,9 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 ## Also relevant
 
+- [DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling](https://doi.org/10.31223/x52n77) (2026)
+- [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) (2026)
+- [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432) (2026)
 - [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107) (2026)
 - [AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting](https://arxiv.org/abs/2611.34101) (2026)
 - [BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants](https://arxiv.org/abs/2611.33720) (2026)

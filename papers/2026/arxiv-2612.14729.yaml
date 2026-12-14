@@ -1,0 +1,48 @@
+id: arxiv-2612.14729
+title: Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data
+authors:
+- Shivanshi Singh
+- Anirudh Avireddy
+- Manmeet Singh
+- Ayush Raj
+- Saptarishi Dhanuka
+- Parthasarathi Mukhopadhyay
+- Sandeep Juneja
+date: '2026-12-09'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.14729'
+links:
+  paper: https://arxiv.org/abs/2612.14729
+  pdf: https://arxiv.org/pdf/2612.14729
+orgs:
+- noaa
+topic: downscaling
+topics:
+- data-assimilation
+type: model
+method:
+- diffusion
+spatial:
+- regional
+data:
+- other
+- stations
+status: research
+summary: A conditional diffusion prior plus score-based data assimilation produces ~800 m hourly precipitation
+  over CONUS, beating the prior and Shepard interpolation under sparse stations.
+abstract: Spatially complete, kilometer-scale hourly precipitation fields are critical for flood risk
+  assessment, yet dense gridded analyses cover only a fraction of the globe. We present a framework that
+  (i) learns a conditional diffusion prior for ~800-m hourly precipitation from coarse MSWEP fields and
+  spatiotemporal covariates over CONUS, and (ii) steers this prior at inference time with sparse observations
+  via score-based data assimilation (SDA). On 512 held-out cases, SDA reduces RMSE relative to both the
+  learned prior and Shepard interpolation across 16-512 observations per patch. SDA's improvement over
+  the prior grows with observation density, while its advantage over Shepard is largest under sparse coverage.
+  Because the observation operator is applied only at inference, station configurations can change without
+  retraining, supporting future transfer to data-sparse regions.
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-14'
+source: weekly

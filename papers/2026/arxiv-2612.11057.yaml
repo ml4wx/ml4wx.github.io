@@ -1,0 +1,55 @@
+id: arxiv-2612.11057
+title: 'DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations
+  Using a Conditional Diffusion Model'
+authors:
+- Haixia Xiao
+- Feng Zhang
+date: '2026-12-07'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.11057'
+links:
+  paper: https://arxiv.org/abs/2612.11057
+  pdf: https://arxiv.org/pdf/2612.11057
+orgs:
+- ecmwf
+- fudan-university
+- cma
+- jma
+topic: observations-remote-sensing
+type: model
+method:
+- diffusion
+spatial:
+- regional
+data:
+- satellite
+- era5
+status: research
+summary: A conditional diffusion model retrieves 3D cloud phase and effective radius from dual geostationary
+  imagers, reaching 87.35% phase accuracy against EarthCARE profiles.
+abstract: 3D cloud properties underpin efforts to characterize cloud-radiation interactions and understand
+  weather systems. Active satellite sensors provide cloud vertical structure but have limited coverage,
+  whereas passive geostationary sensors offer broader coverage but limited profiling capability. Obtaining
+  spatiotemporally continuous 3D cloud properties therefore remains challenging. Here, we develop a conditional
+  diffusion model (DaYu-3DCloudRet) for retrieving 3D cloud properties using dual-geostationary observations
+  from the Advanced Geostationary Radiation Imager (AGRI) aboard Fengyun-4B (FY-4B) and the Advanced Himawari
+  Imager (AHI) aboard Himawari-8/9, together with ERA5 reanalysis fields. Trained using the EarthCARE
+  cloud product as a reference, the model learns the relationship between multi-angle radiances and cloud
+  vertical structure. It retrieves cloud phase (CLP) and cloud effective radius (CER) from 0 to 16 km
+  altitude at horizontal and vertical grid spacings of 4 km and 200 m, respectively. Evaluation against
+  independent EarthCARE profiles shows that DaYu-3DCloudRet achieves an overall CLP classification accuracy
+  of 87.35% and an F1-score of 0.78, with a CER mean absolute error of 23.06 $μ$m. The corresponding mean
+  absolute errors for cloud-top and cloud-base heights are 1.12 and 1.32 km, respectively. Ablation experiments
+  demonstrate that combining observations from both geostationary satellites improves cloud-height estimates
+  over single-satellite configurations. Permutation feature importance reveals that shortwave-infrared
+  channels dominate CER retrieval, with substantial contributions from visible and thermal-infrared channels,
+  while visible, shortwave-infrared, water-vapor, and thermal-infrared channels jointly contribute to
+  CLP classification. The resulting 3D cloud properties support studies of cloud-radiation interactions
+  and monitoring of weather system evolution.
+significance: 5
+score: 55
+highlight: false
+added: '2026-12-14'
+source: weekly

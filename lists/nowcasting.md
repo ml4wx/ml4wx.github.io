@@ -5,10 +5,13 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/nowcasting/)
 
-849 papers (8 ⭐). Newest first.
+852 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-07 | [IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting](https://arxiv.org/abs/2612.10714)<br><sub>Xue Jiang, Linxiao Yang, Jin Wang et al.</sub> | Alibaba (DAMO Academy) |  |
+| 2026-12-07 | [NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting](https://arxiv.org/abs/2612.10303)<br><sub>Doyi Kim, Yeeun Seong, Minseok Seo et al.</sub> | Korea Meteorological Administration (KMA) |  |
+| 2026-12-05 | [UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction](https://doi.org/10.1029/2026jd048095)<br><sub>Junlin Fang, Suting Chen, Xi Chen et al. · Journal of Geophysical Research Atmospheres</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-11-27 | [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107)<br><sub>Junzhe Ren, Qi Liu, Weiwei Wang et al. · Remote Sensing</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-11-26 | [Short-Term Lightning Forecasting with Multi-Source Data Fusion: A Comparative Study of Graph Neural Networks](https://doi.org/10.3390/rs18234073)<br><sub>Lu Zhang, Jiping Guan, Zeming Zhou et al. · Remote Sensing</sub> |  |  |
 | 2026-11-25 | [C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting over Northwest China](https://doi.org/10.3390/rs18234062)<br><sub>Dong Wei, Qiaoyi Lv, Hongfei Xie et al. · Remote Sensing</sub> |  |  |
@@ -861,6 +864,7 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 ## Also relevant
 
+- [Probabilistic heatmap regression with deep learning for tropical cyclone genesis-location forecasting up to two days ahead](https://doi.org/10.21203/rs.3.rs-11825655/v1) (2026)
 - [UniCast: a universal model for multi-lead-time and modality-specific predictions](https://doi.org/10.1038/s41612-026-01591-6) (2026)
 - [CorrectCast: Selective Multimodal Context for Scale-Aware Residual Correction in Precipitation Nowcasting](https://arxiv.org/abs/2611.22178) (2026)
 - [Probabilistic high-temporal resolution surface wind nowcasting with deep learning models](https://doi.org/10.1175/aies-d-26-0063.1) (2026)

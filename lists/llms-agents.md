@@ -5,10 +5,13 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/llms-agents/)
 
-93 papers (0 ⭐). Newest first.
+96 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-07 | [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637)<br><sub>Travis A. O'Brien, Ben Kravitz, Paul W. Staten et al.</sub> | Lawrence Berkeley National Laboratory / NERSC |  |
+| 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187)<br><sub>Xiang Zheng, Ning Xu</sub> | Tsinghua University (NowcastNet) |  |
+| 2026-12-04 | [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644)<br><sub>Xiaoning Yu, Lei Liu, Wuyang Zhang et al.</sub> |  | [code](https://github.com/USTC-AI4EEE/StormDesk) |
 | 2026-11-14 | [Does a completed simulation run mean a usable urban wind result for AI agents?](https://arxiv.org/abs/2611.19385)<br><sub>Zhongke Qu, Yunwei Zhang, Junwei Su et al.</sub> |  |  |
 | 2026-11-03 | [Can Large Language Models Review the Scientific Literature? A Test Against a 102-Article Benchmark](https://arxiv.org/abs/2611.05459)<br><sub>Abdullah Al Kalbani, David M. Schultz, Alexandra K. Anderson-Frey et al.</sub> | Google Research, University of Washington | [code](https://github.com/abx40/spanish-plume-llm-literature-review) |
 | 2026-11-03 | [False Reassurance in LLM Severe-Weather Guidance: A Replayable Evaluation Against Real NWS Alerts](https://arxiv.org/abs/2611.05290)<br><sub>Kadharmoideen Fadurudeen</sub> |  |  |
@@ -105,6 +108,7 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 ## Also relevant
 
+- [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954) (2026)
 - [Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review](https://doi.org/10.1038/s41612-026-01595-2) (2026)
 - [Evaluating LLMs for Translating Legacy Fortran Atmospheric Physics to GPU-Accelerated JAX](https://arxiv.org/abs/2610.12662) (2026)
 - [WeatherDiagFlow: Evidence-Grounded Radar Nowcasting with Diagnostic Flow Refinement](https://arxiv.org/abs/2609.29772) (2026)

@@ -5,10 +5,17 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-852 papers (1 ⭐). Newest first.
+859 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-11 | [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](https://arxiv.org/abs/2612.18456)<br><sub>Giebel Gregor, Drax Caroline, M{ö}hrlen Corinna et al. · 25th Wind \& Solar Integration Workshop, EnergyNautics, Sep 2026, Porto, Portugal</sub> |  |  |
+| 2026-12-10 | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954)<br><sub>Wuyang Zhang, Xiaoning Yu, Jiahui Huang et al.</sub> |  |  |
+| 2026-12-09 | [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689)<br><sub>Keunwoo Lim</sub> | University of Washington |  |
+| 2026-12-08 | [An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa](https://doi.org/10.21203/rs.3.rs-11650097/v1)<br><sub>Tshisikhawe Mphaphuli, Abel Ramoelo, Philemon Tsele · Research Square</sub> |  |  |
+| 2026-12-08 | [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395)<br><sub>Abdourahman Khaireh-Walieh, Seifeddine Ben Elghali</sub> |  |  |
+| 2026-12-07 | [PHYSICS-CONSTRAINED COPULA WEATHER GENERATOR FOR CLIMATE-RESILIENT RISK ASSESSMENT OF OFFSHORE OIL AND GAS INFRASTRUCTURE](https://doi.org/10.5281/zenodo.24926776)<br><sub>Ishaku Prince Abner · Ayden Energies Journal</sub> |  |  |
+| 2026-12-05 | [A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa](https://arxiv.org/abs/2612.08729)<br><sub>Rogers Mukiibi, Jan Mikelson</sub> | NASA |  |
 | 2026-11-26 | [Short-term PV power forecasting using numerical weather prediction data](https://doi.org/10.1016/j.ecmx.2026.102495)<br><sub>Jakub Hampejs, Martin Kozelka, Jan Štěrba et al. · Energy Conversion and Management X</sub> |  |  |
 | 2026-11-23 | [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](https://arxiv.org/abs/2611.30198)<br><sub>Parastoo Farajpoor, Mohammadreza Narimani</sub> |  |  |
 | 2026-11-20 | [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2)<br><sub>Lei Jin, Yixiong Lu, Jianping Tang et al. · Environmental Research Letters</sub> | China Meteorological Administration (CMA), Nanjing University of Information Science & Technology (NUIST), Tsinghua University (NowcastNet) |  |
@@ -151,7 +158,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-04-24 | [Learning the Weather-Grid Nexus via Weather-to-Voltage (W2V) Predictive Modeling](https://arxiv.org/abs/2604.23070)<br><sub>Sol Lim, Min-Seung Ko, Farnaz Safdarian et al.</sub> |  |  |
 | 2026-04-24 | [From physical surfaces to human-centric heat stress: LST and UTCI heat mapping reveals nonlinear effects of urban morphology](https://doi.org/10.1016/j.scs.2026.107659)<br><sub>Yuan Wang, Shengao Yi, Xiaojiang Li et al. · Sustainable Cities and Society</sub> | University of Cambridge (Aardvark) |  |
 | 2026-04-22 | [ROLE OF ARTIFICIAL INTELLIGENCE IN CLIMATE CHANGE PREDICTION AND RISK MANAGEMENT](https://doi.org/10.63878/qrjs981)<br><sub>Liaquat Ali Magsi, Sajad Ahmed Magsi, Sonia bai · Qualitative Research Journal for Social Studies</sub> |  |  |
-| 2026-04-20 | [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.21203/rs.3.rs-9314260/v1)<br><sub>Ludmilla Ferreira Justino, David Henriques da Matta, Marcos Vinício Cesario dos Santos et al. · Research Square</sub> |  |  |
+| 2026-04-20 | [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.1007/s00704-026-06794-8)<br><sub>Ludmilla Ferreira Justino, David Henriques da Matta, Marcos Vinício Cesario dos Santos et al. · Theoretical and Applied Climatology</sub> |  |  |
 | 2026-04-15 | [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/egusphere-2026-1996)<br><sub>Federico Moss, Yelena Mejova, Andreas Kaltenbrunner et al.</sub> |  |  |
 | 2026-04-14 | [Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns](https://arxiv.org/abs/2604.13028)<br><sub>Baris Sarper Tezcan, Hrishikesh Viswanath, Rubab Saher et al.</sub> |  |  |
 | 2026-04-11 | [Machine- and deep-learning models for wind turbine icing prediction across multiple horizons: the influence of ice sensors and weather forecasts](https://doi.org/10.1016/j.coldregions.2026.104940)<br><sub>Abhishek; id_orcid 0009-0003-6066-7958 Kallarappayi, J.D. Nixon, André Bégin‐Drolet et al. · Cold Regions Science and Technology</sub> |  |  |
@@ -246,7 +253,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-01-01 | [Robust non-autoregressive Transformer for short-term wind power forecasting via structured NWP perturbation training](https://doi.org/10.2139/ssrn.7051819)<br><sub>Chuan-Feng Li, Zhixiang Wang, Liang Jia et al. · SSRN Electronic Journal</sub> |  |  |
 | 2026-01-01 | [Physics-Guided Two-Stage Deep Learning for Multi-Channel Short-Term Solar Irradiance Forecasting at Coastal PV Sites](https://doi.org/10.2139/ssrn.7044788)<br><sub>Mingzhe Wu, Liqiang Zhang · SSRN Electronic Journal</sub> |  |  |
 | 2026-01-01 | [An AI-Powered Agricultural Decision Support System for Smallholder Farmers in India — Multi-Model Weather Forecasting, Real-Time Hazard Alerting, and Mobile-Ready Crop Advisory](https://doi.org/10.2139/ssrn.6944006)<br><sub>Vedant Bhatia · SSRN Electronic Journal</sub> |  |  |
-| 2026-01-01 | [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.2139/ssrn.6929350)<br><sub>Tadele Badebo, Tsegaye Tadesse · SSRN Electronic Journal</sub> |  |  |
+| 2026-01-01 | [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.1016/j.envdev.2026.101598)<br><sub>Tadele Badebo, Tsegaye Tadesse · Environmental Development</sub> |  |  |
 | 2026-01-01 | [Compound Extreme Weather Events and Intimate Partner Violence: A Geospatial Machine Learning Modeling Study](https://doi.org/10.2139/ssrn.6841443)<br><sub>Liza Goldberg, Gabrielle Wong‐Parodi, Beatriz Magaloni et al. · SSRN Electronic Journal</sub> |  |  |
 | 2026-01-01 | [Predicting Rice Loss From Tropical cyclones using machine learning to support anticipatory action in the Philippines](https://doi.org/10.2139/ssrn.6797886)<br><sub>Ilya Gorbunov, Marieke van Brussel, Sonia Asilo et al. · SSRN Electronic Journal</sub> |  |  |
 | 2026-01-01 | [Climate Projections of Ski Season Dynamics in Arid Alpine Regions: A Deep Learning Case Study in Northwest China](https://doi.org/10.2139/ssrn.6772847)<br><sub>Jiedong Wen, Feiteng Wang, Chunxiang Zhang et al. · SSRN Electronic Journal</sub> |  |  |
@@ -864,6 +871,11 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 ## Also relevant
 
+- [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
+- [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
+- [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224) (2026)
+- [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z) (2026)
+- [Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework](https://doi.org/10.1016/j.scs.2026.108190) (2026)
 - [Post-processing solar irradiance forecasts using deep learning with gridded numerical weather prediction inputs](https://doi.org/10.1016/j.adapen.2026.100325) (2026)
 - [A physically constrained framework for reconstructing high-resolution solar irradiance from accumulated radiation in machine-learning weather forecasts](https://doi.org/10.5194/egusphere-2026-6594) (2026)
 - [Joint near-surface wind downscaling and hub-height estimation for wind power projections](https://doi.org/10.1186/s40537-026-01569-4) (2026)
