@@ -1,7 +1,8 @@
 name: Weekly update
 
 # By Monday morning: crawl the last days, classify, open a PR with the new papers,
-# and post the digest as an issue that mentions the people in settings.yaml `notify`.
+# post the digest as an issue that mentions the people in settings.yaml `notify`,
+# and merge the PR once the CI checks pass here (CI does not run on the bot's pushes).
 on:
   schedule:
     # GitHub starts scheduled runs of this repo 6-7 h late (Oct-Nov 2026: daily cron 06:07 UTC ran at
@@ -25,6 +26,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write  # start the site deploy after the merge
 
 concurrency:
   group: archive-write
@@ -147,6 +149,26 @@ jobs:
           # Drop the YAML front matter (first block between --- lines), keep the Markdown.
           # The cc line mentions the readers, so GitHub notifies them by email.
           { awk 'NR==1 && /^---$/ {fm=1; next} fm && /^---$/ {fm=0; next} !fm' "$DIGEST" | head -c 60000; \
-            printf '\n\n**Review and merge:** %s\n' "$PR_URL"; \
+            printf '\n\n**Pull request:** %s\n' "$PR_URL"; \
             [ -n "$MENTIONS" ] && printf '\ncc %s\n' "$MENTIONS"; } > /tmp/issue-body.md
           gh issue create --title "$title" --label digest --body-file /tmp/issue-body.md
+
+      # Pushes and PRs made with the workflow token start no other workflow, so CI never runs on
+      # this PR: run the same checks as ci.yml here (validate ran above).
+      - name: CI checks before merging
+        if: steps.pr.outputs.url != ''
+        run: |
+          uv run --extra site ruff check src tests
+          uv run --extra site pytest -q
+          uv run --extra site ml4wx site --out "$RUNNER_TEMP/_site"
+
+      # A merge with the workflow token does not start pages.yml either: start it by hand.
+      # If main moved and the PR conflicts, the merge fails and the PR stays open for a person.
+      - name: Merge the pull request and deploy the site
+        if: steps.pr.outputs.url != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+        run: |
+          gh pr merge "$PR_URL" --merge
+          gh workflow run pages.yml --ref main
