@@ -1,0 +1,57 @@
+id: doi-10.1007-s12145-026-02331-3
+title: 'Short-term regional precipitation forecasting over Dublin using ERA5 reanalysis: robustness, probabilistic
+  reliability, and predictor attribution'
+authors:
+- Yue Li
+- Soumyabrata Dev
+date: '2026-12-05'
+year: 2026
+venue: Earth Science Informatics
+venue_type: journal
+ids:
+  doi: 10.1007/s12145-026-02331-3
+  openalex: W7221810688
+links:
+  paper: https://doi.org/10.1007/s12145-026-02331-3
+topic: local-forecasting
+type: evaluation
+method:
+- transformer
+- rnn
+- classical-ml
+timescale:
+- short
+spatial:
+- local
+data:
+- era5
+status: research
+summary: Compares XGBoost, transformers and recurrent networks for six-hour Dublin precipitation from
+  ERA5; BiLSTM-Attention is best, but Gaussian intervals undercover heavy rain (44–50%).
+abstract: Short-term precipitation forecasting remains challenging across diverse geographical and climatic
+  settings due to the high spatiotemporal variability of rainfall. This study focuses on Dublin, Ireland,
+  where maritime influences and rapidly changing atmospheric conditions further complicate rainfall prediction.
+  Using ERA5 reanalysis data from 2004 to 2021, this study investigates the robustness, probabilistic
+  reliability, and predictor relevance of machine learning models for six-hour-ahead prediction of regional-mean
+  hourly precipitation. The evaluation included climatology, persistence, and linear regression as statistical
+  reference forecasts, alongside XGBoost, Transformer, and recurrent neural networks. Performance was
+  assessed through repeated training, rolling-origin evaluation, precipitation-intensity diagnostics,
+  and interpretability methods. BiLSTM-Attention achieved the lowest mean root mean squared error of 0.2429
+  mm h $$^{-1}$$, followed closely by XGBoost at 0.2439 mm h $$^{-1}$$, although paired bootstrap analysis
+  did not establish a clear difference. Forecast accuracy deteriorated at higher precipitation intensities,
+  with improved event detection requiring substantially higher false-alarm rates. Gaussian probabilistic
+  models achieved approximately 95% prediction-interval coverage overall, but coverage decreased to 44–50%
+  for precipitation above the training-period 95th-percentile threshold of 0.574 mm h $$^{-1}$$. Alternative
+  precipitation distributions improved overall probabilistic performance without resolving this limitation.
+  Shapley-value attribution and feature ablation revealed differences in predictor importance across precipitation
+  regimes and overlapping predictive information among meteorological variables. Rolling-origin evaluation
+  further showed that model rankings varied across test periods despite consistently positive skill relative
+  to climatology. The results indicate that overall prediction accuracy does not adequately characterize
+  model reliability under different precipitation conditions, particularly when assessing upper-tail events
+  and predictive uncertainty.
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly

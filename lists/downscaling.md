@@ -5,11 +5,16 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/downscaling/)
 
-848 papers (7 ⭐). Newest first.
+853 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224)<br><sub>Ruben Borgers, Claude Abiven, Sophia Buckingham et al. · Wind Energy Science Discussions</sub> |  |  |
+| 2026-12-04 | [Longer Training Data Improve Precipitation Extremes in Regional Climate Model Emulators](https://doi.org/10.1175/aies-d-26-0029.1)<br><sub>Peter B. Gibson, Laura E. Queen, Neelesh Rampal et al. · Artificial Intelligence for the Earth Systems</sub> | Karlsruhe Institute of Technology (KIT) |  |
+| 2026-11-30 | ⭐ [Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges](https://arxiv.org/abs/2611.40450)<br><sub>Neelesh Rampal, José M. Gutiérrez, Jorge Baño-Medina et al.</sub> | Météo-France (incl. CNRM) |  |
+| 2026-11-29 | [Vernier: Learning to Resolve Subkilometer Surface Weather from Observations](https://arxiv.org/abs/2611.39922)<br><sub>Ando Shah, Yawen Zhang, Favyen Bastani et al.</sub> | Allen Institute for AI (Ai2, ACE), Massachusetts Institute of Technology (MIT), University of California, Berkeley, Potsdam Institute for Climate Impact Research (PIK) |  |
 | 2026-11-27 | [Physically guided air temperature downscaling via causally informed spatial feature transformation](https://doi.org/10.6084/m9.figshare.35141888)<br><sub>Xiang Zhang, Jinxin Wu, Dunyue Cui et al. · GIScience & Remote Sensing</sub> | China Meteorological Administration (CMA) |  |
+| 2026-11-27 | [Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions](https://arxiv.org/abs/2611.37369)<br><sub>Lewis Blunn, Alfie Bull Green, Tomas Wetherell et al.</sub> | Met Office |  |
 | 2026-11-25 | [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1)<br><sub>A. Valencia, T. Fenske, B. Kirtman et al. · Artificial Intelligence for the Earth Systems</sub> |  |  |
 | 2026-11-24 | [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092)<br><sub>Alejandro Hermoso, Philipp Hess, Lucas Ferreira Correa et al.</sub> | Technical University of Munich (TUM) |  |
 | 2026-11-23 | [MUNDO: a multiresolution generative framework for temporal downscaling](https://arxiv.org/abs/2611.30868)<br><sub>Aymeric Delefosse, Manon Tavernier, Julie Keisler et al.</sub> | Inria |  |
@@ -350,7 +355,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 | 2025-04-30 | [A ResNet-Based Super-Resolution Approach for Constructing a High-Resolution Temperature Dataset from ERA5 Reanalysis](https://doi.org/10.3390/app15095013)<br><sub>Zijun Li, Hoiio Kong, Yuchen Wang et al. · Applied Sciences</sub> |  |  |
 | 2025-04-30 | [Assessing Future Climate Trends: Downscaling Maximum Temperature for Water and Agricultural Management](https://doi.org/10.12944/carj.13.1.18)<br><sub>Yogesh Barokar, Vijaya Pradhan · Current Agriculture Research Journal</sub> |  |  |
 | 2025-04-30 | [Zero-Shot Super-Resolution from Unstructured Data Using a Transformer-Based Neural Operator for Urban Micrometeorology](https://doi.org/10.2151/sola.2025-043)<br><sub>Yuki Yasuda, Ryo Onishi · SOLA</sub> |  |  |
-| 2025-04-29 | [Statistical Downscaling of Multiple Atmospheric Variables over Europe using a Super-Resolution Transformer](https://doi.org/10.22541/essoar.174594159.94514045/v1)<br><sub>Simon Hentschel, Florian Gallusser, Anna Krause et al.</sub> |  |  |
+| 2025-04-29 | [Statistical Downscaling of Multiple Atmospheric Variables over Europe using a Super-Resolution Transformer](https://doi.org/10.1017/eds.2026.10073)<br><sub>Simon Hentschel, Florian Gallusser, Anna Krause et al. · Environmental Data Science</sub> |  |  |
 | 2025-04-29 | ⭐ [Potential for Machine Learning Emulators to Augment Regional Climate Simulations in Provision of Local Climate Change Information](https://doi.org/10.1175/bams-d-24-0114.1)<br><sub>Elizabeth Kendon, Henry Addison, Antoine Doury et al. · Bulletin of the American Meteorological Society</sub> | Met Office, Météo-France (incl. CNRM) |  |
 | 2025-04-24 | [TemDeep: a self-supervised framework for temporal downscaling of atmospheric fields at arbitrary time resolutions](https://doi.org/10.5194/gmd-18-2427-2025)<br><sub>Liwen Wang, Qian Li, Qi Lv et al. · Geoscientific model development</sub> | China Meteorological Administration (CMA) |  |
 | 2025-04-17 | [Neural Network Based on Dynamic Collaboration of Flows for Temporal Downscaling](https://doi.org/10.3390/rs17081434)<br><sub>Junkai Wang, Lianlei Lin, Yu Zhang et al. · Remote Sensing</sub> |  |  |
@@ -860,6 +865,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 ## Also relevant
 
+- [A physics-enhanced cascade deep learning framework for retrieving fine-scale tropical cyclone surface winds over complex terrain](https://doi.org/10.1038/s44304-026-00288-3) (2026)
 - [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)
 - [Projected changes in precipitation and temperature over the KKSD river basin using a machine-learning-based selective CMIP6 multimodel ensemble](https://doi.org/10.2166/wcc.2026.649) (2026)

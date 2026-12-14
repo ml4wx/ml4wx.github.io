@@ -1,0 +1,47 @@
+id: arxiv-2612.03601
+title: Causal collapse in autoregressive AI emulators of the coupled Earth system
+authors:
+- Elizabeth A. Barnes
+- Lucas Howard
+- Karen A. McKinnon
+date: '2026-12-02'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.03601'
+  openalex: W7242539690
+links:
+  paper: https://arxiv.org/abs/2612.03601
+  pdf: https://arxiv.org/pdf/2612.03601
+topic: xai-uq-physics
+topics:
+- climate-emulation
+type: evaluation
+spatial:
+- global
+data:
+- other
+status: research
+summary: Shows with a coupled Lorenz-96 testbed that autoregressive emulators trained on coupled records
+  fail to learn causal sensitivities, and that non-physical forcing removes the failure.
+abstract: While physics-based weather and climate models are composed of coupled Earth system components,
+  AI emulators are trained on data from the coupled record, splitting out specific fields to train specific
+  components and then potentially coupling them again. Crucially, an emulator of one component (e.g.,
+  the atmosphere) is trained on data already imprinted by the others (e.g., land, ocean, ice, etc.). We
+  explore this in the two-component Lorenz-96 system, a system that is simple enough to compute the correct
+  causal relationships exactly, but complex enough to exhibit coupling and chaotic behaviour. We show
+  that the emulators trained on the coupled Lorenz-96 system are unable to learn the correct causal sensitivity
+  between the different components, and that this causal collapse is expected and well-supported by the
+  causal inference and machine learning literature. We identify two routes to this collapse. The first
+  operates whenever one component can be largely recovered from the emulator's other inputs, and the second
+  when a hidden part of one component covaries with another. We show that using a training record built
+  with a purposefully non-physical forcing sequence removes the imprinting and restores the ability of
+  the emulator to learn the true sensitivity. While we do not believe that causal collapse explains all
+  of the problems encountered when building AI emulators of the Earth system, we do believe it is lurking
+  in every emulator trained on Earth system data. It remains to be seen to what extent it outweighs the
+  many other challenges that arise during model development and use.
+significance: 4
+score: 16
+highlight: false
+added: '2026-12-07'
+source: weekly

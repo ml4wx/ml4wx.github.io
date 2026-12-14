@@ -101,6 +101,7 @@ Frameworks, training and inference at scale, HPC, and compression of weather and
 
 ## Also relevant
 
+- [A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences](https://arxiv.org/abs/2612.00613) (2026)
 - [A Deep-Learning Framework for the Generalized Emulation of Atmospheric Radiative Transfer at Microwave Frequencies](https://arxiv.org/abs/2611.07094) (2026)
 - [GNN-VIEW: Visual Inspection and Explanation of Graph-based Earth-System Models](https://arxiv.org/abs/2610.35693) (2026)
 - [UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models](https://arxiv.org/abs/2610.25001) (2026)

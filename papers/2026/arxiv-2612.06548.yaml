@@ -1,0 +1,53 @@
+id: arxiv-2612.06548
+title: Autoencoder-based Background Error Covariance Model
+authors:
+- Liam Adams
+- Yannick Trémolet
+- François Hébert
+- Clémentine Hardy Gas
+- Thomas Auligné
+- Dale M. Barker
+date: '2026-12-03'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.06548'
+links:
+  paper: https://arxiv.org/abs/2612.06548
+  pdf: https://arxiv.org/pdf/2612.06548
+orgs:
+- ecmwf
+- ncar
+topic: data-assimilation
+type: model
+method:
+- other
+spatial:
+- global
+data:
+- other
+status: research
+summary: Uses an autoencoder latent-space covariance mapped through the decoder Jacobian to build a flow-dependent
+  background error covariance; single-observation tests show geostrophic-like structures but limited ensemble
+  representation.
+abstract: The background error covariance matrix, $\mathbf{B}$, is central to variational data assimilation,
+  as it determines how information from observations is spread in space and between variables, and so
+  ensures that the analysis is physically consistent. However, $\mathbf{B}$ cannot be estimated directly,
+  since the true state can never be observed, and even if it could, the matrix would be far too large
+  to store or apply explicitly. Instead, $\mathbf{B}$ is often modelled using the control variable transform
+  method through hand-crafted operators, which are calibrated on surrogate data such as forecast differences
+  or ensembles of background forecasts. Here, we investigate a machine learning approach in which an autoencoder
+  is used to learn a flow dependent control variable transform in 2 parts. First, the covariance of ensembles
+  of background forecasts is estimated in the autoencoder's latent space. And then, this latent space
+  covariance is mapped to model space using the Jacobian of the decoder. Through single observation experiments
+  we show that the resulting $\mathbf{B}$ captures physically plausible background error structures, such
+  as approximate geostrophic balance, and that these structures depend on the background state. However,
+  we also show that the autoencoder has a limited ability to represent the differences between ensemble
+  members, which is likely to restrict how accurately background error structures can be learned from
+  ensemble data. These results show that the approach has promise, but that learning a representation
+  suited to background error perturbations, rather than only to atmospheric states, remains a key challenge.
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-07'
+source: weekly

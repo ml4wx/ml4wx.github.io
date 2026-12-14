@@ -1,0 +1,65 @@
+id: doi-10.3389-fenvs.2026.1943442
+title: 'LM-AFC-SMOTE: A novel oversampling method for binary rainfall prediction under severe class imbalance'
+authors:
+- Balaji V
+- Sivagami M
+date: '2026-12-02'
+year: 2026
+venue: Frontiers in Environmental Science
+venue_type: journal
+ids:
+  doi: 10.3389/fenvs.2026.1943442
+  openalex: W7242324969
+links:
+  paper: https://doi.org/10.3389/fenvs.2026.1943442
+  pdf: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1943442/pdf
+topic: local-forecasting
+type: model
+method:
+- classical-ml
+timescale:
+- short
+spatial:
+- local
+- regional
+data:
+- stations
+- other
+status: research
+summary: Proposes LM-AFC-SMOTE, a location-matched, feature-constrained oversampling method that improves
+  rain/dry classification under severe imbalance on multi-station data.
+abstract: 'Accurate rainfall prediction is essential for flood preparedness, agricultural planning and
+  water resource management. A major challenge in this study arises due to highly imbalanced datasets,
+  as rain events occur sporadically, with more dry days on calendar. The conventional standard classifiers
+  are often biased towards the majority class leading to false detection of rainfall events. Although
+  established oversampling methods, such as Adaptive Synthetic Sampling (ADASYN), Borderline Synthetic
+  Minority Over-Sampling Technique (B-SMOTE), Synthetic Minority Over-Sampling Technique (SMOTE), KMeans-SMOTE,
+  and Geometric SMOTE (G-SMOTE) have minority class representation by generating synthetic samples through
+  linear interpolation, they may produce meteorologically unrealistic samples in multi-station datasets
+  by interpolating between climatologically different locations and by applying a uniform interpolation
+  strategy across variables with distinct physical characteristics. To overcome these issues, this study
+  proposed the Location-Matched and Adaptive Feature Constraints SMOTE (LM-AFC-SMOTE). This proposed method
+  incorporates a location-matched neighbour selection strategy to preserve local climatic characteristics
+  and a feature-wise constrained interpolation mechanism to maintain the feature consistency of individual
+  meteorological variables. Seven machine learning classifiers such as CatBoost, Decision Tree, Extra
+  Trees, Light Gradient Boosting Machine (LightGBM), Logistic Regression, and Extreme Gradient Boosting
+  (XGBoost) were evaluated using six oversampling techniques on three different rainfall datasets: Indian
+  Monsoon Data Assimilation and Analysis ((IMDAA) (Weather_TN_PY dataset)), Bureau of Meteorology ((BOM)
+  (WeatherAUS dataset)), and the Indian dataset (Weche_vitcc) resulting in 126 classifier oversampling
+  combinations with training and testing performed sepeartely within each dataset. Among the 126 evaluated
+  combinations, the aggregation of Random Forest with LM-AFC-SMOTE on the Weather_TN_PY dataset was the
+  only approach which has achieved improvised accuracy, precision, recall, and F1-score in comparison
+  with SMOTE achieving 95.31% accuracy, F1-score of 0.384, and a Macro F1-score of 0.680. On the WeatherAUS
+  dataset, the aggregation of LightGBM with LM-AFC-SMOTE achieved 86.30% accuracy and a ROC-AUC of 0.882.
+  On the Weche_vitcc dataset, LightGBM achieved the highest accuracy of 85.23% while the combination of
+  LightGBM with G-SMOTE produced the highest F1-score of 0.642, Macro F1-score of 0.773 and weighted F1-score
+  of 0.845. The LM-AFC-SMOTE demonstrated noticeable performance improvements on the most imbalanced datasets,
+  suggesting its potential adaptability across different climatic regions and varying levels of class
+  imbalance. These findings further support LM-AFC-SMOTE as a consistent and reliable oversampling framework
+  for binary rainfall prediction in challenging imbalanced-learning environments.'
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly

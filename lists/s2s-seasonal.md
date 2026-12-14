@@ -5,10 +5,17 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/s2s-seasonal/)
 
-524 papers (19 ⭐). Newest first.
+531 papers (21 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [Skillful summer precipitation prediction in China with a lightweight gated-attention Bayesian deep learning model](https://doi.org/10.1007/s00382-026-08495-4)<br><sub>Zihan Yang, Shu Gui, Zhiqiang Gong et al. · Climate Dynamics</sub> |  |  |
+| 2026-12-03 | [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156)<br><sub>Yanbo Nie, Agniv Sengupta, Duncan Watson-Parris et al.</sub> |  |  |
+| 2026-12-03 | ⭐ [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767)<br><sub>Minjong Cheon</sub> | ECMWF |  |
+| 2026-12-01 | [Monthly Snowfall Prediction in Jordan Using Atmospheric and Oceanic Teleconnection Indices: A Similarity-Based Analog Approach.](https://doi.org/10.21608/ijesr.2026.542790)<br><sub>Fouad Imad Lakkis, Rokaya Mohamed Hassan, Kareen Tonbol · International journal of Environmental Studies and Researches</sub> |  |  |
+| 2026-11-30 | [A Few Slowly Evolving Climate Modes Capture Much of Subseasonal Predictability](https://doi.org/10.22541/essoar.15013023/v1)<br><sub>J. Schmitt, Ronak N. Patel, Haakon Ludvig Langeland Ervik et al. · ESS Open Archive</sub> | California Institute of Technology (Caltech) |  |
+| 2026-11-30 | ⭐ [VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble](https://arxiv.org/abs/2611.41660)<br><sub>Zhewen Hou, Chuang Wang</sub> | ECMWF |  |
+| 2026-11-29 | [Subseasonal Predictability and Atmospheric Dynamics of the 2025 Los Angeles Wildfires Revealed by Hybrid Machine-Learning Simulations](https://arxiv.org/abs/2611.40166)<br><sub>Ziming Chen, L. Ruby Leung, Sandro W. Lubis et al.</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-11-25 | [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296)<br><sub>Milad Panahi, Annalisa Bracco</sub> | Columbia University (LEAP, Lamont-Doherty) |  |
 | 2026-11-17 | [SeasonRainBench: Global Seasonal Precipitation](https://arxiv.org/abs/2611.22281)<br><sub>Qiuyan Sun, Mengxuan Chen, Haoyuan Liang et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-11-13 | [Extending weather forecasts from hours to weeks with teleconnection-aware graph neural networks](https://doi.org/10.21203/rs.3.rs-11430274/v1)<br><sub>Shan Zhao, Zhitiong Xiong, Xiao Xiang Zhu · Research Square</sub> | Technical University of Munich (TUM) |  |
@@ -162,7 +169,7 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 | 2025-10-09 | [A Review of Predictive Models for Agro-Meteorological Data Using Machine Learning](https://doi.org/10.17148/iarjset.2025.121005)<br><sub>Danish Nawaz, Manisha S, Chandan Hegde · IARJSET</sub> |  |  |
 | 2025-10-08 | [A Hybrid Approach for Seasonal Rainfall Forecasting Across Vietnam Using Convolutional Neural Networks and Dynamical Downscaling](https://doi.org/10.1007/s00024-025-03838-4)<br><sub>Thanh Pham Ngoc, Thanh Pham Ngoc, Huu Duy Nguyen et al. · Pure and Applied Geophysics</sub> |  |  |
 | 2025-10-07 | [Metrics matters: A deep assessment of deep learning CNN method for ENSO forecast](https://doi.org/10.1016/j.atmosres.2025.108545)<br><sub>Mohammad Naisipour, Iraj Saeedpanah, Arash Adib · Atmospheric Research</sub> |  |  |
-| 2025-10-04 | [Deep learning the sources of MJO predictability: a spectral view of learned features](https://arxiv.org/abs/2510.03582)<br><sub>Lin Yao, Da Yang, James P. C. Duncan et al.</sub> | Allen Institute for AI (Ai2, ACE), Lawrence Berkeley National Laboratory / NERSC, University of California, Berkeley, University of Chicago |  |
+| 2025-10-04 | [Deep learning the sources of MJO predictability: a spectral view of learned features](https://doi.org/10.1093/pnasnexus/pgag401)<br><sub>Lin Yao, Da Yang, James P. C. Duncan et al. · PNAS Nexus</sub> | Allen Institute for AI (Ai2, ACE), Lawrence Berkeley National Laboratory / NERSC, Stanford University, University of California, Berkeley, University of Chicago |  |
 | 2025-10-01 | [Daily SLP and 500-hPa Z SOM Patterns Explain Lightning Variability in Alaska](https://doi.org/10.1175/aies-d-24-0122.1)<br><sub>Joshua Hostler, Uma S. Bhatt, Peter A. Bieniek et al. · Artificial Intelligence for the Earth Systems</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
 | 2025-10-01 | [Koopman Theory for Enhanced Tropical Pacific SST Forecasting](https://doi.org/10.1175/aies-d-24-0088.1)<br><sub>Paula Lorenzo Sánchez, Matthew Newman, John Albers et al. · Artificial Intelligence for the Earth Systems</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
 | 2025-10-01 | [Application of an Interpretable Prototypical-Part Network to Subseasonal to Seasonal Climate Prediction over North America](https://doi.org/10.1175/aies-d-24-0021.1)<br><sub>Nicolas J. Gordillo, Elizabeth A. Barnes · Artificial Intelligence for the Earth Systems</sub> | Colorado State University (incl. CIRA) |  |
@@ -536,6 +543,7 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898) (2026)
 - [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1) (2026)
 - [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1) (2026)
 - [Combined climate-mode regimes and South American precipitation anomalies: statistical inference and interpretable machine learning](https://doi.org/10.1007/s00382-026-08447-y) (2026)

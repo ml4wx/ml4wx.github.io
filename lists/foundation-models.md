@@ -65,6 +65,7 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 ## Also relevant
 
+- [Km-scale weather forecasts in regions with little to no data](https://arxiv.org/abs/2612.06594) (2026)
 - [Artificial intelligence and machine learning for short-to-medium range weather prediction](https://doi.org/10.1038/s43017-026-00849-0) (2026)
 - [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296) (2026)
 - [Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model](https://arxiv.org/abs/2611.24020) (2026)

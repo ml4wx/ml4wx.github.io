@@ -328,6 +328,8 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 ## Also relevant
 
+- [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343) (2026)
+- [Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration](https://arxiv.org/abs/2611.39581) (2026)
 - [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1) (2026)
 - [Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments](https://arxiv.org/abs/2611.31564) (2026)
 - [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315) (2026)

@@ -5,10 +5,14 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/data-assimilation/)
 
-261 papers (23 ⭐). Newest first.
+265 papers (23 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [Observation-Driven Zero-Start Cycling Initialization for Regional Weather Forecasting](https://doi.org/10.21203/rs.3.rs-11799431/v1)<br><sub>yuyuan zhang, Guangqing Zhou, Jiangjiang Xia et al. · Research Square</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
+| 2026-12-03 | [CRPS-Var: Variational data assimilation of noisy and extremely sparse observations](https://arxiv.org/abs/2612.06593)<br><sub>Anastasia Georgiou, Levente Klein, Juan Nathaniel et al.</sub> | IBM Research, NASA, Columbia University (LEAP, Lamont-Doherty) |  |
+| 2026-12-03 | [Autoencoder-based Background Error Covariance Model](https://arxiv.org/abs/2612.06548)<br><sub>Liam Adams, Yannick Trémolet, François Hébert et al.</sub> | ECMWF, NSF NCAR / UCAR |  |
+| 2026-12-01 | [Entropy‐Assisted Deep Learning Assimilation for Simulating Arctic Precipitation d‐Excess and Moisture Source Attribution](https://doi.org/10.1029/2025wr042815)<br><sub>Mojtaba Heydarizad, Zhongfang Liu · Water Resources Research</sub> |  |  |
 | 2026-11-25 | [BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants](https://arxiv.org/abs/2611.33720)<br><sub>Aditya Sai Pranith Ayapilla, Yuki Yasuda, Ryo Onishi</sub> | ECMWF, Japan Meteorological Agency (JMA) |  |
 | 2026-11-18 | ⭐ [Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model](https://arxiv.org/abs/2611.24020)<br><sub>Eliot J. Kim, Eric J. Mei, Peter D. Ivatt et al.</sub> | NVIDIA, ECMWF, University of Washington |  |
 | 2026-11-17 | [An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast](https://arxiv.org/abs/2611.22024)<br><sub>Yash Diggikar, Milton Halem, Aishwarya Raman</sub> | NASA |  |
@@ -273,6 +277,8 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 ## Also relevant
 
+- [IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors](https://arxiv.org/abs/2612.05495) (2026)
+- [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723) (2026)
 - [Machine learning weather prediction at the operational threshold: architectures, data, evaluation, and the observation-interface frontier](https://doi.org/10.5281/zenodo.23788895) (2026)
 - [UDL-RT: A unified differentiable all-sky microwave radiative transfer model with learnable parameterizations](https://arxiv.org/abs/2610.24627) (2026)
 - [Diffusion‐Based Reconstruction of Western North Pacific Surface Winds From CYGNSS for Tropical Cyclone Analysis](https://doi.org/10.1029/2026ms005911) (2026)

@@ -5,10 +5,15 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/local-forecasting/)
 
-1161 papers (0 ⭐). Newest first.
+1166 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-05 | [Short-term regional precipitation forecasting over Dublin using ERA5 reanalysis: robustness, probabilistic reliability, and predictor attribution](https://doi.org/10.1007/s12145-026-02331-3)<br><sub>Yue Li, Soumyabrata Dev · Earth Science Informatics</sub> |  |  |
+| 2026-12-04 | [Physics-guided models for precipitation forecasting in the Sutri Dhaka Glacier Basin: a comparative deep learning study](https://doi.org/10.1007/s00382-026-08484-7)<br><sub>V Sakthivel Samy, Anuj Abraham, Shitala Prasad · Climate Dynamics</sub> |  |  |
+| 2026-12-02 | [LM-AFC-SMOTE: A novel oversampling method for binary rainfall prediction under severe class imbalance](https://doi.org/10.3389/fenvs.2026.1943442)<br><sub>Balaji V, Sivagami M · Frontiers in Environmental Science</sub> |  |  |
+| 2026-12-01 | [Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework](https://doi.org/10.1016/j.scs.2026.108190)<br><sub>Gigih Rahmandhani Setyantho, Jee Heon Rhee, Steve Hung Lam Yim et al. · Sustainable Cities and Society</sub> |  |  |
+| 2026-11-28 | [Station-Level Short-Term Weather Forecasting Using Rolling Cross-Validation Model Averaging](https://doi.org/10.3390/atmos17121184)<br><sub>Changsheng Dou, Tengzhe Zhao, Jiahui Zou · Atmosphere</sub> |  |  |
 | 2026-11-24 | [WEATHER FORECASTING USING A ONE-DIMENSIONAL CONVOLUTIONAL NEURAL NETWORK WITH ATTENTION-BASED GATED RECURRENT UNIT AND ADAPTIVE WILD HORSE ALGORITHM OPTIMIZATION](https://doi.org/10.47163/agrociencia.v61i1.3688)<br><sub>Sreedevi Balasubramanian, Senduru Srinivasulu, Chitra Devarajulu et al. · Agrociencia</sub> |  |  |
 | 2026-11-20 | [Optimized Deep Learning Ensembles for Urban Air Temperature Forecasting Using SLSQP](https://doi.org/10.1007/s42979-026-05441-3)<br><sub>Aditya Kumar, Ravi Patel, Niharika Koch et al. · SN Computer Science</sub> |  |  |
 | 2026-11-19 | [Explainable Machine Learning for Rare Fog Prediction at Ivato Airport](https://doi.org/10.5281/zenodo.24362147)<br><sub>Valisoa Nantenaina Iangotiana Andriafalimanana · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |

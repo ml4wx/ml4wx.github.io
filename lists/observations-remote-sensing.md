@@ -5,10 +5,17 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/observations-remote-sensing/)
 
-1150 papers (2 ⭐). Newest first.
+1157 papers (2 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-05 | [Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data](https://doi.org/10.1029/2026gl126485)<br><sub>Min Han, Jiming Li, Jiayi Li et al. · Geophysical Research Letters</sub> |  |  |
+| 2026-12-03 | [IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors](https://arxiv.org/abs/2612.05495)<br><sub>Simone Raciti, Michele Martinazzo, Giovanni De Cillis et al.</sub> | University of Reading |  |
+| 2026-12-01 | [Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing](https://doi.org/10.1016/j.jag.2026.105714)<br><sub>Xiuguang Yao, Chaoqian Xu, Wenjie Peng et al. · International Journal of Applied Earth Observation and Geoinformation</sub> |  |  |
+| 2026-11-30 | [Sea Surface Wind Speed Estimation from Underwater Ambient Noise Using a Two-Dimensional Convolutional Neural Network](https://doi.org/10.3390/rs18234156)<br><sub>Lei Xie, Nianbo Jiang, Zongwei Liu et al. · Remote Sensing</sub> |  |  |
+| 2026-11-30 | [EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation](https://arxiv.org/abs/2611.41220)<br><sub>Diaa Addeen abuhani, Mohamed Atef Abouelhadid, Muhammad Akhtar Munir et al.</sub> | Massachusetts Institute of Technology (MIT) |  |
+| 2026-11-29 | [Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates](https://arxiv.org/abs/2612.00055)<br><sub>Shammo Biswas, Md. Ashraful Alam, Mohammad Ali Moni</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
+| 2026-11-27 | [WEAVE: Weather-field Exchange for Atmospheric Variable Estimation](https://arxiv.org/abs/2611.38110)<br><sub>Anurup Naskar, Pritthijit Nath</sub> | NVIDIA, University of Cambridge (Aardvark), New York University (M2LInES) |  |
 | 2026-11-18 | [Profiling tropospheric water vapor over China by combining ground-based GNSS meteorology and FY-4B/GIIRS data: A deep learning fusion approach](https://doi.org/10.1016/j.atmosres.2026.109451)<br><sub>Zhipeng Cao, Jiang Peng, 张青兰 et al. · Atmospheric Research</sub> |  |  |
 | 2026-11-18 | [End-to-End Landsat Land Surface Temperature Reconstruction with AlphaEarth Embeddings](https://arxiv.org/abs/2611.24243)<br><sub>Shengjie Liu</sub> | NVIDIA |  |
 | 2026-11-15 | ⭐ [GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors](https://arxiv.org/abs/2611.19978)<br><sub>Simon Pfreundschuh, Paula J. Brown, Christian D. Kummerow</sub> | NASA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Colorado State University (incl. CIRA) |  |
@@ -71,7 +78,7 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 | 2026-08-26 | [Convolution neural network-based estimation of high-resolution urban canopy parameters for urban climate modelling](https://doi.org/10.1016/j.uclim.2026.103098)<br><sub>Kshama Gupta, Kakali Deka, Surendra Kumar Sharma et al. · Urban Climate</sub> |  |  |
 | 2026-08-26 | [WaveOp-LiteFM: Lightweight Neural-Operator Flow Matching for Satellite-to-Radar Precipitation Retrieval](https://arxiv.org/abs/2608.25818)<br><sub>Chun-Lei Shi, Yecheng Zhang, Yu-Feng Zhu et al.</sub> |  |  |
 | 2026-08-26 | [Tropospheric temperature and humidity profile retrieval from Meteosat Flexible Combined Imager based on deep learning](https://arxiv.org/abs/2608.25700)<br><sub>Alejandro Salgueiro, Johannes Rausch, Julie Thérèse Villinger et al.</sub> |  |  |
-| 2026-08-25 | [A Hardware-Aware Deep Learning Framework for Wind Retrieval from Raw Doppler Spectra of Radar Wind Profilers](https://doi.org/10.5194/egusphere-2026-3168)<br><sub>Kyung Hun Lee, Rackhun Son, Byung Hyuk Kwon</sub> |  |  |
+| 2026-08-25 | [A Hardware-Aware Deep Learning Framework for Wind Retrieval from Raw Doppler Spectra of Radar Wind Profilers](https://doi.org/10.5194/amt-19-7901-2026)<br><sub>Kyung Hun Lee, Rackhun Son, Byung Hyuk Kwon · Atmospheric measurement techniques</sub> |  |  |
 | 2026-08-25 | [Deep Learning Super Resolution for Satellite Cloud Mask Downscaling](https://arxiv.org/abs/2608.24715)<br><sub>Angelos Georgakis, Valentina Kanaki, Giorgos Giannopoulos et al.</sub> |  |  |
 | 2026-08-24 | [Deep Reinforcement Learning – Driven Optimization of Ice Cloud Bulk Scattering Properties in RTTOV-SCATT Using Arctic Weather Satellite Observations](https://doi.org/10.5194/egusphere-2026-4021)<br><sub>K Chen, Yuyang Yao, Fujia Meng</sub> |  |  |
 | 2026-08-24 | [Komparasi Arsitektur Densenet121, MobilenetV2, dan Resnet50 Untuk Klasifikasi Awan Menggunakan Transfer Learning](https://doi.org/10.36050/6hwf0s96)<br><sub>Yashin Al Fauzy Sabara, Carissa Fathinah Balti, Ahmad Hasan Faqih Aulia et al. · Jurnal Ilmiah Betrik</sub> |  |  |
@@ -1162,6 +1169,9 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 ## Also relevant
 
+- [Multi-source hail size estimation in Germany using tree-based machine learning](https://doi.org/10.5194/egusphere-2026-5854) (2026)
+- [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939) (2026)
+- [Enhanced Deep Learning-Based Tropical Cyclone Detection Using Multi-Spectral Himawari-8/9 Satellite Imagery and Temporal Information Derived from Atmospheric Motion Vectors over the Western North Pacific](https://doi.org/10.5194/egusphere-2026-5790) (2026)
 - [Physics-Informed Multimodal Machine Learning and Cross-Basin Generalization for Tropical Cyclone Rapid Intensification (1980–2026)](https://doi.org/10.5281/zenodo.24617715) (2026)
 - [C2Rain: An End-to-End Deep Learning Method for Satellite Quantitative Precipitation Forecasting over Northwest China](https://doi.org/10.3390/rs18234062) (2026)
 - [Forecasting precipitable water vapor at unmonitored coastal sites using a sparse GNSS network and NWP forecasts](https://doi.org/10.21203/rs.3.rs-11322350/v1) (2026)

@@ -121,6 +121,11 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 ## Also relevant
 
+- [CRPS-Var: Variational data assimilation of noisy and extremely sparse observations](https://arxiv.org/abs/2612.06593) (2026)
+- [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767) (2026)
+- [A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power](https://arxiv.org/abs/2612.01749) (2026)
+- [VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble](https://arxiv.org/abs/2611.41660) (2026)
+- [Vernier: Learning to Resolve Subkilometer Surface Weather from Observations](https://arxiv.org/abs/2611.39922) (2026)
 - [A Cascaded Residual Diffusion Model for Reliable Ensemble Nowcasting](https://doi.org/10.3390/rs18234107) (2026)
 - [AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting](https://arxiv.org/abs/2611.34101) (2026)
 - [BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants](https://arxiv.org/abs/2611.33720) (2026)

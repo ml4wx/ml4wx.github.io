@@ -5,11 +5,13 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/regional-km-scale/)
 
-90 papers (7 ⭐). Newest first.
+92 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
-| 2026-11-27 | [Deep-learning prediction of low-altitude three-dimensional wind fields over the middle and lower Yangtze River Basin using surface meteorological predictors](https://doi.org/10.5194/egusphere-2026-7434)<br><sub>Yuchen Ye, Hong Yan Liang, Zixuan Qi et al.</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
+| 2026-12-04 | [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343)<br><sub>Bin Wang, Wei Zhang, Song Gao et al. · Journal of Marine Science and Engineering</sub> |  |  |
+| 2026-12-03 | ⭐ [Km-scale weather forecasts in regions with little to no data](https://arxiv.org/abs/2612.06594)<br><sub>Björn Lütjens, Paolo Giani, Campbell D Watson et al.</sub> | IBM Research, NASA, Massachusetts Institute of Technology (MIT) |  |
+| 2026-11-27 | [Deep-learning prediction of low-altitude three-dimensional wind fields over the middle and lower Yangtze River Basin using surface meteorological predictors](https://doi.org/10.5194/egusphere-2026-7434)<br><sub>Yuchen Ye, Hong Yan Liang, Zixuan Qi et al.</sub> | China Meteorological Administration (CMA), Nanjing University of Information Science & Technology (NUIST) |  |
 | 2026-11-17 | [Artificial Intelligence Applications in Earth System Modeling and Geoscience: A Hybrid Deep Learning Framework for Precipitation and Soil Moisture Prediction](https://doi.org/10.59075/tamsaal.v4i11.280)<br><sub>Zohair Aman Khan, Faizan Ur Rehman Qaiser, Sami Ullah Tahir · TAMSAAL</sub> |  |  |
 | 2026-11-03 | [Towards Rapid and Data-Efficient Urban Climate Assessment using Machine Learning Frameworks](https://doi.org/10.21203/rs.3.rs-11241479/v1)<br><sub>Nisha Patel, Lester W. Mackey, Jian Zhong et al. · Research Square</sub> | Microsoft Research (AI for Science) |  |
 | 2026-10-27 | [Scale-aware and spatially-localised optimisation of kilometre-scale MLWP models](https://arxiv.org/abs/2610.37325)<br><sub>James Chappell, Sophie Luise Arana, Jack Bowyer et al.</sub> | Met Office, The Alan Turing Institute |  |
@@ -102,6 +104,8 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 ## Also relevant
 
+- [Observation-Driven Zero-Start Cycling Initialization for Regional Weather Forecasting](https://doi.org/10.21203/rs.3.rs-11799431/v1) (2026)
+- [Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions](https://arxiv.org/abs/2611.37369) (2026)
 - [Resolution-adaptive generative ensemble prediction with integrated global-to-regional modelling on unstructured meshes](https://doi.org/10.1038/s41612-026-01579-2) (2026)
 - [Physics-constrained transformer for medium-to-low altitude wind speed and precipitation short-range forecasting](https://doi.org/10.1016/j.engappai.2026.116680) (2026)
 - [A Data-Driven Tropical Cyclone Model Based on Lagrangian Limited-Area Transformers: Investigating Physical Fidelity through Real-Case Simulations and Idealized Experiments](https://doi.org/10.1175/jas-d-26-0056.1) (2026)

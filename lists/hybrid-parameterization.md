@@ -5,10 +5,11 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/hybrid-parameterization/)
 
-424 papers (30 ⭐). Newest first.
+425 papers (30 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-11-30 | [Learning the uncertain physics of weather and climate models](https://doi.org/10.21203/rs.3.rs-11457604/v1)<br><sub>Peter Ukkonen, Hannah M. Christensen · Research Square</sub> | University of Oxford |  |
 | 2026-11-24 | [Development of a Transformer‐based cloud‐fraction parametrization scheme for the Korean Integrated Model](https://doi.org/10.1002/qj.70365)<br><sub>Hyeon-Ju Jeon, Rae‐Seol Park, Gil Lee et al. · Quarterly Journal of the Royal Meteorological Society</sub> |  |  |
 | 2026-10-19 | [From Physics-Based Parameterization to Data-Driven Emulation of Planetary Boundary Layer Turbulence in BAM- 1D](https://doi.org/10.21203/rs.3.rs-10620663/v1)<br><sub>Antonio Vicente Pereira Neto, Enver Manuel Amador, Ramirez Gutierrez et al. · Research Square</sub> |  |  |
 | 2026-10-19 | [Physics-anchored residual quantum neural networks for cloud-cover parameterization](https://arxiv.org/abs/2610.26279)<br><sub>Zhuo Wang, Ce Yu, Bin Yang</sub> |  |  |
@@ -57,7 +58,7 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 | 2026-04-30 | [Acceleration of horizontal numerical advection for atmospheric modeling through surrogate modeling with temporal coarse-graining](https://arxiv.org/abs/2605.10956)<br><sub>Manho Park, Christopher V. Rackauckas, Christopher W. Tessum</sub> | Massachusetts Institute of Technology (MIT) |  |
 | 2026-04-22 | [climt-paraformer: Stable Emulation of Convective Parameterization using a Temporal Memory-aware Transformer](https://arxiv.org/abs/2604.21085)<br><sub>Shuochen Wang, Nishant Yadav, Joy Merwin Monteiro et al.</sub> |  |  |
 | 2026-04-15 | [Process‐Oriented Calibration of a Turbulence Scheme in the DOE's Global Storm‐Resolving Model Using Machine Learning](https://doi.org/10.1029/2025gl120241)<br><sub>Yunyan Zhang, T. Su, He-Wei Tang et al. · Geophysical Research Letters</sub> |  |  |
-| 2026-04-08 | [Contrail formation for aircraft with hydrogen combustion – Part 3: A neural-network-based parameterization of ice crystal number](https://doi.org/10.5194/egusphere-2026-1088)<br><sub>Josef Zink, Cornelius Weiß-Rehm, Simon Unterstraßer et al.</sub> |  |  |
+| 2026-04-08 | [Contrail formation for aircraft with hydrogen combustion – Part 3: A neural-network-based parameterization of ice crystal number](https://doi.org/10.5194/acp-26-17113-2026)<br><sub>Josef Zink, Cornelius Weiß-Rehm, Simon Unterstraßer et al. · Atmospheric chemistry and physics</sub> |  |  |
 | 2026-04-08 | [Observation‐Informed Machine Learning Convective Scheme: A New Training Strategy](https://doi.org/10.1029/2025gl120062)<br><sub>junjie Huang, Lijuan Li, Wenhan Liao et al. · Geophysical Research Letters</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-04-04 | [Optimizing Objective Model Calibration Approaches using Single Column Models](https://arxiv.org/abs/2604.03594)<br><sub>Pappu Paul, Cristian Proistosescu</sub> |  |  |
 | 2026-04-02 | [A Two‐Dimensional Deep Learning Scheme With One Predicator Only to Parametrize Global Lightning](https://doi.org/10.1029/2025gl120502)<br><sub>Ming Yin, Yong Wang, Yong Wang et al. · Geophysical Research Letters</sub> | China Meteorological Administration (CMA), Fudan University (FuXi), Institute of Atmospheric Physics, Chinese Academy of Sciences, Tsinghua University (NowcastNet) |  |

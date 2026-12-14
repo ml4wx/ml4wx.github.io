@@ -1,0 +1,70 @@
+id: doi-10.5194-egusphere-2026-5854
+title: Multi-source hail size estimation in Germany using tree-based machine learning
+authors:
+- Amruta Vurakaranam
+- Christian Berndt
+- Katharina Lengfeld
+- Lukas Josipovic
+- Markus Schultze
+- Katharina Schröer
+date: '2026-12-04'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-5854
+  openalex: W7242575293
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-5854
+  pdf: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5854/egusphere-2026-5854.pdf
+orgs:
+- dwd
+topic: extremes-hazards
+topics:
+- observations-remote-sensing
+type: model
+method:
+- classical-ml
+spatial:
+- regional
+data:
+- radar
+- nwp-analysis
+- other
+status: research
+summary: Tree-based ML models combining radar, NWP and crowd-sourced reports estimate hail size classes
+  in Germany, with SHAP identifying key predictors.
+abstract: 'Hail remains one of the most damaging and uncertain severe weather hazards in Germany. It causes
+  large economic losses, particularly to agriculture and infrastructure with record losses challenging
+  the insurance sector. Despite a recent surge in hail studies, it is not yet possible to reliably estimate
+  hail size on the ground from remote sensing and numerical weather prediction data, impeding both forecasting
+  and climatological studies. This study aims to improve hail size estimation using a machine-learning
+  based, multi-source data approach with explicit focus on model selection process and interpretability.
+  We present a systematic comparative framework building on a set of tree-based machine-learning models
+  (Random Forests, XGBoost, and CatBoost) and perform detailed model explainability analyses including
+  permutation importance and SHAP values to understand which variables are key drivers of hail size prediction.
+  Predictor variables used are dual-polarization radar products, storm detection and tracking data from
+  the German weather service''s (DWD) operational KONRAD3D system, NWP output, DWD''s hydrometeor classification
+  algorithm HYMEC, mesocyclone information and lightning observations. As target variables, crowd-sourced
+  reports from the European Severe Weather Database and DWD WarnWetter-App are used. Hail size is classified
+  into four size classes: no hail/very small (<1 cm), small (1-2 cm), large (2-5 cm), and very large (>5
+  cm). All tree-based models exhibit comparable overall performance and we therefore focus on the random
+  forest to illustrate our analyses and results. In addition to the full feature set, we run the analysis
+  on a reduced feature set obtained from employing an hierarchical clustering approach. Despite a drastic
+  reduction from 123 to 11 predictors (-91.1%), performance remains similar between the full and selected
+  feature sets, with 13 of 15 model-metric combinations changing by less than 3%. The predictive signal
+  is thus sustained without substantial loss in performance. We identify key drivers that can be interpreted
+  as observable links across the physical processes involved in hail formation and growth. They span from
+  larger-scale environmental conditions to storm-scale dynamics and organization and small-scale hail-production
+  indicators. Across the full and reduced feature configurations, the models tend to favor the majority
+  class (small hail, class 1), reflecting the pronounced class imbalance in the dataset. Strong weighted
+  F1 scores compared to the macro F1 and balanced accuracy metrics indicate reduced performance for the
+  less frequently observed hail-size categories. Finally, we present an ensemble approach combining models
+  to improve predictive performance for the large and very large hail classes. Results indicate that ensembling
+  can improve the representation of the distribution tails, although at the expense of overall predictive
+  performance. Further research is needed to better balance performance across hail-size classes.'
+significance: 3
+cited_by: 0
+score: 47
+highlight: false
+added: '2026-12-07'
+source: weekly

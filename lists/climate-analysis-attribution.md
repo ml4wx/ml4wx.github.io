@@ -5,10 +5,11 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-analysis-attribution/)
 
-575 papers (4 ⭐). Newest first.
+576 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-03 | [Data-Driven Forecasting of National Temperature Change From Greenhouse Gas Emissions Using Machine Learning](https://doi.org/10.26437/g5v31689)<br><sub>M. A. Aljabery · African Journal Of Applied Research</sub> |  |  |
 | 2026-11-19 | [The Dynamics of the Southern African Droughts Under ENSO and IOD Impacts in ERA5 and CMIP6](https://doi.org/10.1002/joc.70663)<br><sub>Nkongho Ayuketang Arreyndip, Cedric Pizina, Vincent Kongo et al. · International Journal of Climatology</sub> |  |  |
 | 2026-11-10 | [Towards ML-Based Weather-Dependent Diagnostic Index for Urban Heat Island Intensity in the Arctic Cities](https://doi.org/10.3390/cli14110245)<br><sub>Kamil Nazmutdinov, Mikhail I. Varentsov, Alexander A. Baklanov · Climate</sub> |  |  |
 | 2026-11-09 | [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1)<br><sub>Dino Jeričević, Abdel Hannachi, Didier Paolo Monselesan et al. · Research Square</sub> |  |  |
@@ -587,6 +588,11 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 ## Also relevant
 
+- [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z) (2026)
+- [Entropy‐Assisted Deep Learning Assimilation for Simulating Arctic Precipitation d‐Excess and Moisture Source Attribution](https://doi.org/10.1029/2025wr042815) (2026)
+- [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784) (2026)
+- [Observation‐Constrained Projections Reveal Reduced Intensification of Humid Heat Extremes Under Climate Change](https://doi.org/10.1029/2026ef008337) (2026)
+- [Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency](https://arxiv.org/abs/2611.38495) (2026)
 - [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092) (2026)
 - [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)
@@ -713,7 +719,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 - [CMIP6-Constrained Machine Learning Assessment of Pre-Monsoon Rainfall Variability and Near-Term Projection in Selected Districts of Telangana, India](https://doi.org/10.71350/tethysjournal.6) (2026)
 - [SIMILARITY MATCHING OF TYPHOONS USING DEEP LEARNING AND A LARGE ENSEMBLE DATASET FOR DISASTER PREPAREDNESS](https://doi.org/10.2208/journalofjscesp.25-16088) (2026)
 - [Modeling the multi-scale temporal variability of fog harvesting potential in the coastal Atacama region](https://doi.org/10.2139/ssrn.7306987) (2026)
-- [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.2139/ssrn.6929350) (2026)
+- [Investigation of Drought Propagation Mechanisms and Cereal Crop Yield Prediction using Machine Learning Models under Global Warming in Ethiopia](https://doi.org/10.1016/j.envdev.2026.101598) (2026)
 - [Extreme Surface Wind Speed Prediction in Southeast Coastal China Considering Climate Change Impact: A Transformer-Based Approach](https://doi.org/10.2139/ssrn.6506922) (2026)
 - [Drought dynamics and climatic drivers in the Tarim Basin: Remote sensing indices and pixel-wise machine learning](https://doi.org/10.1038/s41598-026-72142-5) (2026)
 - [From Synoptic Forcing to Teleconnections: GWTC-2 Air-Mass Diagnostics and LSTM Predictability of Brazil’s November 2023 Heat Wave](https://doi.org/10.2139/ssrn.6072468) (2026)

@@ -1,0 +1,56 @@
+id: doi-10.21203-rs.3.rs-11799431-v1
+title: Observation-Driven Zero-Start Cycling Initialization for Regional Weather Forecasting
+authors:
+- yuyuan zhang
+- Guangqing Zhou
+- Jiangjiang Xia
+- 靳江波
+- Run Guo
+date: '2026-12-04'
+year: 2026
+venue: Research Square
+venue_type: preprint
+ids:
+  doi: 10.21203/rs.3.rs-11799431/v1
+  openalex: W7242629008
+links:
+  paper: https://doi.org/10.21203/rs.3.rs-11799431/v1
+  pdf: https://www.researchsquare.com/article/rs-11799431/v1.pdf?c=1796430695000
+orgs:
+- iap-cas
+topic: data-assimilation
+topics:
+- regional-km-scale
+type: model
+method:
+- other
+timescale:
+- short
+spatial:
+- regional
+data:
+- stations
+- satellite
+status: research
+summary: Zero-start cycling initialization builds regional initial states from station and infrared observations,
+  cutting 1–24 h RMSE by 3.6–15.7% versus single-window initialization.
+abstract: High-resolution regional forecasting relies on accurate gridded initial states, traditionally
+  produced through computationally expensive numerical data assimilation. Although deep-learning methods
+  have improved the computational efficiency of initial-state estimation, developing zero-start cycling
+  initialization for high-resolution regional forecasting under sparse and irregular observational coverage
+  remains an important challenge. Here, we develop a zero-start cycling initialization method that integrates
+  a trained initialization model with a regional forecasting model. The initial state is constructed from
+  surface station observations and infrared brightness temperatures, then progressively updated through
+  successive six-hour forecast–analysis cycles using internally generated forecast backgrounds and newly
+  available observations. The results show that, compared with single-window observation-only initialization,
+  the proposed method reduces the gridpoint root-mean-square errors (RMSEs) over 1–24 h forecast lead
+  times by 3.6%, 15.7%, and 9.0% for wind speed, temperature, and specific humidity, respectively. Forecast
+  errors decrease progressively across the first three cycles, demonstrating the cumulative benefits of
+  successive state updates. The method also improves fine-scale spatial structures and spatial variability
+  in the forecasts. These results demonstrate the value of zero-start cycling initialization for regional
+  forecasting and its potential to reduce the computational cost of high-resolution regional initialization.
+significance: 4
+score: 26
+highlight: false
+added: '2026-12-07'
+source: weekly
