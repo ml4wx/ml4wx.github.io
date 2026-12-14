@@ -1,0 +1,51 @@
+id: arxiv-2611.39581
+title: Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration
+authors:
+- Ziyu Zhou
+- Jianyu Lai
+- Tian Zhou
+- Yuxuan Liang
+- James Kwok
+date: '2026-11-29'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.39581'
+  openalex: W7242021692
+links:
+  paper: https://arxiv.org/abs/2611.39581
+  pdf: https://arxiv.org/pdf/2611.39581
+topic: post-processing
+topics:
+- global-medium-range
+type: model
+method:
+- other
+timescale:
+- medium
+spatial:
+- global
+data:
+- era5
+status: research
+summary: SphereTTC is a gradient-free test-time calibration that corrects frozen global forecasters in
+  a spherical harmonic subspace, cutting nRMSE by 4.2% across 11 backbones.
+abstract: 'Accurate medium-range global weather forecasting is critical for disaster preparedness and
+  resource management, yet deployed data-driven forecasters still exhibit systematic errors that vary
+  across variables, regions, and lead times. Although the ground truth of issued forecasts becomes available
+  continuously after deployment, existing neural calibrators either fix their parameters after offline
+  training or rely on iterative gradient updates that trade off adaptation speed, stability, and computational
+  cost. In this paper, we propose SphereTTC, the first gradient-free test-time calibration framework that
+  refines the outputs of frozen global weather forecasters within a truncated spherical harmonic subspace
+  using delayed ground truth. It couples: (1) a spherical harmonic residual correction with smooth spectral
+  tapering, which constrains the spatial complexity of each adjustment while preserving fine-scale structure;
+  (2) a closed-form, identity-regularized affine update estimated from a rolling history of forecast-ground-truth
+  pairs; and (3) a chronological validation gate that sets the correction strength by evaluating corrections
+  fitted on earlier pairs against more recent ones. Extensive experiments on ERA5 show that SphereTTC
+  consistently reduces the overall nRMSE of all 11 forecasting backbones by 4.2% on average and outperforms
+  existing calibration methods in error reduction.'
+significance: 4
+score: 16
+highlight: false
+added: '2026-12-07'
+source: weekly

@@ -1,0 +1,49 @@
+id: doi-10.5194-egusphere-2026-5790
+title: Enhanced Deep Learning-Based Tropical Cyclone Detection Using Multi-Spectral Himawari-8/9 Satellite
+  Imagery and Temporal Information Derived from Atmospheric Motion Vectors over the Western North Pacific
+authors:
+- Thanh Ha Do
+- The Son Phan
+- Tien Du Duc
+date: '2026-12-01'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-5790
+  openalex: W7241966615
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-5790
+topic: extremes-hazards
+topics:
+- observations-remote-sensing
+type: model
+method:
+- transformer
+- cnn
+spatial:
+- regional
+data:
+- satellite
+status: research
+summary: Motion-aware YOLOX detector using Himawari-8/9 infrared channels plus atmospheric motion vectors
+  reaches 0.902 mAP50 for tropical cyclone detection.
+abstract: This research implements a deep learning (DL) model for fully automated tropical cyclone (TC)
+  detection using multi-spectral imagery from geostationary satellites. To enrich the information available
+  to the DL model, we incorporate temporal satellite-derived wind (Atmospheric Motion Vectors-AMVs) data
+  to provide additional dynamical features that capture the secondary circulation characteristics of TCs,
+  thereby enhancing the model's ability to identify early-stage TC structures. The comprehensive framework
+  for (TC) detection includes Himawari-8/9 multi-channel satellite data (IR1, IR2, and WV) acquisition,
+  data preprocessing and augmentation, auxiliary motion-aware feature generation, denoted as Hwind, from
+  AMVs, ground-truth annotation based on the International Best Track Archive for Climate Stewardship
+  (IBTrACS), DL model development, and comparative performance evaluation. The research evaluates several
+  DL detection models, including YOLOX, YOLOv12, RF-DETR, RT-DETR, and Co-DETR, for comparative performance
+  analysis. Combined with YOLOX and Varifocal Loss, the proposed motion-aware detector improves recall
+  for weak TC structures and achieves an mAP50 of 0.902 on the independent 2023–2024 test set. Cross-model
+  ablations show that the AMV channel consistently improves both mAP50 and mAP50:95, indicating that temporal-motion
+  data can support complementary information beyond infrared appearance alone.
+significance: 3
+cited_by: 0
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly

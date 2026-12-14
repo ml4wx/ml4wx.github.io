@@ -5,7 +5,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-859 papers (1 ⭐). Newest first.
+867 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
@@ -16,6 +16,14 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-12-08 | [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395)<br><sub>Abdourahman Khaireh-Walieh, Seifeddine Ben Elghali</sub> |  |  |
 | 2026-12-07 | [PHYSICS-CONSTRAINED COPULA WEATHER GENERATOR FOR CLIMATE-RESILIENT RISK ASSESSMENT OF OFFSHORE OIL AND GAS INFRASTRUCTURE](https://doi.org/10.5281/zenodo.24926776)<br><sub>Ishaku Prince Abner · Ayden Energies Journal</sub> |  |  |
 | 2026-12-05 | [A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa](https://arxiv.org/abs/2612.08729)<br><sub>Rogers Mukiibi, Jan Mikelson</sub> | NASA |  |
+| 2026-12-03 | [Machine Learning-Based Weather Forecasting Decision Support System for Improved Development Planning in Sri Lanka](https://doi.org/10.13140/rg.2.2.22261.82409/1)<br><sub>R H Senanayake</sub> |  |  |
+| 2026-12-03 | [Climate change impacts on potato late blight and early blight risk in northwestern Spain: A bias-corrected regional climate and epidemiological modelling approach](https://doi.org/10.1016/j.cliser.2026.100768)<br><sub>B H Thomas, Laura Meno, Diego Fernández-Nóvoa et al. · Climate Services</sub> |  |  |
+| 2026-12-03 | [Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage](https://arxiv.org/abs/2612.06178)<br><sub>Bo Li, Junwei Ma, Samuel Brody et al.</sub> |  |  |
+| 2026-12-02 | [Prediction of Heat-Related Illness Warning Periods Under Climate Change: Development of a Machine Learning–Based Method](https://doi.org/10.2196/102245)<br><sub>Geunsoo Jang, Giphil Cho, Jeonghwa Seo et al. · JMIR Public Health and Surveillance</sub> |  |  |
+| 2026-12-02 | [Probabilistic wind power forecasting using data-driven models with parametric and non-parametric uncertainty estimation](https://doi.org/10.1177/09576509261510971)<br><sub>Gabriele Abbadessa, Francesco Tarantino, Valerio Francesco Barnabei et al. · Proceedings of the Institution of Mechanical Engineers Part A Journal of Power and Energy</sub> |  |  |
+| 2026-12-01 | [Multi-task patch-based deep learning with prior-informed constraints for reliable short-term wind power forecasting](https://doi.org/10.1016/j.seta.2026.105610)<br><sub>Peidong Xu, Yangwu Shen, Yuanyi Bao et al. · Sustainable Energy Technologies and Assessments</sub> |  |  |
+| 2026-12-01 | [Symmetric cross-attention with multi-scale visual features for enhanced multimodal time-series prediction](https://doi.org/10.1016/j.egyr.2026.109842)<br><sub>Daiwei Li, Zhengdao Fang, Xin Tang et al. · Energy Reports</sub> |  |  |
+| 2026-12-01 | [A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic Power](https://arxiv.org/abs/2612.01749)<br><sub>Krzysztof Siwek</sub> | ECMWF |  |
 | 2026-11-26 | [Short-term PV power forecasting using numerical weather prediction data](https://doi.org/10.1016/j.ecmx.2026.102495)<br><sub>Jakub Hampejs, Martin Kozelka, Jan Štěrba et al. · Energy Conversion and Management X</sub> |  |  |
 | 2026-11-23 | [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](https://arxiv.org/abs/2611.30198)<br><sub>Parastoo Farajpoor, Mohammadreza Narimani</sub> |  |  |
 | 2026-11-20 | [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2)<br><sub>Lei Jin, Yixiong Lu, Jianping Tang et al. · Environmental Research Letters</sub> | China Meteorological Administration (CMA), Nanjing University of Information Science & Technology (NUIST), Tsinghua University (NowcastNet) |  |
@@ -874,7 +882,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 - [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
 - [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
 - [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224) (2026)
-- [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z) (2026)
+- [Deep learning image-to-image methods for intraday solar forecasting using geostationary satellite imagery](https://doi.org/10.1016/j.solener.2026.115233) (2026)
 - [Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework](https://doi.org/10.1016/j.scs.2026.108190) (2026)
 - [Post-processing solar irradiance forecasts using deep learning with gridded numerical weather prediction inputs](https://doi.org/10.1016/j.adapen.2026.100325) (2026)
 - [A physically constrained framework for reconstructing high-resolution solar irradiance from accumulated radiation in machine-learning weather forecasts](https://doi.org/10.5194/egusphere-2026-6594) (2026)

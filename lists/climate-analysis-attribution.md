@@ -14,7 +14,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 | 2026-12-09 | [Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations](https://arxiv.org/abs/2612.15752)<br><sub>Erik A. Bensen, Victor Alejandro Sanchez, Hamish Gordon et al.</sub> | NASA |  |
 | 2026-12-07 | [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841)<br><sub>Swetha Kamala Balyapelly · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-12-07 | [Explainable machine learning identification of oceanic and land-surface drivers of seasonal rainfall across Ghana's ecological zones](https://doi.org/10.1016/j.heliyon.2026.e45853)<br><sub>Albert Lawerh Ashie, Kwame Obeng, Jefferson-Aaron Ayerbi Totimeh et al. · Heliyon</sub> |  |  |
-| 2026-12-04 | [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z)<br><sub>Wei Dong, XiaoJing Jia, Ruowen Yang et al. · npj Clean Air</sub> | Tsinghua University (NowcastNet) |  |
+| 2026-12-03 | [Data-Driven Forecasting of National Temperature Change From Greenhouse Gas Emissions Using Machine Learning](https://doi.org/10.26437/g5v31689)<br><sub>M. A. Aljabery · African Journal Of Applied Research</sub> |  |  |
 | 2026-11-19 | [The Dynamics of the Southern African Droughts Under ENSO and IOD Impacts in ERA5 and CMIP6](https://doi.org/10.1002/joc.70663)<br><sub>Nkongho Ayuketang Arreyndip, Cedric Pizina, Vincent Kongo et al. · International Journal of Climatology</sub> |  |  |
 | 2026-11-10 | [Towards ML-Based Weather-Dependent Diagnostic Index for Urban Heat Island Intensity in the Arctic Cities](https://doi.org/10.3390/cli14110245)<br><sub>Kamil Nazmutdinov, Mikhail I. Varentsov, Alexander A. Baklanov · Climate</sub> |  |  |
 | 2026-11-09 | [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1)<br><sub>Dino Jeričević, Abdel Hannachi, Didier Paolo Monselesan et al. · Research Square</sub> |  |  |
@@ -594,6 +594,11 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 ## Also relevant
 
 - [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669) (2026)
+- [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z) (2026)
+- [Entropy‐Assisted Deep Learning Assimilation for Simulating Arctic Precipitation d‐Excess and Moisture Source Attribution](https://doi.org/10.1029/2025wr042815) (2026)
+- [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784) (2026)
+- [Observation‐Constrained Projections Reveal Reduced Intensification of Humid Heat Extremes Under Climate Change](https://doi.org/10.1029/2026ef008337) (2026)
+- [Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency](https://arxiv.org/abs/2611.38495) (2026)
 - [Regional climate impacts of AMOC collapse from dynamical and machine-learning downscaling](https://doi.org/10.5194/egusphere-2026-7092) (2026)
 - [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)

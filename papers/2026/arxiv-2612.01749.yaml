@@ -1,0 +1,52 @@
+id: arxiv-2612.01749
+title: A Discrete-Continuous Mixture Formulation for Diffusion-Based Probabilistic Forecasting of Photovoltaic
+  Power
+authors:
+- Krzysztof Siwek
+date: '2026-12-01'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.01749'
+  openalex: W7242299180
+links:
+  paper: https://arxiv.org/abs/2612.01749
+  pdf: https://arxiv.org/pdf/2612.01749
+orgs:
+- ecmwf
+topic: applications-impacts
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+timescale:
+- short
+spatial:
+- local
+data:
+- nwp-analysis
+status: research
+summary: A discrete-continuous mixture of diffusion models keeps PV power forecasts non-negative, improving
+  CRPS by 11–14% over an unbounded diffusion model at three plants.
+abstract: Diffusion models for probabilistic photovoltaic power forecasting typically retain the unbounded
+  formulation inherited from image generation, in which both the forward and reverse processes operate
+  over the entire real line. But solar generation is constrained between zero and nameplate capacity,
+  and in the dataset used here, it remains exactly at zero for 43 to 45 percent of hourly observations.
+  When evaluated on 2 years of hourly data from three GEFCom2014 plants, conditioned on archived numerical
+  weather predictions, the standard unbounded model places 27-32\% of its predictive samples below zero.
+  This paper replaces that approach with a discrete-continuous mixture instead. A classifier estimates
+  the probability of zero generation at each lead time, and a diffusion model applied to a logit-transformed
+  variable, trained with a masked loss, describes the output when it is positive. The mixture achieves
+  the lowest continuous ranked probability score at all three plants, improving over the unbounded model
+  by 11-14\% and over the best of four benchmark methods by 13-20\%. Two additional experiments test how
+  far the results generalize. An attention network, with 66 times as many parameters, narrows the score
+  gap but does not reduce the share of physically impossible samples. On a second, independent dataset
+  of 10 Chinese stations at a different temporal resolution (PVOD Database), the performance near the
+  boundary reproduces exactly, although the relative ranking of the formulations does not carry over.
+significance: 3
+cited_by: 0
+score: 47
+highlight: false
+added: '2026-12-07'
+source: weekly

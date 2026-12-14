@@ -334,6 +334,8 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 - [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734) (2026)
 - [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (2026)
 - [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)
+- [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343) (2026)
+- [Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration](https://arxiv.org/abs/2611.39581) (2026)
 - [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1) (2026)
 - [Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments](https://arxiv.org/abs/2611.31564) (2026)
 - [Stochastic climate emulation at reduced cost with ACE2.5-ERA5](https://arxiv.org/abs/2611.28315) (2026)

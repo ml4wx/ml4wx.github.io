@@ -21,7 +21,7 @@ orgs:
 topic: extremes-hazards
 topics:
 - observations-remote-sensing
-type: evaluation
+type: model
 method:
 - classical-ml
 spatial:
@@ -29,11 +29,10 @@ spatial:
 data:
 - radar
 - nwp-analysis
-- stations
 - other
 status: research
-summary: Tree-based models (Random Forest, XGBoost, CatBoost) estimate German hail size from radar and
-  NWP data; a 123-to-11 feature reduction keeps comparable skill.
+summary: Tree-based ML models combining radar, NWP and crowd-sourced reports estimate hail size classes
+  in Germany, with SHAP identifying key predictors.
 abstract: 'Hail remains one of the most damaging and uncertain severe weather hazards in Germany. It causes
   large economic losses, particularly to agriculture and infrastructure with record losses challenging
   the insurance sector. Despite a recent surge in hail studies, it is not yet possible to reliably estimate
@@ -67,5 +66,5 @@ significance: 3
 cited_by: 0
 score: 47
 highlight: false
-added: '2026-12-14'
+added: '2026-12-07'
 source: weekly

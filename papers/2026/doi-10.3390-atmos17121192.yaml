@@ -1,0 +1,58 @@
+id: doi-10.3390-atmos17121192
+title: Quantile U-Net-Based Correction of 10-m Wind Speed Forecasts in Hunan Incorporating Terrain Constraints
+  and an Adaptive Damping Mechanism
+authors:
+- Pei Wu
+- Fei Huo
+- Lintao Li
+- Jia Yu
+- Tingyi Wang
+date: '2026-12-01'
+year: 2026
+venue: Atmosphere
+venue_type: journal
+ids:
+  doi: 10.3390/atmos17121192
+  openalex: W7242011070
+links:
+  paper: https://doi.org/10.3390/atmos17121192
+  pdf: https://www.mdpi.com/2073-4433/17/12/1192/pdf
+topic: post-processing
+type: model
+method:
+- cnn
+timescale:
+- medium
+spatial:
+- regional
+data:
+- nwp-analysis
+- era5
+status: research
+summary: Quantile U-Net with terrain inputs and adaptive damping corrects GEFS 10 m wind forecasts over
+  Hunan for 1–7 days, outperforming raw NWP, quantile mapping and standard U-Net.
+abstract: Near-surface wind forecasting over complex terrain remains challenging because numerical weather
+  prediction (NWP) models often exhibit systematic biases, while conventional deep-learning-based post-processing
+  methods tend to underestimate strong winds and overcorrect at longer forecast lead times. To address
+  these limitations, this study proposes a Quantile U-Net wind field correction model (QUANTILE) for probabilistic
+  correction of 10 m wind forecasts over Hunan Province using Global Ensemble Forecast System (GEFS) reforecast
+  data and ERA5 reanalysis data during 2000–2019. The model integrates terrain information derived from
+  a digital elevation model (DEM) elevation and slope with a convolutional block attention module (CBAM)
+  to better represent terrain-induced forecast errors. A quantile regression framework, together with
+  a strong-wind-aware loss function, is employed to improve the representation of strong-wind events,
+  while a lead-time-adaptive damping mechanism is introduced to suppress overcorrection in medium- and
+  long-range forecasts. Evaluations for forecast lead times of 1–7 days show that QUANTILE consistently
+  outperforms the raw GEFS forecasts, empirical quantile mapping (QM), and a conventional U-Net model,
+  achieving lower root mean square error (RMSE) and mean absolute error (MAE) while maintaining higher
+  pattern correlation coefficients. The improvements are particularly evident for wind speeds exceeding
+  6 m/s and at longer lead times (5–7 days), where QUANTILE provides more accurate and stable forecasts
+  than the conventional U-Net model and QM. Error decomposition further reveals that sequence error is
+  the dominant source of forecast uncertainty and that QUANTILE substantially reduces this component while
+  suppressing the growth of systematic bias. These results demonstrate the potential of integrating terrain
+  information with probabilistic deep learning to improve near-surface wind forecasts over regions with
+  complex terrain.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-07'
+source: weekly

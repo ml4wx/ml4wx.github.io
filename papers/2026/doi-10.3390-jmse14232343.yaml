@@ -17,23 +17,22 @@ ids:
   openalex: W7242578056
 links:
   paper: https://doi.org/10.3390/jmse14232343
-  pdf: https://www.mdpi.com/2077-1312/14/23/2343/pdf
 topic: regional-km-scale
+topics:
+- global-medium-range
 type: model
 method:
 - transformer
-- cnn
 timescale:
 - medium
-- short
 spatial:
 - regional
 data:
 - era5
-- other
+- nwp-analysis
 status: pre-operational
-summary: Boundary-aware multi-step training for a regional FourCastNet over Bohai and Yellow Seas cuts
-  120 h U10 RMSE from 2.2 to 1.0 m/s and Z500 RMSE from 42 to 8 gpm.
+summary: Boundary-aware multi-step training for a FourCastNet-based regional model over the Bohai and
+  Yellow Seas cuts 120 h U10 RMSE from 2.2 to about 1.0 m/s.
 abstract: 'Regional high-resolution weather forecasting is crucial for complex coastal zones, but remains
   highly sensitive to boundary conditions. Data-driven regional AI models often suffer from a training–inference
   mismatch, leading to internal dynamic degradation. To address this, we propose a boundary-aware multi-step
@@ -56,5 +55,5 @@ significance: 3
 cited_by: 0
 score: 12
 highlight: false
-added: '2026-12-14'
+added: '2026-12-07'
 source: weekly

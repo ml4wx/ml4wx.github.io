@@ -6,7 +6,7 @@ authors:
 - Hong‐Li Ren
 - Yaqiang Wang
 - Jieru R Ma
-date: '2026-12-09'
+date: '2026-12-01'
 year: 2026
 venue: Environmental Research Letters
 venue_type: journal
@@ -17,30 +17,28 @@ links:
   paper: https://doi.org/10.1088/1748-9326/aec898
   pdf: https://iopscience.iop.org/article/10.1088/1748-9326/aec898/pdf
 orgs:
-- nuist
 - cma
 topic: post-processing
 topics:
 - s2s-seasonal
 type: model
 method:
-- transformer
+- other
 timescale:
 - seasonal
 spatial:
 - regional
 data:
 - nwp-analysis
-- other
 status: research
-summary: Deep analog error correction with learned attention improves NMME East Asian summer precipitation
-  grid correlation from 0.102 to 0.140 across ten systems.
+summary: A learnable-attention analog error correction for ten NMME seasonal systems raises East Asian
+  summer precipitation grid-point TCC from 0.102 to 0.140.
 abstract: Flood and drought risks associated with continental East Asian summer precipitation pose major
   challenges for disaster preparedness, water-resource management, and climate-risk planning in a densely
   populated monsoon region. Seasonal prediction remains limited because systematic, state-dependent forecast
   errors are difficult to remove with conventional post-processing methods, especially over regions affected
-  by monsoon circulation, moisture transport, local convection, and complex terrain. Here we present deep
-  analog error correction (DAEC), a two-stage post-processing framework that embeds the physical priors
+  by monsoon circulation, moisture transport, local convection, and complex terrain. Here we present Deep
+  Analog Error Correction (DAEC), a two-stage post-processing framework that embeds the physical priors
   of analog error correction into deep learning by replacing handcrafted similarity measures with a learnable
   attention mechanism. DAEC is designed to learn recurrent, state-conditioned precipitation-forecast error
   components from multivariate large-scale climate predictors and historical error libraries. Evaluated
@@ -51,8 +49,8 @@ abstract: Flood and drought risks associated with continental East Asian summer 
   systems and improved correct-then-average NMME-mean skill. Each correction is traceable across multivariate
   predictor states, attention-weighted historical analog years, and verified precipitation-forecast error
   fields, providing a state-conditioned predictor-state-to-error interpretation of the learned correction.
-significance: 3
-score: 22
+significance: 4
+score: 26
 highlight: false
-added: '2026-12-14'
+added: '2026-12-07'
 source: weekly

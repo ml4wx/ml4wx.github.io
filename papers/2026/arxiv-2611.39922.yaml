@@ -1,0 +1,70 @@
+id: arxiv-2611.39922
+title: 'Vernier: Learning to Resolve Subkilometer Surface Weather from Observations'
+authors:
+- Ando Shah
+- Yawen Zhang
+- Favyen Bastani
+- Hadrien Sablon
+- Piper Wolters
+- Joseph Redmon
+- Philipp Hess
+- Troy Arcomano
+- John Chuang
+- Sherrie Wang
+- Oliver Watt-Meyer
+- Gabriel Tseng
+date: '2026-11-29'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2611.39922'
+links:
+  paper: https://arxiv.org/abs/2611.39922
+  pdf: https://arxiv.org/pdf/2611.39922
+orgs:
+- ai2
+- mit
+- uc-berkeley
+- pik
+topic: downscaling
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- transformer
+timescale:
+- short
+spatial:
+- local
+- regional
+data:
+- nwp-analysis
+- stations
+- satellite
+status: research
+summary: Vernier downscales 3 km HRRR forecasts to 100 m using station supervision and produces CRPS-better
+  ensembles, reducing wind MAE by 59% versus HRRR.
+abstract: Wildfire response, agriculture, and urban heat planning need surface weather forecasts at finer
+  scales than operational models provide, yet at these scales observations exist only at sparse weather
+  stations. We present Vernier, which bias-corrects and downscales 3 km HRRR forecasts of 2 m temperature,
+  2 m dew point and 10 m wind to a 100 m grid, supervised only by these stations. Vernier learns a residual
+  correction to a physics-based prior that adjusts HRRR for local terrain. A multi-stream encoder combines
+  the forecast, prior and terrain with Earth-observation embeddings, and a surface-anchored decoder adds
+  fine-scale detail. After deterministic training, we finetune Vernier with latent noise and dropout to
+  generate ensembles. At inference, Searchlight uses neighborhood attention to coordinate each member's
+  stochastic variations beyond the training tile, producing seamless fields in one pass per member without
+  retraining. At unseen stations in the held-out year 2026, Vernier's ensembles achieve lower continuous
+  ranked probability score (CRPS) than all compared probabilistic baselines, and their members better
+  reproduce observed differences between nearby stations. Unlike the compared 100 m ensemble baselines,
+  whose members are noisy or speckled, Vernier's members stay coherent. Its ensemble mean reduces HRRR's
+  mean absolute error (MAE) by 59% for wind speed, 26% for temperature and 38% for dew point. Coarsening
+  Vernier's forecasts to the HRRR grid barely changes MAE at stations, but erases much of the wind and
+  temperature structure that lets high-resolution downscaling recover observed local contrasts. Trained
+  on all eligible historical stations, Vernier outperforms all compared operational models in wind-speed
+  and temperature error (MAE and CRPS), while WeatherNext 3 retains a small advantage for dew point. Vernier
+  improves on station-specific calibration in probabilistic forecasts.
+significance: 5
+score: 55
+highlight: false
+added: '2026-12-07'
+source: weekly

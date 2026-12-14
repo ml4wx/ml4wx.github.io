@@ -14,22 +14,20 @@ ids:
 links:
   paper: https://doi.org/10.1007/s12145-026-02331-3
 topic: local-forecasting
-topics:
-- post-processing
 type: evaluation
 method:
-- classical-ml
-- rnn
 - transformer
+- rnn
+- classical-ml
 timescale:
-- nowcast
+- short
 spatial:
 - local
 data:
 - era5
 status: research
-summary: Compares XGBoost, Transformer and BiLSTM-Attention for six-hour regional Dublin precipitation
-  using ERA5; BiLSTM-Attention reaches 0.2429 mm/h RMSE, with coverage drops for heavy rain.
+summary: Compares XGBoost, transformers and recurrent networks for six-hour Dublin precipitation from
+  ERA5; BiLSTM-Attention is best, but Gaussian intervals undercover heavy rain (44–50%).
 abstract: Short-term precipitation forecasting remains challenging across diverse geographical and climatic
   settings due to the high spatiotemporal variability of rainfall. This study focuses on Dublin, Ireland,
   where maritime influences and rapidly changing atmospheric conditions further complicate rainfall prediction.
@@ -55,5 +53,5 @@ significance: 3
 cited_by: 0
 score: 12
 highlight: false
-added: '2026-12-14'
+added: '2026-12-07'
 source: weekly

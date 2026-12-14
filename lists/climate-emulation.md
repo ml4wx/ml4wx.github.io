@@ -5,11 +5,15 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-emulation/)
 
-253 papers (15 ⭐). Newest first.
+257 papers (17 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
 | 2026-12-08 | [Transferable machine-learning emulation of multi-index drought in a hyper-arid climate: Evidence across CMIP6 models and emission scenarios in Saudi Arabia](https://doi.org/10.1016/j.ejrh.2026.104307)<br><sub>Ahmed Alhomaidhi, Sadaf Javed · Journal of Hydrology Regional Studies</sub> |  |  |
+| 2026-12-01 | ⭐ [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784)<br><sub>Gerardo A. Rivera Tello, Jake W. Casselman, Christina Karamperidou</sub> | ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
+| 2026-11-30 | [Validation of the atmospheric emulator AI2 Climate Emulator v2 (ACE2) for climate studies](https://doi.org/10.5194/egusphere-2026-5686)<br><sub>Kai Bellinghausen, Birgit Hünicke, Eduardo Zorita</sub> |  |  |
+| 2026-11-29 | [AI Climate Emulators Reproduce Their Parents' Temperature Extremes but Lose Land Memory](https://arxiv.org/abs/2611.40084)<br><sub>Gan Zhang</sub> |  |  |
+| 2026-11-28 | ⭐ [Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models](https://arxiv.org/abs/2611.38793)<br><sub>Xin Wang, Zinuo Zhang, Juntao Yang et al.</sub> | NVIDIA, ECMWF, Tsinghua University (NowcastNet) |  |
 | 2026-11-26 | [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052)<br><sub>Verena Kain, Niklas Schwind, Annika Högner et al.</sub> | ETH Zurich |  |
 | 2026-11-25 | [Emulator‐Expanded Projections Reveal Structure in Antarctic Sea Level Uncertainty](https://doi.org/10.1029/2026gl123774)<br><sub>Peter Van Katwyk, Baylor Fox‐Kemper, Sophie Nowicki et al. · Geophysical Research Letters</sub> |  |  |
 | 2026-11-25 | [Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections](https://arxiv.org/abs/2611.35198)<br><sub>Shahine Bouabid, Pedram Hassanzadeh, Raffaele Ferrari</sub> | Massachusetts Institute of Technology (MIT), University of Chicago |  |
@@ -269,6 +273,8 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 - [Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation](https://doi.org/10.3390/atmos17121206) (2026)
 - [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)
 - [Longer Training Data Improve Precipitation Extremes in Regional Climate Model Emulators](https://doi.org/10.1175/aies-d-26-0029.1) (2026)
+- [Causal collapse in autoregressive AI emulators of the coupled Earth system](https://arxiv.org/abs/2612.03601) (2026)
+- [Learning the uncertain physics of weather and climate models](https://doi.org/10.21203/rs.3.rs-11457604/v1) (2026)
 - [Multivariate deep-learning based regional climate model emulators and the impact of temporal awareness](https://doi.org/10.1175/aies-d-26-0008.1) (2026)
 - [How Much Lossy Compression of Training Data Can An Atmosphere Emulator Tolerate?](https://doi.org/10.5194/egusphere-2026-6708) (2026)
 - [Towards Rapid and Data-Efficient Urban Climate Assessment using Machine Learning Frameworks](https://doi.org/10.21203/rs.3.rs-11241479/v1) (2026)
