@@ -1,0 +1,53 @@
+id: arxiv-2612.15752
+title: Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations
+authors:
+- Erik A. Bensen
+- Victor Alejandro Sanchez
+- Hamish Gordon
+- Mikael Kuusela
+date: '2026-12-09'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.15752'
+links:
+  paper: https://arxiv.org/abs/2612.15752
+  pdf: https://arxiv.org/pdf/2612.15752
+orgs:
+- nasa
+topic: climate-analysis-attribution
+type: model
+method:
+- other
+spatial:
+- global
+data:
+- cmip
+- satellite
+status: research
+summary: Spatial transport error model with neural simulation-based inference fits UKESM1 aerosol simulations
+  better than additive discrepancy terms and shifts aerosol forcing constraints.
+abstract: Atmospheric aerosols are an important driver of global climate through their effects on radiation
+  transfer and cloud formation. One measure of their contribution is Effective Radiative Forcing, a highly
+  uncertain quantity central to climate projections. One approach to reducing this uncertainty is to constrain
+  the physical parameters governing the radiative effect of aerosols by comparing climate simulator outputs
+  to satellite aerosol observations. However, these simulators are systematically misspecified, which
+  must be accounted for when inferring model parameters. Existing approaches use an additive model discrepancy
+  term, but this does not necessarily capture how we expect many simulators to be misspecified. Misspecification
+  in atmospheric dynamics or meteorology could lead to spatial transport errors, where the simulated structure
+  of a feature is correct overall but displaced in space or distorted in shape. We propose a spatiotemporal
+  framework that models these spatial transport errors as random transport maps defined as the gradient
+  of convex Gaussian processes that preserve the total simulated aerosol content. This results in a challenging
+  inference problem with an intractable likelihood. Nevertheless, we can fit the model by sampling transport
+  maps using Exact Hamiltonian Monte Carlo and using Neural Simulation-based Inference with Telescoping
+  Ratio Estimators. We apply our methodology to the atmosphere-only configuration of the UKESM1 climate
+  model and satellite aerosol observations over Central Africa. Our results show the spatial transport
+  error model (STEM) to be a much better fit than additive-only approaches, and we find that the aerosol
+  parameter constraint regions change significantly depending on the model used. This highlights the importance
+  of more principled approaches for modeling systematic misspecifications for reliable parameter inference
+  in climate models.
+significance: 3
+score: 47
+highlight: false
+added: '2026-12-14'
+source: weekly

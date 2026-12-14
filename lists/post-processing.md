@@ -5,10 +5,12 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/post-processing/)
 
-697 papers (3 ⭐). Newest first.
+699 papers (3 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-10 | [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952)<br><sub>Wuyang Zhang, Jiahui Hang, Shuaiqi Niu et al.</sub> |  |  |
+| 2026-12-04 | [Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies](https://arxiv.org/abs/2612.07289)<br><sub>Dat Huu Nguyen, Ngoan Thi Dang, Tuan Anh Bui et al.</sub> |  |  |
 | 2026-12-01 | [A Sensitivity Study of Conditional Density Estimators for Bias-Correcting Climate Model Data](https://scholarworks.uark.edu/mascuht/15)<br><sub>Colin Fisher · Journal of the Arkansas Academy of Science</sub> |  |  |
 | 2026-12-01 | [Quantile U-Net-Based Correction of 10-m Wind Speed Forecasts in Hunan Incorporating Terrain Constraints and an Adaptive Damping Mechanism](https://doi.org/10.3390/atmos17121192)<br><sub>Pei Wu, Fei Huo, Lintao Li et al. · Atmosphere</sub> |  |  |
 | 2026-12-01 | [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898)<br><sub>Lin Wang, Hong‐Li Ren, Yaqiang Wang et al. · Environmental Research Letters</sub> | China Meteorological Administration (CMA) |  |

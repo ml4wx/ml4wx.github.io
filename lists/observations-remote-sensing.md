@@ -5,10 +5,12 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/observations-remote-sensing/)
 
-1157 papers (2 ⭐). Newest first.
+1159 papers (2 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-10 | [Validation of Marine Water Vapor Retrieval from Compact Shipborne Microwave Radiometer Observations](https://doi.org/10.5194/egusphere-2026-7368)<br><sub>Akira Kuwano‐Yoshida, Kosei Komatsu, Yoshihiro Tachibana et al.</sub> |  |  |
+| 2026-12-07 | [DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model](https://arxiv.org/abs/2612.11057)<br><sub>Haixia Xiao, Feng Zhang</sub> | ECMWF, Fudan University (FuXi), China Meteorological Administration (CMA), Japan Meteorological Agency (JMA) |  |
 | 2026-12-05 | [Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data](https://doi.org/10.1029/2026gl126485)<br><sub>Min Han, Jiming Li, Jiayi Li et al. · Geophysical Research Letters</sub> |  |  |
 | 2026-12-03 | [IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors](https://arxiv.org/abs/2612.05495)<br><sub>Simone Raciti, Michele Martinazzo, Giovanni De Cillis et al.</sub> | University of Reading |  |
 | 2026-12-01 | [Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing](https://doi.org/10.1016/j.jag.2026.105714)<br><sub>Xiuguang Yao, Chaoqian Xu, Wenjie Peng et al. · International Journal of Applied Earth Observation and Geoinformation</sub> |  |  |
@@ -380,7 +382,7 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 | 2025-09-19 | [Artificial intelligence in meteorological observation and forecasting: a survey](https://doi.org/10.1117/12.3077439)<br><sub>Zhongkai Guo, Xin Liu · International Conference on Machine Vision, Automatic Identification and Detection</sub> |  |  |
 | 2025-09-19 | [SGMAGNet: A Baseline Model for 3D Cloud Phase Structure Reconstruction on a New Passive Active Satellite Benchmark](https://arxiv.org/abs/2509.15706)<br><sub>Chi Yang, Fu Wang, Xiaofei Yang et al.</sub> |  |  |
 | 2025-09-17 | [Ripple Identification in OH Airglow Images Using YOLO](https://doi.org/10.1109/earthsense66084.2025.11297316)<br><sub>R. Prasad, O. Bandyopadhyay, Ravindra P. Singh et al. · 2025 IEEE International Conference on Next-Gen Technologies of Artificial Intelligence and Geoscience Remote Sensing (EarthSense)</sub> |  |  |
-| 2025-09-16 | [MCSeg (v1.0): A Deep Learning Framework for Long-Term Large-Scale Mesoscale Convective Systems Identification and Precipitation Event Analysis](https://doi.org/10.5194/egusphere-2025-3622)<br><sub>Peng Li, Zhanao Huang, Yongqiang Yu et al.</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences, Tsinghua University (NowcastNet) |  |
+| 2025-09-16 | [MCSeg (v1.0): A Deep Learning Framework for Long-Term Large-Scale Mesoscale Convective Systems Identification and Precipitation Event Analysis](https://doi.org/10.5194/gmd-19-11673-2026)<br><sub>Peng Li, Zhanao Huang, Yongqiang Yu et al. · Geoscientific model development</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences, Tsinghua University (NowcastNet) |  |
 | 2025-09-15 | [Comparative Study of Imputation Methods for Weather Forecasting Systems in the Adamawa Region, Cameroon](https://doi.org/10.4236/ijis.2026.161006)<br><sub>MBA TENE SALOMON, Kamla Vivient Corneille · International Journal of Intelligence Science</sub> |  |  |
 | 2025-09-15 | [Uncertainty-Aware Hourly Air Temperature Mapping at 2 km Resolution via Physics-Guided Deep Learning](https://arxiv.org/abs/2509.12329)<br><sub>Shengjie Kris Liu, Siqin Wang, Lu Zhang</sub> |  |  |
 | 2025-09-11 | [Space-time deep hybrid boosting learning for investigating day-night hourly seamless air temperature distribution from FY-4A over China](https://doi.org/10.1016/j.jhydrol.2025.134245)<br><sub>Qiutong Su, Yuan Wang, Yuanjian Yang et al. · Journal of Hydrology</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
@@ -1169,6 +1171,8 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 ## Also relevant
 
+- [Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale accuracy over complex terrain](https://doi.org/10.1038/s41612-026-01604-4) (2026)
+- [A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa](https://arxiv.org/abs/2612.08729) (2026)
 - [Multi-source hail size estimation in Germany using tree-based machine learning](https://doi.org/10.5194/egusphere-2026-5854) (2026)
 - [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939) (2026)
 - [Enhanced Deep Learning-Based Tropical Cyclone Detection Using Multi-Spectral Himawari-8/9 Satellite Imagery and Temporal Information Derived from Atmospheric Motion Vectors over the Western North Pacific](https://doi.org/10.5194/egusphere-2026-5790) (2026)

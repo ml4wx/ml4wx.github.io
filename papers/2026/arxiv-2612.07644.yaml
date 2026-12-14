@@ -1,0 +1,52 @@
+id: arxiv-2612.07644
+title: How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol
+  Applied to Tropical Cyclones
+authors:
+- Xiaoning Yu
+- Lei Liu
+- Wuyang Zhang
+- Jiahui Huang
+- Bin Li
+date: '2026-12-04'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.07644'
+links:
+  paper: https://arxiv.org/abs/2612.07644
+  pdf: https://arxiv.org/pdf/2612.07644
+  code: https://github.com/USTC-AI4EEE/StormDesk
+topic: llms-agents
+topics:
+- extremes-hazards
+type: benchmark
+method:
+- llm
+timescale:
+- short
+spatial:
+- global
+data:
+- nwp-analysis
+- other
+status: research
+summary: Zero-shot LLMs add no measurable tropical cyclone track skill beyond static tool combinations,
+  showing that safety comes from the bounded contract rather than the model.
+abstract: Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool
+  outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what
+  the language model itself contributes. We introduce a controlled evaluation protocol to measure how
+  much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same
+  tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static,
+  regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone
+  forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract,
+  not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off
+  track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill
+  over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior
+  seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the
+  zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical
+  cyclone testbed and a reusable protocol for scientific LLM agents.
+significance: 3
+score: 22
+highlight: false
+added: '2026-12-14'
+source: weekly

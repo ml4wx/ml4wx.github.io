@@ -5,10 +5,12 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/xai-uq-physics/)
 
-202 papers (4 ⭐). Newest first.
+204 papers (5 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-10 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160)<br><sub>Philine L. Bommer, Marlene Kretschmer, Anna Hedström et al.</sub> | ETH Zurich |  |
+| 2026-12-05 | ⭐ [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463)<br><sub>William Yik, Dale Durran, Akshay Subramaniam et al.</sub> | NVIDIA, University of Washington |  |
 | 2026-12-02 | [Explainable Machine Learning for Climate Risk Forecasting: Interpretable Analysis of Extreme Climate Events Using SHAP and LIME](https://doi.org/10.63503/j.ijssic.2026.277)<br><sub>Nidhi Malik, Purab Gupta, Rujul Bakshi · International Journal on Smart & Sustainable Intelligent Computing</sub> |  |  |
 | 2026-12-02 | [Causal collapse in autoregressive AI emulators of the coupled Earth system](https://arxiv.org/abs/2612.03601)<br><sub>Elizabeth A. Barnes, Lucas Howard, Karen A. McKinnon</sub> |  |  |
 | 2026-12-01 | [A stage-by-stage checklist for responsible AI in weather and climate modelling](https://arxiv.org/abs/2612.01953)<br><sub>Amirpasha Mozaffari, Filippo Dainelli, Marina Castaño et al.</sub> | Microsoft Research (AI for Science) |  |
@@ -45,7 +47,7 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 | 2026-07-26 | [AI Model Performances Depend on Adequate Training Data Representing Diverse Physical Mechanisms](https://doi.org/10.1029/2025gl121196)<br><sub>M. Mu, Bo Qin, G. Dai · Geophysical Research Letters</sub> | China Meteorological Administration (CMA), Fudan University (FuXi), Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-07-23 | [Explaining Weather Bulletins via ILP](https://arxiv.org/abs/2607.21184)<br><sub>Enrico Santi, Alessandro Dal Palù, Agostino Dovier et al. · EPTCS 450, 2026, pp. 15-28</sub> |  |  |
 | 2026-07-22 | [Spatial Generalization Tests for Machine Learning-based Weather Models to Assess Physical Consistency](https://arxiv.org/abs/2607.20716)<br><sub>Maren Höver, Milan Klöwer, Christian Schroeder de Witt et al.</sub> | University of Oxford |  |
-| 2026-07-20 | [Hard conservation correctors can hide a degrading model when training autoregressive emulators](https://arxiv.org/abs/2607.18416)<br><sub>William E. Chapman, John Schreck, Yingkai Sha</sub> | NSF NCAR / UCAR |  |
+| 2026-07-20 | [Hard conservation correctors can hide a degrading model when training autoregressive emulators](https://doi.org/10.1175/aies-d-26-0098.1)<br><sub>William E. Chapman, John Schreck, Yingkai Sha · Artificial Intelligence for the Earth Systems</sub> | NSF NCAR / UCAR |  |
 | 2026-07-15 | [Why Deterministic AI Weather Models Fail at Extremes and Physical Conservation: From the Perspective of Probabilistic Mean Field](https://doi.org/10.20944/preprints202607.1035.v1)<br><sub>Yihui Ding, Baoheng Yao, Jie Yang et al. · Preprints.org</sub> |  |  |
 | 2026-07-14 | [Explainable deep learning for understanding the influence of urban characteristics and atmospheric parameters on surface urban heat islands](https://doi.org/10.1038/s41598-026-62368-8)<br><sub>Melika Tasan, Jolanta Dąbrowska · Scientific Reports</sub> |  |  |
 | 2026-07-10 | [Manifold Constrained Conformal Prediction for Spatial Events](https://arxiv.org/abs/2607.10008)<br><sub>Collin Nill, Trevor Harris, Jason Adams</sub> |  |  |
@@ -214,6 +216,11 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 ## Also relevant
 
+- [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
+- [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) (2026)
+- [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
+- [Explainable machine learning identification of oceanic and land-surface drivers of seasonal rainfall across Ghana's ecological zones](https://doi.org/10.1016/j.heliyon.2026.e45853) (2026)
+- [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (2026)
 - [UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction](https://doi.org/10.1029/2026jd048095) (2026)
 - [From prediction to resilience: transferable and equitable AI for climate extremes in a data-unequal Anthropocene](https://doi.org/10.1016/j.cosust.2026.101734) (2026)
 - [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) (2026)

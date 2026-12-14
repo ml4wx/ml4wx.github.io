@@ -5,10 +5,11 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/benchmarks-data-eval/)
 
-203 papers (16 ⭐). Newest first.
+204 papers (16 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-04 | [The verifying reference decides which weather ensemble looks calibrated for warm extremes](https://arxiv.org/abs/2612.07002)<br><sub>Mohammad G. Torghabeh, M. Reza Alizadeh</sub> |  |  |
 | 2026-12-03 | [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939)<br><sub>Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten et al.</sub> | NASA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), Columbia University (LEAP, Lamont-Doherty), Environment and Climate Change Canada (ECCC) |  |
 | 2026-12-01 | ⭐ [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723)<br><sub>Clémentine Hardy Gas, Yannick Trémolet, François Hébert et al.</sub> | NSF NCAR / UCAR |  |
 | 2026-11-28 | ⭐ [Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency](https://arxiv.org/abs/2611.38495)<br><sub>Ian Baxter, Katharine Rucker, Bingrui Wu et al.</sub> | ECMWF, University of Chicago |  |
@@ -215,6 +216,7 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 ## Also relevant
 
+- [NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting](https://arxiv.org/abs/2612.10303) (2026)
 - [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729) (2026)
 - [Validation of the atmospheric emulator AI2 Climate Emulator v2 (ACE2) for climate studies](https://doi.org/10.5194/egusphere-2026-5686) (2026)
 - [Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges](https://arxiv.org/abs/2611.40450) (2026)

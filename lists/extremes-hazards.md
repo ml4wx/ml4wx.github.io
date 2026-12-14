@@ -5,10 +5,17 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/extremes-hazards/)
 
-1395 papers (11 ⭐). Newest first.
+1402 papers (11 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-12 | [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775)<br><sub>Augustine Koufie, Kwabena Nkansah Darfor · Climate Services</sub> |  |  |
+| 2026-12-11 | [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6)<br><sub>Ranganathan Sundar, Varalakshmi Perumal · Ocean Science Journal</sub> |  |  |
+| 2026-12-10 | [DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning](https://arxiv.org/abs/2612.16346)<br><sub>Xiaoning Yu, Lei Liu, Jiahui Huang et al.</sub> |  | [code](https://github.com/USTC-AI4EEE/DeepAM) |
+| 2026-12-09 | [Towards Physically Coherent Machine Learning for Tropical Cyclone Storm Surge Emulation](https://hdl.handle.net/1983/91124d63-a597-48df-b8da-6841d00e8bd7)<br><sub>Paul D Bates · Explore Bristol Research</sub> |  |  |
+| 2026-12-07 | [Probabilistic heatmap regression with deep learning for tropical cyclone genesis-location forecasting up to two days ahead](https://doi.org/10.21203/rs.3.rs-11825655/v1)<br><sub>Nikolay Todorov, Arin Ghazarian, Jochen Albrecht et al. · Research Square</sub> |  |  |
+| 2026-12-06 | [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432)<br><sub>Moein Darman, Dorian S. Abbot, Ashesh Chattopadhyay</sub> | University of Chicago |  |
+| 2026-12-04 | [Deep Learning-Based Tropical Cyclone Track, Intensity and Odisha Landfall Prediction over the Bay of Bengal](https://doi.org/10.63363/aijfr.2026.v07i06.9191)<br><sub>Sashi Panda, S. Dora, Sidhartha Dora et al. · Advanced International Journal for Research</sub> |  |  |
 | 2026-12-04 | [Multi-source hail size estimation in Germany using tree-based machine learning](https://doi.org/10.5194/egusphere-2026-5854)<br><sub>Amruta Vurakaranam, Christian Berndt, Katharina Lengfeld et al.</sub> | Deutscher Wetterdienst (DWD) |  |
 | 2026-12-04 | [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z)<br><sub>Wei Dong, XiaoJing Jia, Ruowen Yang et al. · npj Clean Air</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-12-04 | [Hybrid statistical–machine learning framework for trend analysis and extreme monthly rainfall frequency modeling in Delhi](https://doi.org/10.1007/s44274-026-01223-z)<br><sub>Owais Ahmad Parray, Adnan Ilahi Bhat, Ajmal Hussain et al. · Discover Environment</sub> |  |  |
@@ -1407,6 +1414,17 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 ## Also relevant
 
+- [U-Net-based objective detection of atmospheric blocking](https://doi.org/10.1038/s41612-026-01626-y) (2026)
+- [Hourly precipitation prediction in geologically hazard-prone regions using a hybrid deep learning model with improved metaheuristic optimization](https://doi.org/10.3389/feart.2026.2036851) (2026)
+- [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) (2026)
+- [How Useful Are Global Data-Driven Weather Models Over India? A Multiscale, Multi-Initialization Assessment of Medium-Range Forecasting of Monsoon Rainfall and Wet, Warm, and Cold Extremes](https://doi.org/10.13140/rg.2.2.32580.46729) (2026)
+- [An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa](https://doi.org/10.21203/rs.3.rs-11650097/v1) (2026)
+- [Transferable machine-learning emulation of multi-index drought in a hyper-arid climate: Evidence across CMIP6 models and emission scenarios in Saudi Arabia](https://doi.org/10.1016/j.ejrh.2026.104307) (2026)
+- [Ensemble Precipitation Forecasting using Diffusion over the Western U.S](https://doi.org/10.21203/rs.3.rs-11977931/v1) (2026)
+- [IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting](https://arxiv.org/abs/2612.10714) (2026)
+- [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644) (2026)
+- [Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies](https://arxiv.org/abs/2612.07289) (2026)
+- [The verifying reference decides which weather ensemble looks calibrated for warm extremes](https://arxiv.org/abs/2612.07002) (2026)
 - [Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage](https://arxiv.org/abs/2612.06178) (2026)
 - [DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting](https://arxiv.org/abs/2612.05292) (2026)
 - [Explainable Machine Learning for Climate Risk Forecasting: Interpretable Analysis of Extreme Climate Events Using SHAP and LIME](https://doi.org/10.63503/j.ijssic.2026.277) (2026)
@@ -1786,7 +1804,7 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 - [An AutoML Framework using AutoGluonTS for Forecasting Seasonal Extreme Temperatures](https://arxiv.org/abs/2509.17734) (2025)
 - [Assessing Future Heatwave-Related Mortality in Greece Using Advanced Machine Learning and Climate Projections](https://doi.org/10.3390/atmos16091093) (2025)
 - [Refine Extreme Hot Day Predictions With the Sea Surface Temperature Tendency](https://doi.org/10.1029/2025gl116339) (2025)
-- [MCSeg (v1.0): A Deep Learning Framework for Long-Term Large-Scale Mesoscale Convective Systems Identification and Precipitation Event Analysis](https://doi.org/10.5194/egusphere-2025-3622) (2025)
+- [MCSeg (v1.0): A Deep Learning Framework for Long-Term Large-Scale Mesoscale Convective Systems Identification and Precipitation Event Analysis](https://doi.org/10.5194/gmd-19-11673-2026) (2025)
 - [TransMambaCNN: A Spatiotemporal Transformer Network Fusing State-Space Models and CNNs for Short-Term Precipitation Forecasting](https://doi.org/10.3390/rs17183200) (2025)
 - [Knowledge-Guided Adaptive Mixture of Experts for Precipitation Prediction](https://arxiv.org/abs/2509.11459) (2025)
 - [California Wildfire Inventory (CAWFI): An Extensive Dataset for Predictive Techniques based on Artificial Intelligence](https://arxiv.org/abs/2509.11015) (2025)

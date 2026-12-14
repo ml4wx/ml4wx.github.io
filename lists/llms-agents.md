@@ -5,10 +5,13 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/llms-agents/)
 
-97 papers (0 ⭐). Newest first.
+100 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-07 | [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637)<br><sub>Travis A. O'Brien, Ben Kravitz, Paul W. Staten et al.</sub> | Lawrence Berkeley National Laboratory / NERSC |  |
+| 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187)<br><sub>Xiang Zheng, Ning Xu</sub> | Tsinghua University (NowcastNet) |  |
+| 2026-12-04 | [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644)<br><sub>Xiaoning Yu, Lei Liu, Wuyang Zhang et al.</sub> |  | [code](https://github.com/USTC-AI4EEE/StormDesk) |
 | 2026-12-02 | [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729)<br><sub>Valentine G. Anantharaj, Isabella Maria Dulá Razzolini</sub> | ECMWF, Stanford University, Oak Ridge National Laboratory | [code](https://github.com/anantharajvg/xnr1k-vod2uv-recovery) |
 | 2026-12-02 | [Axolotl: Generation of Area Forecast Discussions From AI Weather Models](https://arxiv.org/abs/2612.03043)<br><sub>Aristeidis Panos, John Bronskill, Rupert Menneer et al.</sub> | Google DeepMind, Microsoft Research (AI for Science), NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), University of Cambridge (Aardvark) |  |
 | 2026-12-01 | [A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences](https://arxiv.org/abs/2612.00613)<br><sub>Bayley Knights, Erick Giovani Sperandio Nascimento</sub> | Microsoft Research (AI for Science), ECMWF |  |
@@ -109,6 +112,7 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 ## Also relevant
 
+- [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954) (2026)
 - [Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review](https://doi.org/10.1038/s41612-026-01595-2) (2026)
 - [Evaluating LLMs for Translating Legacy Fortran Atmospheric Physics to GPU-Accelerated JAX](https://arxiv.org/abs/2610.12662) (2026)
 - [WeatherDiagFlow: Evidence-Grounded Radar Nowcasting with Diagnostic Flow Refinement](https://arxiv.org/abs/2609.29772) (2026)

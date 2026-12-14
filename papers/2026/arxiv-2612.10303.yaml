@@ -1,0 +1,58 @@
+id: arxiv-2612.10303
+title: 'NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting'
+authors:
+- Doyi Kim
+- Yeeun Seong
+- Minseok Seo
+- Changick Kim
+date: '2026-12-07'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.10303'
+  openalex: W7248804547
+links:
+  paper: https://arxiv.org/abs/2612.10303
+  pdf: https://arxiv.org/pdf/2612.10303
+orgs:
+- kma
+topic: nowcasting
+topics:
+- benchmarks-data-eval
+type: benchmark
+method:
+- cnn
+- diffusion
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- radar
+- satellite
+- nwp-analysis
+status: research
+summary: NIMBUS multimodal benchmark for six-hour precipitation nowcasting shows added modalities and
+  diffusion refinement do not reliably help; a 3D U-Net is competitive.
+abstract: Precipitation nowcasting has made substantial progress with data-driven models, yet extending
+  forecast lead times remains underexplored. Recent studies have incorporated multimodal observations,
+  numerical weather prediction (NWP) outputs, broader spatial context, and sophisticated refinement techniques.
+  However, because these components are often introduced together with new architectures, it remains unclear
+  whether reported gains arise from architectural advances or from data composition and experimental design.
+  The lack of public multimodal datasets further limits systematic and reproducible evaluation. To address
+  these limitations, we introduce NIMBUS, a public multimodal benchmark supporting precipitation forecasts
+  of up to six hours. Under a unified setting, NIMBUS enables controlled analysis of modality composition,
+  input context, fusion strategies, refinement techniques, and model architectures, allowing their individual
+  contributions to be systematically isolated. In contrast to prior work, our experiments show that adding
+  more input modalities does not yield monotonic improvements. Neither broader spatial context nor diffusion-based
+  refinement consistently improves performance across all settings. By incorporating effective design
+  choices identified through our analysis, a standard 3D U-Net achieves competitive long-horizon forecasting
+  performance, while comparisons with generative models reveal distinct trade-offs between precipitation
+  detection, intensity preservation, and spatial fidelity. These findings highlight the importance of
+  evaluating data and model design choices alongside architectural advances, establishing NIMBUS as a
+  reproducible foundation for extended precipitation nowcasting research.
+significance: 5
+score: 30
+highlight: false
+added: '2026-12-14'
+source: weekly

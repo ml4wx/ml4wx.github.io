@@ -5,10 +5,17 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-860 papers (1 ⭐). Newest first.
+867 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-11 | [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](https://arxiv.org/abs/2612.18456)<br><sub>Giebel Gregor, Drax Caroline, M{ö}hrlen Corinna et al. · 25th Wind \& Solar Integration Workshop, EnergyNautics, Sep 2026, Porto, Portugal</sub> |  |  |
+| 2026-12-10 | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954)<br><sub>Wuyang Zhang, Xiaoning Yu, Jiahui Huang et al.</sub> |  |  |
+| 2026-12-09 | [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689)<br><sub>Keunwoo Lim</sub> | University of Washington |  |
+| 2026-12-08 | [An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa](https://doi.org/10.21203/rs.3.rs-11650097/v1)<br><sub>Tshisikhawe Mphaphuli, Abel Ramoelo, Philemon Tsele · Research Square</sub> |  |  |
+| 2026-12-08 | [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395)<br><sub>Abdourahman Khaireh-Walieh, Seifeddine Ben Elghali</sub> |  |  |
+| 2026-12-07 | [PHYSICS-CONSTRAINED COPULA WEATHER GENERATOR FOR CLIMATE-RESILIENT RISK ASSESSMENT OF OFFSHORE OIL AND GAS INFRASTRUCTURE](https://doi.org/10.5281/zenodo.24926776)<br><sub>Ishaku Prince Abner · Ayden Energies Journal</sub> |  |  |
+| 2026-12-05 | [A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa](https://arxiv.org/abs/2612.08729)<br><sub>Rogers Mukiibi, Jan Mikelson</sub> | NASA |  |
 | 2026-12-03 | [Machine Learning-Based Weather Forecasting Decision Support System for Improved Development Planning in Sri Lanka](https://doi.org/10.13140/rg.2.2.22261.82409/1)<br><sub>R H Senanayake</sub> |  |  |
 | 2026-12-03 | [Climate change impacts on potato late blight and early blight risk in northwestern Spain: A bias-corrected regional climate and epidemiological modelling approach](https://doi.org/10.1016/j.cliser.2026.100768)<br><sub>B H Thomas, Laura Meno, Diego Fernández-Nóvoa et al. · Climate Services</sub> |  |  |
 | 2026-12-03 | [Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage](https://arxiv.org/abs/2612.06178)<br><sub>Bo Li, Junwei Ma, Samuel Brody et al.</sub> |  |  |
@@ -159,7 +166,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-04-24 | [Learning the Weather-Grid Nexus via Weather-to-Voltage (W2V) Predictive Modeling](https://arxiv.org/abs/2604.23070)<br><sub>Sol Lim, Min-Seung Ko, Farnaz Safdarian et al.</sub> |  |  |
 | 2026-04-24 | [From physical surfaces to human-centric heat stress: LST and UTCI heat mapping reveals nonlinear effects of urban morphology](https://doi.org/10.1016/j.scs.2026.107659)<br><sub>Yuan Wang, Shengao Yi, Xiaojiang Li et al. · Sustainable Cities and Society</sub> | University of Cambridge (Aardvark) |  |
 | 2026-04-22 | [ROLE OF ARTIFICIAL INTELLIGENCE IN CLIMATE CHANGE PREDICTION AND RISK MANAGEMENT](https://doi.org/10.63878/qrjs981)<br><sub>Liaquat Ali Magsi, Sajad Ahmed Magsi, Sonia bai · Qualitative Research Journal for Social Studies</sub> |  |  |
-| 2026-04-20 | [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.21203/rs.3.rs-9314260/v1)<br><sub>Ludmilla Ferreira Justino, David Henriques da Matta, Marcos Vinício Cesario dos Santos et al. · Research Square</sub> |  |  |
+| 2026-04-20 | [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.1007/s00704-026-06794-8)<br><sub>Ludmilla Ferreira Justino, David Henriques da Matta, Marcos Vinício Cesario dos Santos et al. · Theoretical and Applied Climatology</sub> |  |  |
 | 2026-04-15 | [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/egusphere-2026-1996)<br><sub>Federico Moss, Yelena Mejova, Andreas Kaltenbrunner et al.</sub> |  |  |
 | 2026-04-14 | [Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns](https://arxiv.org/abs/2604.13028)<br><sub>Baris Sarper Tezcan, Hrishikesh Viswanath, Rubab Saher et al.</sub> |  |  |
 | 2026-04-11 | [Machine- and deep-learning models for wind turbine icing prediction across multiple horizons: the influence of ice sensors and weather forecasts](https://doi.org/10.1016/j.coldregions.2026.104940)<br><sub>Abhishek; id_orcid 0009-0003-6066-7958 Kallarappayi, J.D. Nixon, André Bégin‐Drolet et al. · Cold Regions Science and Technology</sub> |  |  |
@@ -872,6 +879,8 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 ## Also relevant
 
+- [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
+- [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
 - [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224) (2026)
 - [Deep learning image-to-image methods for intraday solar forecasting using geostationary satellite imagery](https://doi.org/10.1016/j.solener.2026.115233) (2026)
 - [Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework](https://doi.org/10.1016/j.scs.2026.108190) (2026)

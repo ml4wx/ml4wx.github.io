@@ -5,10 +5,12 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/s2s-seasonal/)
 
-531 papers (21 ⭐). Newest first.
+533 papers (21 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-09 | [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669)<br><sub>Tang Li, Alexey V. Fedorov, Soong‐Ki Kim et al. · Science Advances</sub> |  |  |
+| 2026-12-06 | [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865)<br><sub>Jia-Rui Shi, Laure Zanna, Alistair Adcroft</sub> | New York University (M2LInES) |  |
 | 2026-12-04 | [Skillful summer precipitation prediction in China with a lightweight gated-attention Bayesian deep learning model](https://doi.org/10.1007/s00382-026-08495-4)<br><sub>Zihan Yang, Shu Gui, Zhiqiang Gong et al. · Climate Dynamics</sub> |  |  |
 | 2026-12-03 | [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156)<br><sub>Yanbo Nie, Agniv Sengupta, Duncan Watson-Parris et al.</sub> |  |  |
 | 2026-12-03 | ⭐ [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767)<br><sub>Minjong Cheon</sub> | ECMWF |  |
@@ -543,6 +545,7 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637) (2026)
 - [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898) (2026)
 - [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1) (2026)
 - [Exploration of the northern stratospheric polar vortex extremes via archetype analysis and tropospheric imprint](https://doi.org/10.21203/rs.3.rs-11367588/v1) (2026)

@@ -1,0 +1,65 @@
+id: doi-10.1088-3049-4753-aeccee
+title: 'Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability
+  to cloud feedbacks'
+authors:
+- Lina Rennstich
+- Sarah Wilson Kemsley
+- Paulo Ceppi
+- Sebastian Krumscheid
+- Corinna Hoose
+- Peer Johannes Nowack
+date: '2026-12-10'
+year: 2026
+venue: Machine Learning Earth
+venue_type: journal
+ids:
+  doi: 10.1088/3049-4753/aeccee
+  openalex: W7250223757
+links:
+  paper: https://doi.org/10.1088/3049-4753/aeccee
+orgs:
+- university-of-oxford
+- kit
+topic: climate-analysis-attribution
+type: model
+method:
+- classical-ml
+- cnn
+timescale:
+- climate
+spatial:
+- global
+data:
+- cmip
+- satellite
+status: research
+summary: Gaussian process regression and U-Nets outperform ridge regression for cloud feedback estimation
+  historically, but extrapolate poorly under strong warming.
+abstract: Changes in clouds can either amplify or dampen global warming through their influence on Earth's
+  radiative balance. The unknown magnitude, or even sign, of this cloud feedback is still the major source
+  of uncertainty for the equilibrium and transient climate sensitivity estimated by global climate models.
+  Recent work on statistical learning has addressed this uncertainty with cloud-controlling factor analyses
+  (CCFA) that combine observational and climate model data using linear Ridge Regression (RR). However,
+  cloud feedback processes, particularly at higher latitudes, involve nonlinear mechanisms such as the
+  water--ice phase transition, which may not be fully captured by linear methods and are poorly understood.
+  Here, we address this gap and test the feasibility and implications of nonlinear machine learning methods
+  to estimate cloud feedback in CCFA frameworks. Specifically, we compare RR with Gaussian Process Regression
+  (GPR) and U-Nets as a neural network architecture. The nonlinear methods allow for a more flexible representation
+  of dependencies of cloud occurrence and optical properties on patterns of meteorological controlling
+  factors, yielding estimates of a positive global cloud feedback, consistent with previous CCFA frameworks.
+  They perform better than RR under historical evaluation, but face fundamental extrapolation limitations
+  when predicting under strong warming conditions, which is required to estimate cloud feedback terms.
+  We therefore discuss extrapolation mitigation strategies such as learning spatial relationships from
+  other regions via a global receptive field and transfer learning to improve extrapolation capability.
+  We find that U-Nets lead to smoother cloud feedback patterns and tighter observational constraints on
+  high-latitude cloud feedback. However, these regional improvements do not translate into stronger global
+  constraints, also due to the introduction of new uncertainty terms in nonlinear frameworks. In particular,
+  we highlight a previously overlooked source of uncertainty in transfer learning related to deep learning
+  model initialization, which should be considered consistently in future work. Overall, our findings
+  suggest promising directions for developing tighter constraints on high-latitude cloud feedback processes.
+significance: 4
+cited_by: 0
+score: 26
+highlight: false
+added: '2026-12-14'
+source: weekly

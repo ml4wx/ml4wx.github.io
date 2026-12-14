@@ -1,0 +1,56 @@
+id: doi-10.1038-s41612-026-01626-y
+title: U-Net-based objective detection of atmospheric blocking
+authors:
+- Hayeon Noh
+- Hee-Jeong Park
+- Jeong-Hwan Kim
+- Baek-Min Kim
+- Daehyun Kang
+- Mi‐Kyung Sung
+date: '2026-12-13'
+year: 2026
+venue: npj Climate and Atmospheric Science
+venue_type: journal
+ids:
+  doi: 10.1038/s41612-026-01626-y
+  openalex: W7250952902
+links:
+  paper: https://doi.org/10.1038/s41612-026-01626-y
+orgs:
+- kma
+topic: climate-analysis-attribution
+topics:
+- extremes-hazards
+type: model
+method:
+- cnn
+spatial:
+- regional
+data:
+- era5
+- cmip
+status: research
+summary: U-Net trained on blocking labels detects Eurasian atmospheric blocking in ERA5 and CESM2 Large
+  Ensemble, identifying extra blocking days missed by reference indices.
+abstract: Atmospheric blocking is a quasi-stationary high-pressure circulation pattern that disrupts midlatitude
+  westerlies and is closely linked to high-impact weather extremes, including cold surges and heatwaves.
+  Despite decades of methodological development, blocking detection remains challenging because different
+  indices produce substantially different climatologies and often require index-specific tuning across
+  seasons, climate states, and model datasets. To address this limitation, we develop an image-segmentation-based
+  blocking detector that learns the spatial structure of blocking and its relationship to background circulation
+  from existing blocking labels. The U-Net model is pre-trained on the Hybrid Index (HYB) to capture general
+  blocking structures, then fine-tuned on the Regional Hybrid Index (RHYB) to refine sensitivity to regionally
+  varying blocking characteristics, particularly over Eurasia. In wintertime ERA5, the fine-tuned model
+  closely reproduces the RHYB-based blocking climatology and associated cold anomalies, supporting the
+  physical consistency of the learned blocking representation. Applied without recalibration to historical
+  and SSP3-7.0 simulations of the CESM2 Large Ensemble, the model identifies additional blocking days
+  missed by reference indices, with realistic circulation and temperature anomaly signatures. These results
+  demonstrate the potential of a data-driven framework to overcome key limitations of threshold-based
+  blocking indices and provide transferable blocking detection across observational and climate model
+  datasets.
+significance: 4
+cited_by: 0
+score: 26
+highlight: false
+added: '2026-12-14'
+source: weekly

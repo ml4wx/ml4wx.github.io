@@ -1,0 +1,61 @@
+id: arxiv-2612.08463
+title: 'A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence
+  From an Out-of-Distribution Aquaplanet Test'
+authors:
+- William Yik
+- Dale Durran
+- Akshay Subramaniam
+- Clément Bouvier
+date: '2026-12-05'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.08463'
+  openalex: W7247811852
+links:
+  paper: https://arxiv.org/abs/2612.08463
+  pdf: https://arxiv.org/pdf/2612.08463
+orgs:
+- nvidia
+- university-of-washington
+topic: xai-uq-physics
+topics:
+- climate-emulation
+- global-medium-range
+type: evaluation
+timescale:
+- medium
+- climate
+spatial:
+- global
+data:
+- era5
+- nwp-analysis
+- km-scale-sim
+status: research
+summary: DLESyM, trained only on ERA5, reproduces an OpenIFS-like baroclinic wave on an unseen aquaplanet,
+  while other ML weather models revert to Earth-like states or become unstable.
+abstract: Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching
+  or exceeding the skill of the best traditional, physics-based models, and there is growing interest
+  in using them for climate prediction. Unlike weather prediction, however, climate prediction requires
+  a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric
+  dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning
+  Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer
+  to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier
+  et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM
+  maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic
+  wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models
+  revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves
+  this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response
+  to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal
+  location information, with physical constraints removing a drift in global mass. Adding a positional
+  embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet.
+  Our results highlight the role that idealized tests can play in probing the learned physics of MLWP
+  models alongside real world evaluations.
+significance: 7
+score: 63
+highlight: true
+highlight_reason: Shows a reanalysis-trained MLWP model (DLESyM) generalizes to an unseen aquaplanet baroclinic
+  wave, informing climate-capable ML emulators and what causes generalization.
+added: '2026-12-14'
+source: weekly

@@ -437,6 +437,7 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 ## Also relevant
 
+- [Towards Physically Coherent Machine Learning for Tropical Cyclone Storm Surge Emulation](https://hdl.handle.net/1983/91124d63-a597-48df-b8da-6841d00e8bd7) (2026)
 - [MPC-Net: A Physics-Coupled Deep Learning Framework for Boundary Layer Parameterization Correction in Radiation Fog](https://doi.org/10.1109/tpami.2026.3756982) (2026)
 - [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866) (2026)
 - [Physics-informed and data-efficient machine learning for storm surge forecasting during typhoons](https://doi.org/10.1126/sciadv.aeh5673) (2026)

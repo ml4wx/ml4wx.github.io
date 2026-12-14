@@ -1,0 +1,51 @@
+id: doi-10.31223-x52n77
+title: 'DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling'
+authors:
+- Carlota García-Fernández
+- José González-Abad
+- Jorge Baño‐Medina
+- José Manuel Gutiérrez
+date: '2026-12-09'
+year: 2026
+venue: EarthArXiv (California Digital Library)
+venue_type: preprint
+ids:
+  doi: 10.31223/x52n77
+  openalex: W7249635990
+links:
+  paper: https://doi.org/10.31223/x52n77
+  pdf: https://eartharxiv.org/repository/object/16589/download/28648/
+topic: downscaling
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- transformer
+timescale:
+- climate
+spatial:
+- regional
+data:
+- cmip
+status: research
+summary: DownViT, a CRPS-trained Vision Transformer with injected noise, matches generative precipitation
+  downscaling skill on CORDEX-ML-Bench in a single forward pass.
+abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling,
+  particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these
+  methods typically require extensive hyperparameter optimization and substantial computational resources.
+  We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity
+  by concatenating noise across different layers of the architecture, thereby transforming a deterministic
+  downscaling architecture into an ensemble generator. Ensemble members are obtained from independent
+  forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance
+  spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms
+  through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench
+  show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation
+  regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore,
+  the architecture scales naturally with model size and supports multivariable extensions, providing a
+  computationally efficient and extensible framework for probabilistic precipitation downscaling.
+significance: 4
+cited_by: 0
+score: 16
+highlight: false
+added: '2026-12-14'
+source: weekly

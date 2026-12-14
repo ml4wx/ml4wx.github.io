@@ -5,10 +5,13 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/global-medium-range/)
 
-316 papers (22 ⭐). Newest first.
+319 papers (23 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-11 | [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825)<br><sub>Liu Zai, Iraklis Klampanos</sub> |  |  |
+| 2026-12-10 | ⭐ [Comparison of AIFS with Operational NWP Models over CONUS and Europe](https://doi.org/10.1175/aies-d-26-0065.1)<br><sub>Jared A. Lee, Stefano Alessandrini, Thomas Brummet et al. · Artificial Intelligence for the Earth Systems</sub> | NSF NCAR / UCAR |  |
+| 2026-12-09 | [How Useful Are Global Data-Driven Weather Models Over India? A Multiscale, Multi-Initialization Assessment of Medium-Range Forecasting of Monsoon Rainfall and Wet, Warm, and Cold Extremes](https://doi.org/10.13140/rg.2.2.32580.46729)<br><sub>Purna Chand C, Venugopal Thandlam</sub> |  |  |
 | 2026-11-27 | [UniCast: a universal model for multi-lead-time and modality-specific predictions](https://doi.org/10.1038/s41612-026-01591-6)<br><sub>Jiaqi Zheng, Qing Hua Ling, Yerong Feng · npj Climate and Atmospheric Science</sub> |  | [code](https://github.com/Yumenomae/UniCast) |
 | 2026-11-25 | ⭐ [Artificial intelligence and machine learning for short-to-medium range weather prediction](https://doi.org/10.1038/s43017-026-00849-0)<br><sub>Marina Astitha, Sue Ellen Haupt, Imme Ebert‐Uphoff et al. · Nature Reviews Earth & Environment</sub> | NVIDIA, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), NSF NCAR / UCAR, Colorado State University (incl. CIRA), University of Oklahoma (AI2ES), Brightband |  |
 | 2026-11-19 | [Interpretable Prototype-Conditioned Adaptation for Weather Forecasting](https://arxiv.org/abs/2611.25848)<br><sub>Zhixuan Li, Hao Jiang, Chen Hui et al.</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
@@ -328,6 +331,9 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 ## Also relevant
 
+- [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734) (2026)
+- [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (2026)
+- [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)
 - [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343) (2026)
 - [Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration](https://arxiv.org/abs/2611.39581) (2026)
 - [Why Neural Emulators of the Atmosphere Lose the Butterfly](https://doi.org/10.21203/rs.3.rs-11764397/v1) (2026)

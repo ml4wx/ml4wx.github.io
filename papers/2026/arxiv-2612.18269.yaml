@@ -1,0 +1,55 @@
+id: arxiv-2612.18269
+title: Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation
+authors:
+- Sencan Sun
+- Hongkai Guo
+- Wenhao Dong
+- Yanluan Lin
+date: '2026-12-11'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.18269'
+links:
+  paper: https://arxiv.org/abs/2612.18269
+  pdf: https://arxiv.org/pdf/2612.18269
+orgs:
+- ecmwf
+- tsinghua-university
+topic: data-assimilation
+topics:
+- infra-software
+type: model
+method:
+- differentiable
+- physics-constrained
+timescale:
+- short
+spatial:
+- global
+data:
+- other
+status: research
+summary: A differentiable PyTorch GCM with automatic adjoints runs global 4D-Var that cuts analysis RMSE
+  9–15% versus 4D-LETKF in an observing-system simulation.
+abstract: 'Forecasting and state estimation are two halves of one problem: a model that predicts the future
+  should also be able to infer its state from observations. Four-dimensional variational data assimilation
+  (4D-Var), the backbone of leading operational forecasting systems, embodies this ideal, but depends
+  on a hand-coded adjoint model that must be re-derived whenever the model dynamics and physics representation
+  change. Here we present PlaSTiC, a physics-based general circulation model in PyTorch that is differentiable
+  end to end: a spectral dynamical core coupled to surface-flux, turbulence, radiation, convection, land
+  and ocean components, with its adjoint generated automatically by reverse-mode differentiation rather
+  than derived by hand. In a six-month global observing-system simulation experiment, PlaSTiC 4D-Var outperformed
+  two widely used methods, 4D-LETKF and 3D-FGAT, reducing analysis RMSE by 9.1-15.2% and 2.9-55.1% for
+  key atmospheric variables, respectively. It also reconstructed diverse high-impact weather systems more
+  faithfully than either alternative, and single-observation experiments yielded flow-dependent, dynamically
+  coherent increments. These gains carried directly into forecasts, where PlaSTiC 4D-Var sustained lower
+  biases than both established methods at every lead time. Differentiable programming thus facilitates
+  the automatic generation of adjoint models, making 4D-Var easier to develop and maintain.'
+significance: 7
+score: 63
+highlight: true
+highlight_reason: Differentiable PyTorch GCM provides automatic adjoints for global 4D-Var, beating 4D-LETKF
+  and 3D-FGAT in OSSEs, which is relevant to hybrid physics-ML assimilation.
+added: '2026-12-14'
+source: weekly

@@ -5,10 +5,13 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/local-forecasting/)
 
-1166 papers (0 ⭐). Newest first.
+1169 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-11 | [Hourly precipitation prediction in geologically hazard-prone regions using a hybrid deep learning model with improved metaheuristic optimization](https://doi.org/10.3389/feart.2026.2036851)<br><sub>Xiangjun Jiang, Mingyu Lei, Jingze Chen et al. · Frontiers in Earth Science</sub> |  |  |
+| 2026-12-10 | [Hybrid quantum-classical neural networks for weather time-series regression](https://doi.org/10.1007/s00703-026-01241-9)<br><sub>Abhishek Tiwari, Kshitij Dave, Gunaseelan S et al. · Meteorology and Atmospheric Physics</sub> |  |  |
+| 2026-12-10 | [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758)<br><sub>Zhou Yang, Ke Gui, Xutao Zhang et al.</sub> |  |  |
 | 2026-12-05 | [Short-term regional precipitation forecasting over Dublin using ERA5 reanalysis: robustness, probabilistic reliability, and predictor attribution](https://doi.org/10.1007/s12145-026-02331-3)<br><sub>Yue Li, Soumyabrata Dev · Earth Science Informatics</sub> |  |  |
 | 2026-12-04 | [Physics-guided models for precipitation forecasting in the Sutri Dhaka Glacier Basin: a comparative deep learning study](https://doi.org/10.1007/s00382-026-08484-7)<br><sub>V Sakthivel Samy, Anuj Abraham, Shitala Prasad · Climate Dynamics</sub> |  |  |
 | 2026-12-02 | [LM-AFC-SMOTE: A novel oversampling method for binary rainfall prediction under severe class imbalance](https://doi.org/10.3389/fenvs.2026.1943442)<br><sub>Balaji V, Sivagami M · Frontiers in Environmental Science</sub> |  |  |
@@ -1178,6 +1181,8 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 ## Also relevant
 
+- [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952) (2026)
+- [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395) (2026)
 - [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680) (2026)
 - [Wind-conditioned short-lead typhoon rainfall forecasting at inland-plain and coastal sites in northeastern Taiwan](https://doi.org/10.1016/j.ejrh.2026.104248) (2026)
 - [Observation-Free Representation Learning for Aerodrome Forecasting: The STATTCast and STATTTAF Pipeline](https://doi.org/10.22541/essoar.15012534/v1) (2026)

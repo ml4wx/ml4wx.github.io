@@ -1,0 +1,50 @@
+id: arxiv-2612.16346
+title: 'DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning'
+authors:
+- Xiaoning Yu
+- Lei Liu
+- Jiahui Huang
+- Wuyang Zhang
+- Tengyuan Liu
+- Bin Li
+date: '2026-12-10'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.16346'
+links:
+  paper: https://arxiv.org/abs/2612.16346
+  pdf: https://arxiv.org/pdf/2612.16346
+  code: https://github.com/USTC-AI4EEE/DeepAM
+topic: extremes-hazards
+type: model
+method:
+- physics-constrained
+- other
+timescale:
+- short
+spatial:
+- regional
+data:
+- other
+status: research
+summary: Reformulates 6–24 h tropical cyclone forecasting as evolution of a storm-centred angular-momentum
+  field, cutting 12 h intensity MAE by 15.1%.
+abstract: Data-driven weather models typically predict atmospheric variables on fixed grids, and data-driven
+  tropical cyclone (TC) models regress storm attributes directly. Each formulation carries a representation
+  limitation. The fixed grid discards the cylindrical geometry that organizes a translating vortex, so
+  the storm's structural inductive bias cannot be exploited, and the directly regressed targets share
+  no common physical state, so their forecasts can be mutually inconsistent. We introduce DeepAM, a physics-structured
+  learning framework that, to our knowledge, is the first to reformulate 6-24 h TC prediction as the evolution
+  of a storm-centered angular-momentum field. DeepAM couples structured transport with learned residual
+  dynamics to update this field and derives all intensity and structure targets from the same evolving
+  state, which incorporates storm asymmetry directly and guarantees consistency across the predicted targets.
+  At the 12 h lead, DeepAM reduces the intensity MAE by 15.1% relative to the strongest competing learning
+  method, while its four-lead mean RMW MAE and mean $R_{34}$ MAE decrease by 44.3% and 16.6%. These results
+  show that learning in a physics-grounded state space is an effective route to mutually consistent TC
+  intensity and structure prediction.
+significance: 4
+score: 26
+highlight: false
+added: '2026-12-14'
+source: weekly

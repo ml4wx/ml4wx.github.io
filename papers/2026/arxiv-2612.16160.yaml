@@ -1,0 +1,64 @@
+id: arxiv-2612.16160
+title: Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives
+authors:
+- Philine L. Bommer
+- Marlene Kretschmer
+- Anna Hedström
+- Emma Kasteleyn
+- Ana Lucic
+- Fiona R. Spuler
+- Fanny Lehmann
+- Marina Marie-Claire Höhne
+date: '2026-12-10'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.16160'
+  openalex: W7250277737
+links:
+  paper: https://arxiv.org/abs/2612.16160
+  pdf: https://arxiv.org/pdf/2612.16160
+orgs:
+- eth-zurich
+topic: xai-uq-physics
+topics:
+- foundation-models
+- extremes-hazards
+type: model
+method:
+- transformer
+- physics-constrained
+timescale:
+- medium
+- seasonal
+spatial:
+- global
+data:
+- era5
+status: research
+summary: Linear probes and steering on the Aurora model reproduce ENSO teleconnections, and Probe-LoRA
+  cuts tropical cyclone wind speed error by 24% pooled.
+abstract: 'Deep learning weather prediction (DLWP) models achieve competitive global skill compared to
+  numerical weather prediction, yet their opacity limits verification of underlying physical dynamics.
+  Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial
+  gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic
+  interpretability research on large language models uses linear probes to read out internal concepts
+  and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether
+  the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing,
+  but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora,
+  followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering,
+  alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the
+  dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B)
+  correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive
+  steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events,
+  eliciting canonical teleconnection patterns that validate Aurora''s learned dynamics. For TC maximum
+  sustained winds, Probe-LoRA reduces mean wind speed error by $24\%$ pooled and up to $35\%$ in individual
+  basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions,
+  it does not maintain physical consistency across forecast variables. To support broader use and further
+  research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit
+  for Intelligent Climate (MISTIC).'
+significance: 5
+score: 30
+highlight: false
+added: '2026-12-14'
+source: weekly

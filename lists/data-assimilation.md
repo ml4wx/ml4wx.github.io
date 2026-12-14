@@ -5,10 +5,13 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/data-assimilation/)
 
-265 papers (23 ⭐). Newest first.
+268 papers (25 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-11 | ⭐ [Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation](https://arxiv.org/abs/2612.18269)<br><sub>Sencan Sun, Hongkai Guo, Wenhao Dong et al.</sub> | ECMWF, Tsinghua University (NowcastNet) |  |
+| 2026-12-09 | ⭐ [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734)<br><sub>Aayush Gupta, Alberto Carpentieri, Nicholas Geneva et al.</sub> | NVIDIA, ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
+| 2026-12-05 | [Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation](https://doi.org/10.3390/atmos17121206)<br><sub>Yi Li, Hao Liu, Shouwen Zhang et al. · Atmosphere</sub> |  |  |
 | 2026-12-04 | [Observation-Driven Zero-Start Cycling Initialization for Regional Weather Forecasting](https://doi.org/10.21203/rs.3.rs-11799431/v1)<br><sub>yuyuan zhang, Guangqing Zhou, Jiangjiang Xia et al. · Research Square</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
 | 2026-12-03 | [CRPS-Var: Variational data assimilation of noisy and extremely sparse observations](https://arxiv.org/abs/2612.06593)<br><sub>Anastasia Georgiou, Levente Klein, Juan Nathaniel et al.</sub> | IBM Research, NASA, Columbia University (LEAP, Lamont-Doherty) |  |
 | 2026-12-03 | [Autoencoder-based Background Error Covariance Model](https://arxiv.org/abs/2612.06548)<br><sub>Liam Adams, Yannick Trémolet, François Hébert et al.</sub> | ECMWF, NSF NCAR / UCAR |  |
@@ -277,6 +280,7 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 ## Also relevant
 
+- [Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data](https://arxiv.org/abs/2612.14729) (2026)
 - [IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors](https://arxiv.org/abs/2612.05495) (2026)
 - [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723) (2026)
 - [Machine learning weather prediction at the operational threshold: architectures, data, evaluation, and the observation-interface frontier](https://doi.org/10.5281/zenodo.23788895) (2026)

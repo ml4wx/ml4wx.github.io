@@ -1,0 +1,55 @@
+id: doi-10.3390-atmos17121206
+title: Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data
+  Assimilation
+authors:
+- Yi Li
+- Hao Liu
+- Shouwen Zhang
+- Feng Pan
+date: '2026-12-05'
+year: 2026
+venue: Atmosphere
+venue_type: journal
+ids:
+  doi: 10.3390/atmos17121206
+  openalex: W7247633070
+links:
+  paper: https://doi.org/10.3390/atmos17121206
+  pdf: https://www.mdpi.com/2073-4433/17/12/1206/pdf
+topic: data-assimilation
+topics:
+- climate-emulation
+type: model
+method:
+- other
+spatial:
+- global
+data:
+- other
+status: research
+summary: Neural-encoder latent strongly coupled data assimilation recovers unobserved ocean states from
+  atmospheric observations, reaching anomaly correlations of about 0.74–0.76 versus 0.69 for LACC.
+abstract: Coupled atmosphere-ocean initialization is essential for weather and climate prediction, but
+  sparse ocean observations hinder the estimation of slowly varying ocean states. Coupled data assimilation
+  (CDA) transfers observational information between components, yet estimating cross-component background-error
+  covariances remains challenging when atmospheric and oceanic time scales differ substantially. This
+  study develops a latent-space strongly coupled data assimilation (LSCDA) framework that maps model states
+  and atmospheric observation histories into a common representation using neural-network encoders. The
+  framework is evaluated within an ensemble-based analysis, with an established conceptual atmosphere-ocean
+  model serving as a controlled testbed. Observing system simulation experiments compare LSCDA with weakly
+  coupled data assimilation (WCDA), physical-space strongly coupled data assimilation (SCDA), and leading-averaged
+  coupled covariance (LACC) across oceanic feedback strengths, observing configurations, and ensemble
+  sizes. With atmospheric observations alone and both ocean variables unobserved, WCDA and physical-space
+  SCDA reproduce ocean variability well under weaker oceanic feedback but lose skill in the stronger-feedback
+  experiments. In these configurations, LSCDA achieves anomaly correlations of approximately 0.76 for
+  the slow ocean state and 0.74 for the upper-ocean state, compared with 0.69 and 0.13–0.24, respectively,
+  for LACC. When upper-ocean observations are added, direct EnKF updates closely constrain this component
+  in the split analyses, while recovery of the unobserved slow component remains method dependent. LSCDA
+  skill varies little across ensemble sizes from 10 to 80. These findings demonstrate that learned representations
+  of atmospheric history improve the simultaneous estimation of intermediate and slow ocean states when
+  instantaneous physical-space covariance updates provide limited information.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-14'
+source: weekly
