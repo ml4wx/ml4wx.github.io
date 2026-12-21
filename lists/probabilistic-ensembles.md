@@ -5,10 +5,12 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/probabilistic-ensembles/)
 
-111 papers (19 ⭐). Newest first.
+113 papers (20 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-13 | [Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars](https://arxiv.org/abs/2612.20405)<br><sub>Minjong Cheon</sub> | NVIDIA |  |
+| 2026-12-11 | ⭐ [Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model](https://arxiv.org/abs/2612.19357)<br><sub>Tianyi Xiong, Haonan Chen, Jingyin Tang et al.</sub> | NVIDIA, ECMWF, Colorado State University (incl. CIRA) |  |
 | 2026-12-09 | [Variogram-based probabilistic forecast with mixed moving average fields](https://arxiv.org/abs/2612.14758)<br><sub>Leonardo Bardi, Imma Valentina Curato, Lorenzo Proietti</sub> | ECMWF |  |
 | 2026-12-07 | [Ensemble Precipitation Forecasting using Diffusion over the Western U.S](https://doi.org/10.21203/rs.3.rs-11977931/v1)<br><sub>Vesta Afzali Gorooh, Nazak Rouzegari, Agniv Sengupta et al. · Research Square</sub> |  |  |
 | 2026-11-19 | [Resolution-adaptive generative ensemble prediction with integrated global-to-regional modelling on unstructured meshes](https://doi.org/10.1038/s41612-026-01579-2)<br><sub>Meixia Ren, Tao Wu, Wei Sun et al. · npj Climate and Atmospheric Science</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
@@ -123,6 +125,9 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 ## Also relevant
 
+- [FD-MZNO: A Fluctuation-Dissipation Mori-Zwanzig Neural Operator for Stratospheric Aerosol Injection Climate Emulation](https://doi.org/10.5281/zenodo.25337837) (2026)
+- [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252) (2026)
+- [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169) (2026)
 - [DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling](https://doi.org/10.31223/x52n77) (2026)
 - [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) (2026)
 - [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432) (2026)

@@ -1,0 +1,49 @@
+id: arxiv-2612.20405
+title: 'Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars'
+authors:
+- Minjong Cheon
+date: '2026-12-13'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.20405'
+  openalex: W7252428273
+links:
+  paper: https://arxiv.org/abs/2612.20405
+  pdf: https://arxiv.org/pdf/2612.20405
+orgs:
+- nvidia
+topic: probabilistic-ensembles
+type: model
+timescale:
+- medium
+spatial:
+- global
+data:
+- other
+status: research
+summary: Mars-ENS, a 20-million-parameter ensemble emulator trained on OpenMARS, beats persistence in
+  95% of variable-lead combinations and trains in under eight hours on one GPU.
+abstract: Weather forecasts are needed for the entry, descent, landing and surface operations of Mars
+  missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars
+  reanalyses have so far been deterministic, and their dust forecasts have not been shown to improve on
+  persistence. Here we develop Mars-ENS, a lightweight ensemble model with 20 million parameters, which
+  is trained on the OpenMARS reanalysis to predict winds and temperature on 35 levels, surface pressure,
+  surface temperature, CO2 ice and the column dust optical depth up to 10 sols ahead. In two Mars years
+  that were not used during development (1,062 forecasts of 50 members), the ensemble mean of Mars-ENS
+  has a lower root-mean-square error than persistence and climatology baselines in 95% of all combinations
+  of variable and lead time; the surface pressure error is 3.1 Pa at 1 sol and 8.5 Pa at 10 sols. Against
+  a spherical Fourier neural operator and a U-Net trained on the same data, the error is lower in 96%
+  and 99.9% of the combinations. Its probabilistic forecasts of dust growth reach areas under the ROC
+  curve of 0.74-0.85. Prescribed-dust and leave-one-storm-out experiments on global dust storms show that
+  Mars-ENS reproduces the atmospheric response to the 2018 storm once the dust is given, with errors 18-33%
+  lower in the free atmosphere, and that the growth of a global storm is forecast only for storms contained
+  in the training years. A sparse autoencoder traces this forecast growth to ten of 2,048 internal features
+  of the network, some of which are active only in the year of a training storm. Mars-ENS thus provides
+  a probabilistic reference for weather prediction on Mars that can be trained in less than eight hours
+  on one graphics processing unit (GPU).
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-21'
+source: weekly

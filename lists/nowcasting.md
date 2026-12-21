@@ -5,10 +5,13 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/nowcasting/)
 
-856 papers (8 ⭐). Newest first.
+859 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-14 | [GNSS-PWV Rainfall Prediction via a Pre-Trained Transformer: Multi-Station Application and Verification](https://doi.org/10.3390/w18243151)<br><sub>Yun Wang, Huiyang Yan, Wenjie Yin et al. · Water</sub> |  |  |
+| 2026-12-14 | [Real-Time Weather Prediction Using an Edge-Enabled Hybrid CNN–LSTM Model with Multisensor Data Fusion](https://doi.org/10.14445/23497157/ijres-v13i6p101)<br><sub>Meena P Sarwade, S. Maske, Vaishali S Patil et al. · International Journal of Recent Engineering Science</sub> |  |  |
+| 2026-12-14 | [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169)<br><sub>Ophélia Miralles, Håvard Homleid Haugen, Máté Mile et al.</sub> | MET Norway (Norwegian Meteorological Institute) |  |
 | 2026-12-07 | [IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting](https://arxiv.org/abs/2612.10714)<br><sub>Xue Jiang, Linxiao Yang, Jin Wang et al.</sub> | Alibaba (DAMO Academy) |  |
 | 2026-12-07 | [NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting](https://arxiv.org/abs/2612.10303)<br><sub>Doyi Kim, Yeeun Seong, Minseok Seo et al.</sub> | Korea Meteorological Administration (KMA) |  |
 | 2026-12-05 | [UPhy‐WaveNet: An Uncertainty‐Aware Physics‐Informed Wavelet‐Decoupled Network for Multi‐Scale Wind Field Prediction](https://doi.org/10.1029/2026jd048095)<br><sub>Junlin Fang, Suting Chen, Xi Chen et al. · Journal of Geophysical Research Atmospheres</sub> | Nanjing University of Information Science & Technology (NUIST) |  |

@@ -1,0 +1,61 @@
+id: doi-10.5281-zenodo.25337837
+title: 'FD-MZNO: A Fluctuation-Dissipation Mori-Zwanzig Neural Operator for Stratospheric Aerosol Injection
+  Climate Emulation'
+authors:
+- Wan Yiu David Liang
+date: '2026-12-18'
+year: 2026
+venue: Zenodo (CERN European Organization for Nuclear Research)
+venue_type: preprint
+ids:
+  doi: 10.5281/zenodo.25337837
+  openalex: W7252743325
+links:
+  paper: https://doi.org/10.5281/zenodo.25337837
+  pdf: https://zenodo.org/records/25337838/files/p1-02-geogemma-srm.pdf
+topic: climate-emulation
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- neural-operator
+- physics-constrained
+timescale:
+- climate
+spatial:
+- global
+data:
+- cmip
+status: research
+summary: Physics-anchored probabilistic neural operator emulates CESM2 stratospheric aerosol injection
+  responses, adding fluctuation-dissipation response, memory kernel, CRPS training and TOA energy regularization.
+abstract: Preprint (double-blind submission version; the PDF is anonymized). Code archive attached (MIT
+  License). Stratospheric Aerosol Injection (SAI) climate intervention experiments with fully coupled
+  Earth System Models (ESMs) are computationally expensive, motivating fast probabilistic emulators capable
+  of generalizing across distinct injection strategies. Existing linear pattern scaling misses non-linear
+  regional feedbacks and non-Markovian memory, whereas purely data-driven statistical emulators risk memorizing
+  scenario-specific trajectories and unconstrained neural operators exhibit uncalibrated extreme tails
+  and radiative energy drift. We introduce FD-MZNO (Fluctuation-Dissipation Mori-Zwanzig Neural Operator),
+  a time-translation-invariant, physics-anchored probabilistic neural operator for coupled SAI emulation.
+  Anchored on a zero-leakage Linear Pattern Scaling residual backbone, FD-MZNO combines (i) an empirical
+  Leith (1975) Fluctuation-Dissipation Theorem (FDT) linear-response operator estimated strictly from
+  unforced training-ensemble SSP2-4.5 internal variability, (ii) a causal Mori-Zwanzig non-Markovian memory
+  kernel, and (iii) a 2D spectral residual operator trained jointly under exact Continuous Ranked Probability
+  Score (CRPS) and top-of-atmosphere (TOA) radiative balance regularization. Across a 5-seed benchmark
+  on real CESM2-WACCM6 ARISE-SAI-1.5 simulations (6 coupled fields including surface temperature, precipitation,
+  extremes TMx/Rx5day, and native TOA fluxes FLNT/FSNT) with strict zero test-climatology leakage, FD-MZNO
+  outperforms standalone Fourier Neural Operators across every variable and achieves strong TOA radiative
+  fidelity (spatial Net TOA RMSE 3.3423 ± 0.0139 W m^-2, global annual closure MAE 0.3165 ± 0.0053 W m^-2).
+  On zero-shot out-of-distribution transfer to GeoMIP6 G6sulfur, Ridge (R2 = −0.0574) and Gaussian Process
+  (R2 = −0.4145) emulators collapse, whereas FD-MZNO achieves the best overall surface temperature RMSE
+  (0.4874 ± 0.0024 K), spatial R2 (0.2582 ± 0.0073), and CRPS (0.6008 ± 0.0019 K), reducing Pattern Scaling
+  error by 8.5% globally, 9.4% in the Arctic (≥ 60° N), and 11.7% in the tropics. Paired 5-seed ablations
+  confirm statistically significant, non-zero FDT gains in 5/5 seeds across held-out ARISE-SAI TAS RMSE
+  (p = 0.0066), CRPS (p = 0.00071), P99 extreme error (p = 0.00068), Net TOA spatial RMSE (∆ = −0.2779
+  W m^-2, p = 6.9 × 10^-6), and zero-shot G6sulfur TAS RMSE (p = 0.0134) and P99 error (p = 0.00059).
+significance: 4
+cited_by: 0
+score: 16
+highlight: false
+added: '2026-12-21'
+source: weekly

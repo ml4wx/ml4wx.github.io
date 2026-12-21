@@ -5,10 +5,18 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/extremes-hazards/)
 
-1402 papers (11 ⭐). Newest first.
+1410 papers (11 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-19 | [An autoencoder-based framework for detecting rare precipitation events over China](https://doi.org/10.1038/s41612-026-01618-y)<br><sub>Yang Zhang, Ya Wang, Weichen Tao et al. · npj Climate and Atmospheric Science</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
+| 2026-12-18 | [Impact of topography on CG lightning flash density and machine learning assisted classification over Uttarakhand region of the western Himalayan belt](https://doi.org/10.1038/s41598-026-76890-2)<br><sub>Geetanjali Pathak, Seema Pande, Raj Kumar et al. · Scientific Reports</sub> |  |  |
+| 2026-12-16 | [Mapping Global Research on Tropical Cyclone Intensity Classification and Prediction: A Bibliometric and Thematic Evolution Analysis](https://doi.org/10.21203/rs.3.rs-12116294/v1)<br><sub>Barnali Goswami, Shubhangi Vitalkar · Research Square</sub> |  |  |
+| 2026-12-16 | [Forecasting rapid intensity changes and inner-core evolution in tropical cyclones](https://arxiv.org/abs/2612.26315)<br><sub>Xinhai Han, Zeyi Niu, Wei Huang et al.</sub> | China Meteorological Administration (CMA) |  |
+| 2026-12-15 | [Discriminating Between Tornadic and Nontornadic Supercell Synoptic Environments Using Self-Organizing Maps](https://doi.org/10.1175/waf-d-25-0158.1)<br><sub>Brandon Garcia, Kevin A. Bowley, Paul Markowski et al. · Weather and Forecasting</sub> |  |  |
+| 2026-12-15 | [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373)<br><sub>Francisco Emiliano Lopez, Toluwaleke Olutayo, Gaétan Marceau Caron et al.</sub> |  |  |
+| 2026-12-14 | [Machine Learning-Based Clustering and Spatiotemporal Analysis of Daytime, Nighttime, and Compound Heatwaves over Madhya Pradesh from Observations and CMIP6 Projections](https://doi.org/10.1007/s41748-026-01614-5)<br><sub>Joitree Mukherjee, Vikas Poonia, Somil Swarnkar et al. · Earth Systems and Environment</sub> |  |  |
+| 2026-12-14 | [Tropical Cyclone Intensity Estimation Using Convolutional Neural Networks With WRF-Simulated and Doppler Weather Radar Datasets](https://doi.org/10.1007/s12524-026-02636-2)<br><sub>Manu Jangid, Sandeep Pattnaik, Adrish Banerjee · Journal of the Indian Society of Remote Sensing</sub> |  |  |
 | 2026-12-12 | [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775)<br><sub>Augustine Koufie, Kwabena Nkansah Darfor · Climate Services</sub> |  |  |
 | 2026-12-11 | [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6)<br><sub>Ranganathan Sundar, Varalakshmi Perumal · Ocean Science Journal</sub> |  |  |
 | 2026-12-10 | [DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning](https://arxiv.org/abs/2612.16346)<br><sub>Xiaoning Yu, Lei Liu, Jiahui Huang et al.</sub> |  | [code](https://github.com/USTC-AI4EEE/DeepAM) |
@@ -221,7 +229,7 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 | 2026-05-08 | [Transfer Learning for Dead Fuel Moisture Prediction Using Time-Warping Recurrent Neural Networks](https://arxiv.org/abs/2605.08379)<br><sub>Jonathon Hirschi, Jan Mandel, Adam Kochanski</sub> |  |  |
 | 2026-05-06 | [StormNet: A Hybrid Deep Learning Framework for Accurate Multi-Day Storm Forecasting using ERA5 Reanalysis Data](https://doi.org/10.1109/icpcsn68523.2026.11544017)<br><sub>Ashutosh Sharma, P. S, R. Rath · 2026 6th International Conference on Pervasive Computing and Social Networking (ICPCSN)</sub> |  |  |
 | 2026-05-05 | [Prediction of Drought and Flash Drought in Africa at the Seasonal-to-Subseasonal Scale using the Community Research Earth Digital Intelligence Twin Framework](https://arxiv.org/abs/2605.05255)<br><sub>Stuart Edris, Amy McGovern, Jason Hickey</sub> | Google Research, University of Oklahoma (AI2ES) |  |
-| 2026-05-05 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](https://arxiv.org/abs/2605.03802)<br><sub>Peter Manshausen, Noah Brenowitz, Julius Berner et al.</sub> | NVIDIA |  |
+| 2026-05-05 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](https://doi.org/10.5194/gmd-19-11801-2026)<br><sub>Peter Manshausen, Noah Brenowitz, Julius Berner et al. · Geoscientific model development</sub> | NVIDIA |  |
 | 2026-05-01 | [Storm: A Spatiotemporally Robust Machine Learning Framework for Multi Lead Probabilistic Tornado Forecasting](https://doi.org/10.1109/eit68936.2026.11670437)<br><sub>Howard Hottinger, M. S. Moradi, N. Kaabouch et al. · 2026 IEEE International Conference on Electro Information Technology (eIT)</sub> |  |  |
 | 2026-05-01 | [Operational experience of using artificial intelligence global models for tropical cyclone forecasting in the western north Pacific and the South China Sea](https://doi.org/10.1016/j.tcrr.2026.05.001)<br><sub>C. Choy, Y.-H. He, W. K. Wong et al. · Tropical Cyclone Research and Review</sub> |  |  |
 | 2026-04-29 | [Advances in deep learning applications to severe convective weather forecasting: rainstorms, hail, thunderstorm winds and tornadoes](https://doi.org/10.3389/feart.2026.1787965)<br><sub>Yanan Liu, Huaiqing Wang, Cassardo Claudio et al. · Frontiers in Earth Science</sub> |  |  |
@@ -387,7 +395,7 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 | 2025-12-26 | [An Improved Typhoon Track Prediction Method Based on Conditional Diffusion Model](https://doi.org/10.1109/eiecc67963.2025.11409481)<br><sub>Jingchang Li, Xiu-Qing Hu, Shaolin Wang et al. · 2025 5th International Conference on Electronic Information Engineering and Computer Communication (EIECC)</sub> | China Meteorological Administration (CMA) |  |
 | 2025-12-20 | [Bridging the “Last-mile Gap” in Climate Services Delivery: A Dynamical-AI Hybrid Framework for Next-Month Wildfire Danger Prediction and Emergency Action](https://doi.org/10.1007/s00376-025-5091-4)<br><sub>Yuxian Pan, Jing Yang, Mengqian Lu et al. · Advances in Atmospheric Sciences</sub> | China Meteorological Administration (CMA), Institute of Atmospheric Physics, Chinese Academy of Sciences, Met Office, Tsinghua University (NowcastNet) |  |
 | 2025-12-19 | [Performance of a machine‐learning‐physics hybrid model on 2024 typhoons and land precipitations](https://doi.org/10.1002/qj.70101)<br><sub>Zeyi Niu, Wei Huang, Yuhua Yang et al. · Quarterly Journal of the Royal Meteorological Society</sub> | China Meteorological Administration (CMA), Fudan University (FuXi) |  |
-| 2025-12-19 | [Reconstructing Pre-Satellite Tropical Cyclogenesis Climatology Using Deep Learning](https://arxiv.org/abs/2512.17711)<br><sub>Chanh Kieu, Thanh T. N. Nguyen, Duc-Trong Le et al.</sub> |  |  |
+| 2025-12-19 | [Reconstructing Pre-Satellite Tropical Cyclogenesis Climatology Using Deep Learning](https://doi.org/10.1175/jcli-d-26-0294.1)<br><sub>Chanh Kieu, Thanh T. N. Nguyen, Duc-Trong Le et al. · Journal of Climate</sub> |  |  |
 | 2025-12-18 | [Modeling Forest Fire Risk under Changing Climate Scenarios: A Predictive Framework for Temperate Ecosystems](https://doi.org/10.17051/njfscc/01.01.04)<br><sub>K. Madugalla Anuradha, H. Taconi · National Journal of Forest Sustainability and Climate Change</sub> |  |  |
 | 2025-12-18 | [An Interpretable Latent Space reveals changing dynamics of European heatwaves](https://doi.org/10.1088/3049-4753/ae6e42)<br><sub>Tamara Happé, Jasper Wijnands, Paolo Scussolini et al. · Machine Learning Earth</sub> | KNMI (Royal Netherlands Meteorological Institute) |  |
 | 2025-12-17 | [Huge Ensembles Heatwave Forecasting over North Africa: Case Study of 3 Low-Likelihood, High-Impact Events.](https://doi.org/10.22541/au.176599423.36287665/v1)<br><sub>Kwesi Twentwewa Quagraine, William D. Collins, Ankur Mahesh et al.</sub> | Lawrence Berkeley National Laboratory / NERSC, NVIDIA |  |
@@ -1414,8 +1422,15 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 ## Also relevant
 
+- [Large-scale circulation and thermodynamic drivers of western European heatwaves in HighResMIP climate models](https://doi.org/10.21203/rs.3.rs-12108760/v1) (2026)
+- [Evolving Threats: Understanding the Coupled Impact of Sea Level and Land Cover Changes on Hurricane-Induced Debris Risk](https://doi.org/10.1061/nhrefo.nheng-2917) (2026)
+- [Unveiling Paris’s Future Climate: Urban Heat Island and Temperature Extremes with Deep Learning Downscaling](https://doi.org/10.1175/aies-d-25-0116.1) (2026)
+- [Attributing and Detecting Changes in Tropical Cyclone Activity to Global Warming using a Hybrid Machine Learning General Circulation Model](https://doi.org/10.1175/jcli-d-26-0113.1) (2026)
+- [Machine learning surface wind predictions improve fire weather forecasts in Southern California](https://doi.org/10.1038/s41612-026-01660-w) (2026)
 - [U-Net-based objective detection of atmospheric blocking](https://doi.org/10.1038/s41612-026-01626-y) (2026)
+- [Which dwelling becomes dangerous first in a heatwave? A TRNSYS-trained surrogate of indoor heat exposure to prioritise and route home visits](https://doi.org/10.1016/j.rineng.2026.114725) (2026)
 - [Hourly precipitation prediction in geologically hazard-prone regions using a hybrid deep learning model with improved metaheuristic optimization](https://doi.org/10.3389/feart.2026.2036851) (2026)
+- [Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model](https://arxiv.org/abs/2612.19357) (2026)
 - [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) (2026)
 - [How Useful Are Global Data-Driven Weather Models Over India? A Multiscale, Multi-Initialization Assessment of Medium-Range Forecasting of Monsoon Rainfall and Wet, Warm, and Cold Extremes](https://doi.org/10.13140/rg.2.2.32580.46729) (2026)
 - [An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa](https://doi.org/10.21203/rs.3.rs-11650097/v1) (2026)
@@ -1785,7 +1800,7 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 - [Machine Learning-Driven Mapping of Heatwave Health Risks Across Local Climate Zones in a Mediterranean Context](https://doi.org/10.1007/s41748-025-00868-9) (2025)
 - [Projecting future climate extremes in the glacier-fed upper indus basin using machine learning based downscaling of CMIP6 GCMs](https://doi.org/10.1007/s00704-025-05793-5) (2025)
 - [Development of Automatic Labels for Cold Front Detection in South America: A 2009 Case Study for Deep Learning Applications](https://doi.org/10.3390/cli13100211) (2025)
-- [A Promising Downscaling Strategy for Topographic Heavy Rainfalls over the Asian-Australian Monsoon Region by Leveraging Multi-Scale Moisture Dynamical Control](https://doi.org/10.5194/egusphere-2025-4831) (2025)
+- [A Promising Downscaling Strategy for Topographic Heavy Rainfalls over the Asian-Australian Monsoon Region by Leveraging Multi-Scale Moisture Dynamical Control](https://doi.org/10.5194/wcd-7-2535-2026) (2025)
 - [Peningkatan Akurasi Klasifikasi Awan Cumulonimbus Dari Satelit Himawari-8 Saat Cuaca Ekstrem Dengan Menggunakan Metode Grayscale Thermal Image Dan Neural Network Backpropagation](https://doi.org/10.58344/locus.v4i10.4915) (2025)
 - [The Climate–Fire–Carbon Nexus in Tropical Asian Forests: Fire Behavior as a Mediator and Forest Type-Specific Responses](https://doi.org/10.3390/f16101544) (2025)
 - [GeoAI for Monitoring and Predicting Urban Climate Shocks: A Systematic Review and Framework for African Resilient Cities](https://doi.org/10.58578/mjaei.v2i3.7558) (2025)

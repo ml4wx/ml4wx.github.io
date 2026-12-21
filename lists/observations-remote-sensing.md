@@ -5,10 +5,13 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/observations-remote-sensing/)
 
-1159 papers (2 ⭐). Newest first.
+1162 papers (2 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-19 | [A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change](https://doi.org/10.1016/j.rse.2026.115831)<br><sub>Laifu Zhang, Sensen Wu, Peng Fu et al. · Remote Sensing of Environment</sub> |  |  |
+| 2026-12-18 | [Regime-Aware Machine Learning for Camera-Based Fog Detection and Visibility Estimation](https://doi.org/10.22541/essoar.15014432/v1)<br><sub>Marwa Majdi, David James Delene, Mounir Chrit · ESS Open Archive</sub> |  |  |
+| 2026-12-16 | [Enhancing Temporal Consistency of FY-3D/MERSI-II Monthly Land Surface Temperature Through a MODIS-Anchored Dual-Pathway Framework](https://doi.org/10.3390/rs18244364)<br><sub>Shufeng An, Fuzhong Weng, Xiuzhen Han et al. · Remote Sensing</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
 | 2026-12-10 | [Validation of Marine Water Vapor Retrieval from Compact Shipborne Microwave Radiometer Observations](https://doi.org/10.5194/egusphere-2026-7368)<br><sub>Akira Kuwano‐Yoshida, Kosei Komatsu, Yoshihiro Tachibana et al.</sub> |  |  |
 | 2026-12-07 | [DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model](https://arxiv.org/abs/2612.11057)<br><sub>Haixia Xiao, Feng Zhang</sub> | ECMWF, Fudan University (FuXi), China Meteorological Administration (CMA), Japan Meteorological Agency (JMA) |  |
 | 2026-12-05 | [Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data](https://doi.org/10.1029/2026gl126485)<br><sub>Min Han, Jiming Li, Jiayi Li et al. · Geophysical Research Letters</sub> |  |  |
@@ -79,7 +82,7 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 | 2026-08-27 | [Application of the latent twins approach for clear sky retrieval from IASI observations](https://arxiv.org/abs/2608.27692)<br><sub>Michele Martinazzo, Cristina Sgattoni, Marco Menarini et al.</sub> |  |  |
 | 2026-08-26 | [Convolution neural network-based estimation of high-resolution urban canopy parameters for urban climate modelling](https://doi.org/10.1016/j.uclim.2026.103098)<br><sub>Kshama Gupta, Kakali Deka, Surendra Kumar Sharma et al. · Urban Climate</sub> |  |  |
 | 2026-08-26 | [WaveOp-LiteFM: Lightweight Neural-Operator Flow Matching for Satellite-to-Radar Precipitation Retrieval](https://arxiv.org/abs/2608.25818)<br><sub>Chun-Lei Shi, Yecheng Zhang, Yu-Feng Zhu et al.</sub> |  |  |
-| 2026-08-26 | [Tropospheric temperature and humidity profile retrieval from Meteosat Flexible Combined Imager based on deep learning](https://arxiv.org/abs/2608.25700)<br><sub>Alejandro Salgueiro, Johannes Rausch, Julie Thérèse Villinger et al.</sub> |  |  |
+| 2026-08-26 | [Tropospheric temperature and humidity profile retrieval from Meteosat Flexible Combined Imager based on deep learning](https://doi.org/10.1029/2026jd047816)<br><sub>Alejandro Salgueiro, Johannes Rausch, Julie Thérèse Villinger et al. · Journal of Geophysical Research Atmospheres</sub> |  |  |
 | 2026-08-25 | [A Hardware-Aware Deep Learning Framework for Wind Retrieval from Raw Doppler Spectra of Radar Wind Profilers](https://doi.org/10.5194/amt-19-7901-2026)<br><sub>Kyung Hun Lee, Rackhun Son, Byung Hyuk Kwon · Atmospheric measurement techniques</sub> |  |  |
 | 2026-08-25 | [Deep Learning Super Resolution for Satellite Cloud Mask Downscaling](https://arxiv.org/abs/2608.24715)<br><sub>Angelos Georgakis, Valentina Kanaki, Giorgos Giannopoulos et al.</sub> |  |  |
 | 2026-08-24 | [Deep Reinforcement Learning – Driven Optimization of Ice Cloud Bulk Scattering Properties in RTTOV-SCATT Using Arctic Weather Satellite Observations](https://doi.org/10.5194/egusphere-2026-4021)<br><sub>K Chen, Yuyang Yao, Fujia Meng</sub> |  |  |
@@ -1171,6 +1174,8 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 ## Also relevant
 
+- [GNSS-PWV Rainfall Prediction via a Pre-Trained Transformer: Multi-Station Application and Verification](https://doi.org/10.3390/w18243151) (2026)
+- [Tropical Cyclone Intensity Estimation Using Convolutional Neural Networks With WRF-Simulated and Doppler Weather Radar Datasets](https://doi.org/10.1007/s12524-026-02636-2) (2026)
 - [Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale accuracy over complex terrain](https://doi.org/10.1038/s41612-026-01604-4) (2026)
 - [A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa](https://arxiv.org/abs/2612.08729) (2026)
 - [Multi-source hail size estimation in Germany using tree-based machine learning](https://doi.org/10.5194/egusphere-2026-5854) (2026)

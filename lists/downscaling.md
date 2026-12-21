@@ -5,10 +5,14 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/downscaling/)
 
-856 papers (8 ⭐). Newest first.
+860 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-18 | [Artificial Neural Network-Based Statistical Downscaling of Mean Monthly Temperature and its Projection for Maiduguri, North-Eastern Nigeria](https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/241)<br><sub>Jazuli Abdullahi, Abdulazeez ROTIMI · UNIABUJA Journal of Engineering and Technology</sub> |  |  |
+| 2026-12-15 | [Super-resolution global weather forecasting with a masked autoencoder backbone](https://doi.org/10.5194/egusphere-2026-6617)<br><sub>Li Wu, Zhibo Kong, Jiulong Jiao et al.</sub> | Tsinghua University (NowcastNet) |  |
+| 2026-12-15 | [Unveiling Paris’s Future Climate: Urban Heat Island and Temperature Extremes with Deep Learning Downscaling](https://doi.org/10.1175/aies-d-25-0116.1)<br><sub>Frederico Johannsen, Pedro M. M. Soares, Gaby S. Langendijk · Artificial Intelligence for the Earth Systems</sub> |  |  |
+| 2026-12-14 | [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252)<br><sub>Ophélia Miralles, John Bjørnar Bremnes, Aram Farhad Shafiq Salihi</sub> | ECMWF, Météo-France (incl. CNRM), MET Norway (Norwegian Meteorological Institute) |  |
 | 2026-12-12 | [Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale accuracy over complex terrain](https://doi.org/10.1038/s41612-026-01604-4)<br><sub>Zixin Xu, Shengcai Xie, Ling Yang et al. · npj Climate and Atmospheric Science</sub> |  |  |
 | 2026-12-09 | [DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling](https://doi.org/10.31223/x52n77)<br><sub>Carlota García-Fernández, José González-Abad, Jorge Baño‐Medina et al. · EarthArXiv (California Digital Library)</sub> |  |  |
 | 2026-12-09 | [Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data](https://arxiv.org/abs/2612.14729)<br><sub>Shivanshi Singh, Anirudh Avireddy, Manmeet Singh et al.</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
@@ -284,7 +288,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 | 2025-10-13 | [Projecting future climate extremes in the glacier-fed upper indus basin using machine learning based downscaling of CMIP6 GCMs](https://doi.org/10.1007/s00704-025-05793-5)<br><sub>Muhammad Saleem, Muhammad Shoaib, Sarfraz Hashim et al. · Theoretical and Applied Climatology</sub> |  |  |
 | 2025-10-10 | [High-resolution urban LST downscaling via machine learning and SHAP: A case study in a rapidly urbanizing semi-arid region](https://doi.org/10.1016/j.scs.2025.106897)<br><sub>Amir Tahooni, A.A. Kakroodi, Majid Kiavarz et al. · Sustainable Cities and Society</sub> |  |  |
 | 2025-10-09 | [High‐Resolution Projections of Urban Heat Island Intensity in Greater Kuala Lumpur Using Machine Learning and CMIP6 GCMs](https://doi.org/10.1002/joc.70127)<br><sub>Nirwani Devi Miniandi, Mohamad Hidayat Jamal, Mohd Khairul Idlan Muhammad et al. · International Journal of Climatology</sub> |  |  |
-| 2025-10-07 | [A Promising Downscaling Strategy for Topographic Heavy Rainfalls over the Asian-Australian Monsoon Region by Leveraging Multi-Scale Moisture Dynamical Control](https://doi.org/10.5194/egusphere-2025-4831)<br><sub>Jiaxin Guo, Wei‐Ting Chen, Chien-Ming Wu</sub> |  |  |
+| 2025-10-07 | [A Promising Downscaling Strategy for Topographic Heavy Rainfalls over the Asian-Australian Monsoon Region by Leveraging Multi-Scale Moisture Dynamical Control](https://doi.org/10.5194/wcd-7-2535-2026)<br><sub>Jiaxin Guo, Wei‐Ting Chen, Chien-Ming Wu · Weather and Climate Dynamics</sub> |  |  |
 | 2025-10-06 | [Training loss matters: exploring new fit-for-purpose loss combinations for statistical downscaling](https://doi.org/10.22541/essoar.175977614.45331660/v1)<br><sub>Rachid El Montassir, Luciano Drozda, Olivier Pannekoucke et al.</sub> | Météo-France (incl. CNRM) |  |
 | 2025-10-04 | [Climate projection and drought assessment in the lake Urmia basin using LSTM-based downscaling of GCM models under SSP scenarios](https://doi.org/10.1016/j.pce.2025.104134)<br><sub>Leila Ghafari, Alireza Parvishi · Physics and Chemistry of the Earth Parts A/B/C</sub> |  |  |
 | 2025-10-03 | [Diffusion-Based, Data-Assimilation-Enabled Super-Resolution of Hub-height Winds](https://arxiv.org/abs/2510.03364)<br><sub>Xiaolong Ma, Xu Dong, Ashley Tarrant et al.</sub> | Argonne National Laboratory |  |
@@ -868,6 +872,8 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 ## Also relevant
 
+- [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174) (2026)
+- [Multimodal Framework Enhances Local Air Temperature Forecasts Using Data Across Scales](https://doi.org/10.1029/2026gl125419) (2026)
 - [A physics-enhanced cascade deep learning framework for retrieving fine-scale tropical cyclone surface winds over complex terrain](https://doi.org/10.1038/s44304-026-00288-3) (2026)
 - [SCALES-MESH v1.0: Cascaded emulation of Earth system models for impact evaluation](https://doi.org/10.5194/egusphere-2026-6052) (2026)
 - [China’s carbon neutrality strengthens its photovoltaic potential: Co-benefits for climate action and energy security](https://doi.org/10.1088/1748-9326/aec4f2) (2026)

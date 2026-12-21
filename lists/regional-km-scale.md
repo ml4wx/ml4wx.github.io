@@ -5,10 +5,11 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/regional-km-scale/)
 
-93 papers (8 ⭐). Newest first.
+94 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-17 | [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822)<br><sub>Yifei Ding, Jindong Tian, Ronghui Xu et al.</sub> | ECMWF |  |
 | 2026-12-09 | [Training and Initialization Experiments with a Univariate Neural Network Atmospheric Cloud Prediction Model](https://doi.org/10.1175/aies-d-26-0026.1)<br><sub>Jason E. Nachamkin, Matthew Fernandez, Jacob Gull et al. · Artificial Intelligence for the Earth Systems</sub> |  |  |
 | 2026-12-04 | [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343)<br><sub>Bin Wang, Wei Zhang, Song Gao et al. · Journal of Marine Science and Engineering</sub> |  |  |
 | 2026-12-03 | ⭐ [Km-scale weather forecasts in regions with little to no data](https://arxiv.org/abs/2612.06594)<br><sub>Björn Lütjens, Paolo Giani, Campbell D Watson et al.</sub> | IBM Research, NASA, Massachusetts Institute of Technology (MIT) |  |
@@ -105,6 +106,7 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 ## Also relevant
 
+- [Forecasting rapid intensity changes and inner-core evolution in tropical cyclones](https://arxiv.org/abs/2612.26315) (2026)
 - [Variogram-based probabilistic forecast with mixed moving average fields](https://arxiv.org/abs/2612.14758) (2026)
 - [Ensemble Precipitation Forecasting using Diffusion over the Western U.S](https://doi.org/10.21203/rs.3.rs-11977931/v1) (2026)
 - [Observation-Driven Zero-Start Cycling Initialization for Regional Weather Forecasting](https://doi.org/10.21203/rs.3.rs-11799431/v1) (2026)

@@ -217,6 +217,7 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 ## Also relevant
 
 - [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
+- [Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model](https://arxiv.org/abs/2612.19357) (2026)
 - [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) (2026)
 - [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
 - [Explainable machine learning identification of oceanic and land-surface drivers of seasonal rainfall across Ghana's ecological zones](https://doi.org/10.1016/j.heliyon.2026.e45853) (2026)

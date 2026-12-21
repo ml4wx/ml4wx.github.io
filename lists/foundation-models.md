@@ -65,6 +65,7 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 ## Also relevant
 
+- [Super-resolution global weather forecasting with a masked autoencoder backbone](https://doi.org/10.5194/egusphere-2026-6617) (2026)
 - [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825) (2026)
 - [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) (2026)
 - [Km-scale weather forecasts in regions with little to no data](https://arxiv.org/abs/2612.06594) (2026)

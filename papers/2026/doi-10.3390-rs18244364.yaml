@@ -1,0 +1,62 @@
+id: doi-10.3390-rs18244364
+title: Enhancing Temporal Consistency of FY-3D/MERSI-II Monthly Land Surface Temperature Through a MODIS-Anchored
+  Dual-Pathway Framework
+authors:
+- Shufeng An
+- Fuzhong Weng
+- Xiuzhen Han
+- Xin Hang
+- Yachun Li
+date: '2026-12-16'
+year: 2026
+venue: Remote Sensing
+venue_type: journal
+ids:
+  doi: 10.3390/rs18244364
+  openalex: W7252607975
+links:
+  paper: https://doi.org/10.3390/rs18244364
+  pdf: https://www.mdpi.com/2072-4292/18/24/4364/pdf
+orgs:
+- nuist
+- cma
+topic: observations-remote-sensing
+type: model
+method:
+- classical-ml
+- transformer
+- cnn
+spatial:
+- regional
+data:
+- satellite
+status: research
+summary: Combines double-difference harmonization with HGBR and CNN-Transformer to correct FY-3D MERSI-II
+  monthly land surface temperature toward MODIS, cutting pooled RMSE 40.6% with HGBR.
+abstract: Long-term satellite land surface temperature (LST) records combine multiple sensors, but inter-product
+  differences complicate temporal consistency and climate-signal interpretation. This study develops a
+  dual-pathway framework for monthly daytime LST from the Medium Resolution Spectral Imager-II (MERSI-II)
+  aboard Fengyun-3D (FY-3D), using Aqua’s Moderate Resolution Imaging Spectroradiometer (MODIS) as a relative
+  benchmark. The physical pathway combines double-difference (DD) brightness temperature (BT) harmonization
+  with MERSI-II-specific split-window retrieval to generate four 2021 reference fields. The artificial
+  intelligence (AI) pathway applies histogram gradient boosting regression (HGBR) and a convolutional
+  neural network–Transformer (CNN–Transformer) to correct MODIS-relative residuals over 34 temporally
+  held-out months (2021–2023). DD harmonization produces BT adjustments, with more consistent bias reductions
+  for CH24/B31 than CH25/B32, although its incremental effect on retrieved LST is modest and month-dependent;
+  the complete DD-harmonized split-window workflow reduces MODIS-relative root mean square error (RMSE)
+  by 9.8–32.9% versus the original product. HGBR reduces pooled RMSE by 40.6%, compared with 18.9% for
+  CNN–Transformer and 5.6% for monthly mean-bias correction. CNN–Transformer reduces monthly bias standard
+  deviation by 58.7% and better preserves the original spatial structure. Both AI methods reduce seasonal-amplitude
+  RMSE; HGBR also reduces anomaly and interannual-difference RMSE, although the corresponding signal amplitudes
+  are attenuated relative to MODIS. Relative to the original product, both AI corrections reduce DD-reference
+  RMSE in April and July but increase it in January and October. The pathways provide complementary diagnostics
+  of LST consistency. Although DD references are excluded from AI training and model selection, their
+  BT-harmonization coefficients are fitted using MODIS-constrained target BTs; ground validation covers
+  instantaneous retrievals only, not AI-corrected monthly products. Future work should extend independent
+  validation to corrected monthly products and the physical assessment to additional months.
+significance: 3
+cited_by: 0
+score: 22
+highlight: false
+added: '2026-12-21'
+source: weekly

@@ -1,0 +1,56 @@
+id: arxiv-2612.22169
+title: 'Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise'
+authors:
+- Ophélia Miralles
+- Håvard Homleid Haugen
+- Máté Mile
+- Christoffer Artturi Elo
+- Ivar Seierstad
+- Thomas Nipen
+date: '2026-12-14'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.22169'
+  openalex: W7252492324
+links:
+  paper: https://arxiv.org/abs/2612.22169
+  pdf: https://arxiv.org/pdf/2612.22169
+orgs:
+- met-norway
+topic: nowcasting
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- gnn
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- radar
+- stations
+- nwp-analysis
+status: research
+summary: Nowsemble adds stochastic state and a temporal loss to a multimodal graph network, producing
+  two-hour radar precipitation ensembles over the Nordics that improve light-to-moderate rain skill over
+  advection.
+abstract: We present Nowsemble, a multimodal graph neural network that generates distinct precipitation
+  scenarios every five minutes for two hours over the Nordic radar domain. The model uses raw radar and
+  station observations as separate inputs and a station-adjusted radar archive as its precip- itation
+  target. Nowsemble blends these observations with recent lightning strike counts and the latest analysis
+  from the MetCoOp Ensemble Prediction System (MEPS). This paper extends our earlier multimodal nowcasting
+  study by carrying stochastic state through successive forecast calls. Each member retains a spatially
+  shared processor perturbation, while a correlated decoder state and absolute lead information allow
+  its precipitation field to evolve. A temporal loss matches observed changes across forecast blocks.
+  The resulting members retain organised rain areas while develop- ing different extents and intensities
+  through the two-hour forecast. Local cases show Nowsemble capturing wet and dry areas missed by operational
+  radar advection. Across 91 test initialisations, individual members generally improve the spatial skill
+  of light-to-moderate precipitation relative to advection. Ensemble spread increases with lead time,
+  although the forecasts remain slightly underdispersed.
+significance: 4
+score: 51
+highlight: false
+added: '2026-12-21'
+source: weekly

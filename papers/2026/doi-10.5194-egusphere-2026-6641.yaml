@@ -1,0 +1,54 @@
+id: doi-10.5194-egusphere-2026-6641
+title: 'Spatially Weighted K-means++: an updated regionalization approach for climate data'
+authors:
+- Antonello Squintu
+- Jorge Pérez‐Aracil
+- Ronan McAdam
+- Eugenio Fella
+- Isidoros Iakovidis
+- Enrico Scoccimarro
+date: '2026-12-14'
+year: 2026
+venue_type: other
+ids:
+  doi: 10.5194/egusphere-2026-6641
+  openalex: W7252269323
+links:
+  paper: https://doi.org/10.5194/egusphere-2026-6641
+  pdf: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6641/egusphere-2026-6641.pdf
+topic: climate-analysis-attribution
+type: model
+method:
+- classical-ml
+spatial:
+- global
+data:
+- era5
+status: research
+summary: Spatially weighted k-means++ adds a tunable spatial distance to clustering, improving geographic
+  coherence of ERA5-based climate regionalizations at modest cost to temporal representativeness.
+abstract: Regionalization processes in climate sciences aim at determining geographical areas that share
+  similar statistical characteristics of a set of variables or indices. Spatial consistency of regionalization
+  methods is often not guaranteed a priori, and enforcing it typically requires hard spatial constraints
+  or post-processing steps that may compromise the representativeness of the resulting clusters. Among
+  the methods for regionalization, k-means is one of the most widely used, in particular with its k-means++
+  version that introduces a wise centroid initialization. In this paper we present a soft extension which
+  employs spatially weighted (SW) multi-dimensional distances to the k-means clustering process, introducing
+  a conservative and portable regionalization tool. The method is tested here on daily time series of
+  several climate variables, taken from the ERA5 reanalysis dataset. The core improvement we introduce
+  is the combination of the euclidean distances between feature series used by standard k-means with a
+  weighted spatial distance computed on a sphere-like globe. This is done by means of a tunable weight
+  that balances the two terms and is applied consistently throughout the algorithm, including the calculation
+  of the cluster centroids. A stabilization for unbalanced large clusters is included, together with the
+  possibility of generalizing the formula to multi-dimensional variables such as wind. We show that SW-k-means++
+  improves geographical coherence for different case studies at a modest cost to temporal representativeness,
+  while leaving already well-defined clusters essentially unchanged. With this novel technique we display
+  a simple but effective way to regionalize climate data. Furthermore, by providing more physically- and
+  geographically-plausible data, we intend to favor a solid scientific result interpretation for Machine
+  Learning based methods which employ regionalized data.
+significance: 2
+cited_by: 0
+score: 8
+highlight: false
+added: '2026-12-21'
+source: weekly
