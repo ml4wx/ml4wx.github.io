@@ -5,10 +5,11 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/global-medium-range/)
 
-319 papers (23 ⭐). Newest first.
+320 papers (24 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-16 | ⭐ [Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)](https://arxiv.org/abs/2612.26768)<br><sub>Evangeline Corcoran, Simon Boardman, Matthew Burnand et al.</sub> | Met Office, The Alan Turing Institute |  |
 | 2026-12-11 | [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825)<br><sub>Liu Zai, Iraklis Klampanos</sub> |  |  |
 | 2026-12-10 | ⭐ [Comparison of AIFS with Operational NWP Models over CONUS and Europe](https://doi.org/10.1175/aies-d-26-0065.1)<br><sub>Jared A. Lee, Stefano Alessandrini, Thomas Brummet et al. · Artificial Intelligence for the Earth Systems</sub> | NSF NCAR / UCAR |  |
 | 2026-12-09 | [How Useful Are Global Data-Driven Weather Models Over India? A Multiscale, Multi-Initialization Assessment of Medium-Range Forecasting of Monsoon Rainfall and Wet, Warm, and Cold Extremes](https://doi.org/10.13140/rg.2.2.32580.46729)<br><sub>Purna Chand C, Venugopal Thandlam</sub> |  |  |
@@ -331,6 +332,7 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 ## Also relevant
 
+- [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822) (2026)
 - [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734) (2026)
 - [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (2026)
 - [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)

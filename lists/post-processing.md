@@ -5,10 +5,12 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/post-processing/)
 
-699 papers (3 ⭐). Newest first.
+701 papers (3 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-17 | [Combining vine copulas and machine learning for postprocessing of temperature forecasts](https://arxiv.org/abs/2612.29175)<br><sub>Ioannis Konstantinos Seisopoulos, Ferdinand Buchner, David Jobst et al.</sub> | Technical University of Munich (TUM) |  |
+| 2026-12-14 | [Machine learning surface wind predictions improve fire weather forecasts in Southern California](https://doi.org/10.1038/s41612-026-01660-w)<br><sub>Callum F. Thompson, Charles Jones, David M. Siuta et al. · npj Climate and Atmospheric Science</sub> |  |  |
 | 2026-12-10 | [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952)<br><sub>Wuyang Zhang, Jiahui Hang, Shuaiqi Niu et al.</sub> |  |  |
 | 2026-12-04 | [Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies](https://arxiv.org/abs/2612.07289)<br><sub>Dat Huu Nguyen, Ngoan Thi Dang, Tuan Anh Bui et al.</sub> |  |  |
 | 2026-12-01 | [A Sensitivity Study of Conditional Density Estimators for Bias-Correcting Climate Model Data](https://scholarworks.uark.edu/mascuht/15)<br><sub>Colin Fisher · Journal of the Arkansas Academy of Science</sub> |  |  |
@@ -730,7 +732,7 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 - [SoftSEEPS improves ML-based precipitation forecasting](https://arxiv.org/abs/2610.09752) (2026)
 - [Improving Daily Rainfall Downscaling Over Taiwan's Complex Terrain With Surface‐Wind‐Informed Deep Learning Model](https://doi.org/10.1002/joc.70607) (2026)
 - [The precipitation retrieval by using gradient boosting algorithm and its application in the Source Region of the Yellow River](https://doi.org/10.7522/j.issn.1000-0534.2026.00007) (2026)
-- [Machine Learning Prediction of the Rainy-Season Onset in Southeast Africa](https://doi.org/10.20944/preprints202609.2732.v1) (2026)
+- [Machine Learning Prediction of the Rainy-Season Onset in Southeast Africa](https://doi.org/10.3390/cli14120282) (2026)
 - [Distributed photovoltaic power forecasting based on dynamic fusion of physical priors and numerical weather prediction](https://doi.org/10.1088/1361-6501/aeacbb) (2026)
 - [From deterministic to stochastic: A hybrid framework coupling machine learning with Bluecat for probabilistic satellite-based precipitation estimation over Greece](https://doi.org/10.1016/j.ejrh.2026.103904) (2026)
 - [Bias correction of satellite precipitation products in the Levant](https://doi.org/10.1016/j.ejrh.2026.103911) (2026)

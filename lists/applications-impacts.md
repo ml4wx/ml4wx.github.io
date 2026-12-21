@@ -5,11 +5,17 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-867 papers (1 ⭐). Newest first.
+873 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
-| 2026-12-11 | [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](https://arxiv.org/abs/2612.18456)<br><sub>Giebel Gregor, Drax Caroline, M{ö}hrlen Corinna et al. · 25th Wind \& Solar Integration Workshop, EnergyNautics, Sep 2026, Porto, Portugal</sub> |  |  |
+| 2026-12-18 | [Investigating seasonal forecasts of leptospirosis dynamics in the Pacific region for operational early warning systems](https://doi.org/10.1038/s41598-026-83408-3)<br><sub>Léa Douchet, Cyrille Goarant, Morgan Mangeas et al. · Scientific Reports</sub> |  |  |
+| 2026-12-16 | [Evolving Threats: Understanding the Coupled Impact of Sea Level and Land Cover Changes on Hurricane-Induced Debris Risk](https://doi.org/10.1061/nhrefo.nheng-2917)<br><sub>Kooshan Amini, Mitchell M. Meads, Jamie Ellen Padgett et al. · Natural Hazards Review</sub> |  |  |
+| 2026-12-16 | [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174)<br><sub>Moein Darman, Sena Mursel, Rohit Vuppala et al.</sub> |  |  |
+| 2026-12-15 | [Hydrological Whiplash Hysteresis, WASH Infrastructure Decoupling Thresholds, and Mechanistic–Machine Learning Forecasting of Cholera Epidemics Across Sub-Saharan Africa (2000–2060)](https://doi.org/10.64898/2026.12.10.26370192)<br><sub>Ugochinyere Agatha Okafor · medRxiv</sub> |  |  |
+| 2026-12-14 | [Explainable machine and deep learning for minimal-input reference evapotranspiration prediction and projection under climate change scenarios](https://doi.org/10.1007/s00704-026-06806-7)<br><sub>Burak Kızılöz · Theoretical and Applied Climatology</sub> |  |  |
+| 2026-12-12 | [Which dwelling becomes dangerous first in a heatwave? A TRNSYS-trained surrogate of indoor heat exposure to prioritise and route home visits](https://doi.org/10.1016/j.rineng.2026.114725)<br><sub>Badr Chegari, Zineb Boudanga · Results in Engineering</sub> |  |  |
+| 2026-12-11 | [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](https://arxiv.org/abs/2612.18456)<br><sub>Giebel Gregor, Drax Caroline, M{ö}hrlen Corinna et al. · 25th Wind \& Solar Integration Workshop, EnergyNautics, Sep 2026, Porto, Portugal</sub> | Deutscher Wetterdienst (DWD) |  |
 | 2026-12-10 | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954)<br><sub>Wuyang Zhang, Xiaoning Yu, Jiahui Huang et al.</sub> |  |  |
 | 2026-12-09 | [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689)<br><sub>Keunwoo Lim</sub> | University of Washington |  |
 | 2026-12-08 | [An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa](https://doi.org/10.21203/rs.3.rs-11650097/v1)<br><sub>Tshisikhawe Mphaphuli, Abel Ramoelo, Philemon Tsele · Research Square</sub> |  |  |
@@ -143,7 +149,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-05-29 | [Global Mapping of Temperature-Health Risks: A Model of AI for Planetary Health](https://doi.org/10.20944/preprints202605.2079.v1)<br><sub>Junji Cao, Ermo Chen, Peng Chen et al. · Preprints.org</sub> |  |  |
 | 2026-05-26 | [From Forecast to Action: A Deep Learning Model for Predicting Power Outages During Tropical Cyclones](https://doi.org/10.1111/risa.70275)<br><sub>Yi Yang, Naiyu Wang, Z H Wang et al. · Risk Analysis</sub> |  |  |
 | 2026-05-25 | [Transformer-based neural operators for 3D wind field prediction over complex mountainous terrain](https://arxiv.org/abs/2605.25679)<br><sub>Yu-Jia Zhang, Jia-Xing Qi, Ruiyang Chen et al. · Communications Physics</sub> | NVIDIA |  |
-| 2026-05-21 | [Predicting Aviation Contrail Occurrence Using Bayesian Population Statistics From Reanalysis Data](https://doi.org/10.5194/egusphere-2026-2490)<br><sub>Daniel M. Williams, Cyril Julien Morcrette, Jim Haywood</sub> | Met Office |  |
+| 2026-05-21 | [Predicting Aviation Contrail Occurrence Using Bayesian Population Statistics From Reanalysis Data](https://doi.org/10.5194/acp-26-17931-2026)<br><sub>Daniel M. Williams, Cyril Julien Morcrette, Jim Haywood · Atmospheric chemistry and physics</sub> | Met Office |  |
 | 2026-05-20 | [HelloFarmer: An Intelligent Web-Based Agricultural Decision Support Platform for Climate Prediction, Crop Insights, and Market Price Forecasting](https://doi.org/10.65521/ijacte.v15i2s.2983)<br><sub>Sidhanth Tyagi, Aryan Landge, Adwait Sable et al. · International Journal on Advanced Computer Theory and Engineering</sub> |  |  |
 | 2026-05-20 | [From Physics to AI: A Multidisciplinary Review of Contrail Prediction Models](https://doi.org/10.5194/egusphere-2026-799)<br><sub>Meiyin Zhu, Najeeb Ullah, Hongwei Deng et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-05-20 | [CGForecast: Radar conditioned graph neural network for ultra-short-term wind power forecasting](https://doi.org/10.1016/j.energy.2026.141367)<br><sub>Yangtian Fang, Xiang Pan, Peihua Xu et al. · Energy</sub> | China Meteorological Administration (CMA) |  |
@@ -879,6 +885,9 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 ## Also relevant
 
+- [From cloud to edge: decentralized AI architectures and the governance of real-time climate hazard monitoring](https://doi.org/10.1016/j.cosust.2026.101762) (2026)
+- [Self-Supervised Long-Short-Term-Memory-Based Nowcasting of Surface Weather for Aviation Services](https://doi.org/10.2514/1.i011612) (2026)
+- [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373) (2026)
 - [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
 - [From ENSO Signals to Regional Climate Resilience: An Explainable AI Framework for Rainfall Risk Assessment](https://doi.org/10.5281/zenodo.24938841) (2026)
 - [Beyond GCM surface winds: statistical downscaling of non-surface variables for robust wind power change assessments in orographic regions](https://doi.org/10.5194/wes-2026-224) (2026)

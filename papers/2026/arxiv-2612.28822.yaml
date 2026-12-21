@@ -1,0 +1,51 @@
+id: arxiv-2612.28822
+title: 'ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting'
+authors:
+- Yifei Ding
+- Jindong Tian
+- Ronghui Xu
+- Chenjuan Guo
+- Bin Yang
+date: '2026-12-17'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.28822'
+  openalex: W7252854258
+links:
+  paper: https://arxiv.org/abs/2612.28822
+  pdf: https://arxiv.org/pdf/2612.28822
+orgs:
+- ecmwf
+topic: regional-km-scale
+topics:
+- global-medium-range
+type: model
+method:
+- transformer
+timescale:
+- medium
+spatial:
+- regional
+data:
+- era5
+status: research
+summary: ARGO jointly uses regional and global tokens with a learned router to forecast weather in flexible
+  regions at 0.25°, generalizing without retraining.
+abstract: 'Regional weather forecasting is crucial for many domains such as transportation, energy and
+  disaster prevention. Existing data-driven methods typically perform global forecasting directly or build
+  weather forecasting systems tailored to specific regions. However these paradigms present two key limitations:
+  (1) generalization across regions with different geographical locations and spatial extents, and (2)
+  filtering relevant global information to guide regional prediction. To address these challenges, we
+  propose ARGO, a regional--global joint method for region-flexible weather forecasting. To support regions
+  with varying locations and spatial extents, ARGO combines Geo-aware Position Encoding (GaPE), random
+  regional sampling, and an auxiliary alignment loss to learn transferable forecasting patterns and compatible
+  geographical representations. To filter global information, a Global Token Router (GTR) selects relevant
+  nearby and remote tokens while retaining broad global context, followed by latent-space cross-attention
+  for regional--global fusion. Experiments at 0.25° resolution show that ARGO outperforms state-of-the-art
+  baselines in regional forecasting and generalizes across different regions without retraining from scratch.'
+significance: 3
+score: 47
+highlight: false
+added: '2026-12-21'
+source: weekly

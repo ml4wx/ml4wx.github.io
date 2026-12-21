@@ -5,10 +5,11 @@ Frameworks, training and inference at scale, HPC, and compression of weather and
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/infra-software/)
 
-89 papers (6 ⭐). Newest first.
+90 papers (6 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-17 | [From cloud to edge: decentralized AI architectures and the governance of real-time climate hazard monitoring](https://doi.org/10.1016/j.cosust.2026.101762)<br><sub>Ali Sohofi · Current Opinion in Environmental Sustainability</sub> |  |  |
 | 2026-11-23 | ⭐ [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866)<br><sub>John S. Schreck, John Dennis, Iris Linck et al.</sub> | NSF NCAR / UCAR |  |
 | 2026-11-06 | ⭐ [Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost](https://arxiv.org/abs/2611.09573)<br><sub>Stefan Siegert</sub> | Google DeepMind, NVIDIA, Microsoft Research (AI for Science), ECMWF, Met Office, MeteoSwiss, The Alan Turing Institute | [code](https://github.com/sieste/ai-nwp-fp16) |
 | 2026-11-05 | [How Much Lossy Compression of Training Data Can An Atmosphere Emulator Tolerate?](https://doi.org/10.5194/egusphere-2026-6708)<br><sub>Finn O'neill Rebassoo, Peter Caldwell, Peter Lindström et al.</sub> | Allen Institute for AI (Ai2, ACE), NSF NCAR / UCAR |  |
@@ -101,6 +102,7 @@ Frameworks, training and inference at scale, HPC, and compression of weather and
 
 ## Also relevant
 
+- [HPC-Accelerated Machine Learning Framework for Weather Forecasting and Real-Time Monitoring](https://doi.org/10.51584/ijrias.2026.11110160) (2026)
 - [Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation](https://arxiv.org/abs/2612.18269) (2026)
 - [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637) (2026)
 - [A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences](https://arxiv.org/abs/2612.00613) (2026)

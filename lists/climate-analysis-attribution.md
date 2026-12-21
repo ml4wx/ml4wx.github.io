@@ -5,10 +5,14 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-analysis-attribution/)
 
-581 papers (4 ⭐). Newest first.
+585 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-16 | [Large-scale circulation and thermodynamic drivers of western European heatwaves in HighResMIP climate models](https://doi.org/10.21203/rs.3.rs-12108760/v1)<br><sub>Lorenzo Sangelantoni · Research Square</sub> |  |  |
+| 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319)<br><sub>Kexuan Zhang, Feini Huang, Paolo Frazzetto et al.</sub> |  |  |
+| 2026-12-14 | [Spatially Weighted K-means++: an updated regionalization approach for climate data](https://doi.org/10.5194/egusphere-2026-6641)<br><sub>Antonello Squintu, Jorge Pérez‐Aracil, Ronan McAdam et al.</sub> |  |  |
+| 2026-12-14 | [Attributing and Detecting Changes in Tropical Cyclone Activity to Global Warming using a Hybrid Machine Learning General Circulation Model](https://doi.org/10.1175/jcli-d-26-0113.1)<br><sub>Sarah Henry, Zhuo Wang, M. M. Yang · Journal of Climate</sub> |  |  |
 | 2026-12-13 | [U-Net-based objective detection of atmospheric blocking](https://doi.org/10.1038/s41612-026-01626-y)<br><sub>Hayeon Noh, Hee-Jeong Park, Jeong-Hwan Kim et al. · npj Climate and Atmospheric Science</sub> | Korea Meteorological Administration (KMA) |  |
 | 2026-12-10 | [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee)<br><sub>Lina Rennstich, Sarah Wilson Kemsley, Paulo Ceppi et al. · Machine Learning Earth</sub> | University of Oxford, Karlsruhe Institute of Technology (KIT) |  |
 | 2026-12-09 | [Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations](https://arxiv.org/abs/2612.15752)<br><sub>Erik A. Bensen, Victor Alejandro Sanchez, Hamish Gordon et al.</sub> | NASA |  |
@@ -593,6 +597,12 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 ## Also relevant
 
+- [An autoencoder-based framework for detecting rare precipitation events over China](https://doi.org/10.1038/s41612-026-01618-y) (2026)
+- [Impact of topography on CG lightning flash density and machine learning assisted classification over Uttarakhand region of the western Himalayan belt](https://doi.org/10.1038/s41598-026-76890-2) (2026)
+- [Sources of subseasonal predictability for South Asian summer monsoon precipitation revealed by interpretable machine learning](https://doi.org/10.1007/s00382-026-08512-6) (2026)
+- [Hydrological Whiplash Hysteresis, WASH Infrastructure Decoupling Thresholds, and Mechanistic–Machine Learning Forecasting of Cholera Epidemics Across Sub-Saharan Africa (2000–2060)](https://doi.org/10.64898/2026.12.10.26370192) (2026)
+- [Discriminating Between Tornadic and Nontornadic Supercell Synoptic Environments Using Self-Organizing Maps](https://doi.org/10.1175/waf-d-25-0158.1) (2026)
+- [Machine Learning-Based Clustering and Spatiotemporal Analysis of Daytime, Nighttime, and Compound Heatwaves over Madhya Pradesh from Observations and CMIP6 Projections](https://doi.org/10.1007/s41748-026-01614-5) (2026)
 - [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669) (2026)
 - [Machine learning links Western Pacific Warm Pool expansion to compound heat–ozone risk in China](https://doi.org/10.1038/s44407-026-00115-z) (2026)
 - [Entropy‐Assisted Deep Learning Assimilation for Simulating Arctic Precipitation d‐Excess and Moisture Source Attribution](https://doi.org/10.1029/2025wr042815) (2026)
@@ -735,7 +745,7 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 - [Exploring the Role of Artificial Intelligence in Predicting Climate Change Patterns and Mitigating Environmental Disasters](https://doi.org/10.66382/nijms2.67) (2025)
 - [Assessing the Nonlinear Dynamics of Climate - Rainfall Interactions using Machine Learning Models](https://doi.org/10.25303/192da070076) (2025)
 - [Ocean–atmosphere drivers of Northeast Indian monsoon: Linking ENSO–IOD teleconnections along with machine learning forecasts](https://doi.org/10.1016/j.dynatmoce.2025.101637) (2025)
-- [Reconstructing Pre-Satellite Tropical Cyclogenesis Climatology Using Deep Learning](https://arxiv.org/abs/2512.17711) (2025)
+- [Reconstructing Pre-Satellite Tropical Cyclogenesis Climatology Using Deep Learning](https://doi.org/10.1175/jcli-d-26-0294.1) (2025)
 - [Understanding the Decreased ENSO Predictability since the Early 2000s Based on Data-Driven and Dynamical Models](https://doi.org/10.1175/jcli-d-25-0086.1) (2025)
 - [An Interpretable Latent Space reveals changing dynamics of European heatwaves](https://doi.org/10.1088/3049-4753/ae6e42) (2025)
 - [Modeling Spatio-temporal Extremes via Conditional Variational Autoencoders](https://arxiv.org/abs/2512.06348) (2025)

@@ -5,10 +5,12 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-emulation/)
 
-257 papers (17 ⭐). Newest first.
+259 papers (18 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-18 | [FD-MZNO: A Fluctuation-Dissipation Mori-Zwanzig Neural Operator for Stratospheric Aerosol Injection Climate Emulation](https://doi.org/10.5281/zenodo.25337837)<br><sub>Wan Yiu David Liang · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
+| 2026-12-16 | ⭐ [Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2](https://arxiv.org/abs/2612.27511)<br><sub>James P. C. Duncan, Troy Arcomano, Spencer K. Clark et al.</sub> | Allen Institute for AI (Ai2, ACE), NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), New York University (M2LInES) |  |
 | 2026-12-08 | [Transferable machine-learning emulation of multi-index drought in a hyper-arid climate: Evidence across CMIP6 models and emission scenarios in Saudi Arabia](https://doi.org/10.1016/j.ejrh.2026.104307)<br><sub>Ahmed Alhomaidhi, Sadaf Javed · Journal of Hydrology Regional Studies</sub> |  |  |
 | 2026-12-01 | ⭐ [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784)<br><sub>Gerardo A. Rivera Tello, Jake W. Casselman, Christina Karamperidou</sub> | ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
 | 2026-11-30 | [Validation of the atmospheric emulator AI2 Climate Emulator v2 (ACE2) for climate studies](https://doi.org/10.5194/egusphere-2026-5686)<br><sub>Kai Bellinghausen, Birgit Hünicke, Eduardo Zorita</sub> |  |  |
@@ -269,6 +271,7 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 
 ## Also relevant
 
+- [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174) (2026)
 - [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865) (2026)
 - [Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation](https://doi.org/10.3390/atmos17121206) (2026)
 - [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463) (2026)
@@ -310,7 +313,7 @@ Emulators of climate models and long stable rollouts (decades to centuries), sce
 - [Uncertainty-aware neural emulation reveals climate-resilient maize traits at scale](https://arxiv.org/abs/2605.22848) (2026)
 - [AIMIP Phase 1: systematic evaluations of AI weather and climate models](https://arxiv.org/abs/2605.06944) (2026)
 - [Can Machine Learning Produce Climate Invariant Downscaling?](https://doi.org/10.22541/essoar.15002822/v1) (2026)
-- [Towards accurate extreme event likelihoods from diffusion model climate emulators](https://arxiv.org/abs/2605.03802) (2026)
+- [Towards accurate extreme event likelihoods from diffusion model climate emulators](https://doi.org/10.5194/gmd-19-11801-2026) (2026)
 - [New horizons in statistical downscaling and AI approaches for sustainable km-scale climate simulations](https://doi.org/10.1038/s41612-026-01424-6) (2026)
 - [Exploring Ways to Reduce Biases in a Hybrid Global Climate Model With Machine‐Learned Moist Physics](https://doi.org/10.1029/2025ms005522) (2026)
 - [A PMP-inspired Evaluation Framework for Assessing Deep-Learning Earth System Models](https://arxiv.org/abs/2604.06567) (2026)

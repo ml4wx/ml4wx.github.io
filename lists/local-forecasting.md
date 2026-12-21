@@ -5,13 +5,20 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/local-forecasting/)
 
-1169 papers (0 ⭐). Newest first.
+1176 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-17 | [Machine Learning-Based Modelling of Rainfall Prediction: A Comparative Analysis of Classification Algorithms](https://sjcs.isp.edu.pk/index.php/SJCS/article/view/32)<br><sub>Muhammad Osama, Syed Muhammad Zeeshan, Muhammad Salman et al. · Southern Journal of Computer Science</sub> |  |  |
+| 2026-12-16 | [HPC-Accelerated Machine Learning Framework for Weather Forecasting and Real-Time Monitoring](https://doi.org/10.51584/ijrias.2026.11110160)<br><sub>Parthib Mandal, Archita Hore · International Journal of Research and Innovation in Applied Science</sub> |  |  |
+| 2026-12-16 | [Self-Supervised Long-Short-Term-Memory-Based Nowcasting of Surface Weather for Aviation Services](https://doi.org/10.2514/1.i011612)<br><sub>Anand Shankar, Ashish Kumar · Journal of Aerospace Information Systems</sub> |  |  |
+| 2026-12-16 | [QPSO-optimized attention-BiGRU framework for meteorological forecasting](https://doi.org/10.1038/s41598-026-83752-4)<br><sub>Manikandan Sundaram, Ramachandro Majji, Gouse Baig Mohammad et al. · Scientific Reports</sub> |  |  |
+| 2026-12-15 | [Multimodal Framework Enhances Local Air Temperature Forecasts Using Data Across Scales](https://doi.org/10.1029/2026gl125419)<br><sub>Han Wang, Jiachuan Yang · Geophysical Research Letters</sub> |  |  |
+| 2026-12-14 | [Assesing LSTM and GRU Variants for Forecasting Synoptic Weather Variables Over East Java](https://jurnaleeccis.ub.ac.id/index.php/eeccis/article/view/1955)<br><sub>Wisnu Syahid, Delfiana Yoventa Buti, Yosafat Donni Haryanto · Jurnal EECCIS (Electrics Electronics Communications Controls Informatics Systems)</sub> |  |  |
+| 2026-12-14 | [Data-Driven Climate Modelling Using Artificial Intelligence and Deep Learning](https://doi.org/10.5281/zenodo.25202045)<br><sub>Ramya KB & Bhumika BMV · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-12-11 | [Hourly precipitation prediction in geologically hazard-prone regions using a hybrid deep learning model with improved metaheuristic optimization](https://doi.org/10.3389/feart.2026.2036851)<br><sub>Xiangjun Jiang, Mingyu Lei, Jingze Chen et al. · Frontiers in Earth Science</sub> |  |  |
 | 2026-12-10 | [Hybrid quantum-classical neural networks for weather time-series regression](https://doi.org/10.1007/s00703-026-01241-9)<br><sub>Abhishek Tiwari, Kshitij Dave, Gunaseelan S et al. · Meteorology and Atmospheric Physics</sub> |  |  |
-| 2026-12-10 | [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758)<br><sub>Zhou Yang, Ke Gui, Xutao Zhang et al.</sub> |  |  |
+| 2026-12-10 | [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758)<br><sub>Zhou Yang, Ke Gui, Xutao Zhang et al.</sub> | China Meteorological Administration (CMA) |  |
 | 2026-12-05 | [Short-term regional precipitation forecasting over Dublin using ERA5 reanalysis: robustness, probabilistic reliability, and predictor attribution](https://doi.org/10.1007/s12145-026-02331-3)<br><sub>Yue Li, Soumyabrata Dev · Earth Science Informatics</sub> |  |  |
 | 2026-12-04 | [Physics-guided models for precipitation forecasting in the Sutri Dhaka Glacier Basin: a comparative deep learning study](https://doi.org/10.1007/s00382-026-08484-7)<br><sub>V Sakthivel Samy, Anuj Abraham, Shitala Prasad · Climate Dynamics</sub> |  |  |
 | 2026-12-02 | [LM-AFC-SMOTE: A novel oversampling method for binary rainfall prediction under severe class imbalance](https://doi.org/10.3389/fenvs.2026.1943442)<br><sub>Balaji V, Sivagami M · Frontiers in Environmental Science</sub> |  |  |
@@ -1181,6 +1188,8 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 ## Also relevant
 
+- [Real-Time Weather Prediction Using an Edge-Enabled Hybrid CNN–LSTM Model with Multisensor Data Fusion](https://doi.org/10.14445/23497157/ijres-v13i6p101) (2026)
+- [Explainable machine and deep learning for minimal-input reference evapotranspiration prediction and projection under climate change scenarios](https://doi.org/10.1007/s00704-026-06806-7) (2026)
 - [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952) (2026)
 - [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395) (2026)
 - [Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification](https://doi.org/10.1002/joc.70680) (2026)

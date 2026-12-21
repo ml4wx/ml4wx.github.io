@@ -5,10 +5,11 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/s2s-seasonal/)
 
-533 papers (21 ⭐). Newest first.
+534 papers (21 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-16 | [Sources of subseasonal predictability for South Asian summer monsoon precipitation revealed by interpretable machine learning](https://doi.org/10.1007/s00382-026-08512-6)<br><sub>Zhouyang Chen, Baosheng Li · Climate Dynamics</sub> |  |  |
 | 2026-12-09 | [A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions](https://doi.org/10.1126/sciadv.aej4669)<br><sub>Tang Li, Alexey V. Fedorov, Soong‐Ki Kim et al. · Science Advances</sub> |  |  |
 | 2026-12-06 | [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865)<br><sub>Jia-Rui Shi, Laure Zanna, Alistair Adcroft</sub> | New York University (M2LInES) |  |
 | 2026-12-04 | [Skillful summer precipitation prediction in China with a lightweight gated-attention Bayesian deep learning model](https://doi.org/10.1007/s00382-026-08495-4)<br><sub>Zihan Yang, Shu Gui, Zhiqiang Gong et al. · Climate Dynamics</sub> |  |  |
@@ -29,7 +30,7 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 | 2026-10-15 | ⭐ [MJO Predictability: Its Sources and Limits](https://doi.org/10.1175/bams-d-25-0345.1)<br><sub>Meriem Krouma, Yakelyn R. Jauregui, Boualem Khouider et al. · Bulletin of the American Meteorological Society</sub> | ECMWF, Fudan University (FuXi), NSF NCAR / UCAR, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC), University of Washington |  |
 | 2026-10-12 | [Recovering climate predictability from sparse observations via dynamical system deep learning](https://doi.org/10.1007/s00382-026-08413-8)<br><sub>Hao Li, Jianping Li, Zixiang Wu et al. · Climate Dynamics</sub> |  |  |
 | 2026-10-02 | [S2S-JEPA: Predicting the Predictable at Subseasonal-to-Seasonal Timescales](https://arxiv.org/abs/2610.03106)<br><sub>Chenyu Dong, Gianmarco Mengaldo</sub> |  |  |
-| 2026-09-30 | [Machine Learning Prediction of the Rainy-Season Onset in Southeast Africa](https://doi.org/10.20944/preprints202609.2732.v1)<br><sub>Kristian Lautrup Nielsen, Penny Boorman, Meshack Mliwa et al. · Preprints.org</sub> |  |  |
+| 2026-09-30 | [Machine Learning Prediction of the Rainy-Season Onset in Southeast Africa](https://doi.org/10.3390/cli14120282)<br><sub>Kristian Lautrup Nielsen, Penny Boorman, Meshack Mliwa et al. · Climate</sub> |  |  |
 | 2026-09-29 | [A deep learning model for two types of ENSO predictions based on GRU-TSFE and interdecadal changes in predictability](https://doi.org/10.1016/j.aiig.2026.100279)<br><sub>Peng Dong, Chundi Hu, Guanchao Tong et al. · Artificial Intelligence in Geosciences</sub> |  |  |
 | 2026-09-28 | [Long-Term Niño3.4 index Prediction Using BiLSTM with CEEMDAN](https://doi.org/10.54302/mausam.v77i4.7358)<br><sub>Jing Li, Liu Yujiao, Yinlong Li et al. · MAUSAM</sub> |  |  |
 | 2026-09-25 | [Use of artificial intelligence for seasonal precipitation forecasting in the Minas Gerais state, Brazil](https://doi.org/10.5902/2179460x90228)<br><sub> Matheus José Gomes, Juliana Aparecida Anochi, Marília Harumi Shimizu · Ciência e Natura</sub> |  |  |
@@ -545,6 +546,8 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [Investigating seasonal forecasts of leptospirosis dynamics in the Pacific region for operational early warning systems](https://doi.org/10.1038/s41598-026-83408-3) (2026)
+- [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319) (2026)
 - [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637) (2026)
 - [Improving seasonal prediction of continental East Asian summer precipitation with deep analog error correction](https://doi.org/10.1088/1748-9326/aec898) (2026)
 - [Does Deep Learning Downscaling Affect Subseasonal-to-Seasonal Forecast Performance?](https://doi.org/10.1175/aies-d-26-0020.1) (2026)

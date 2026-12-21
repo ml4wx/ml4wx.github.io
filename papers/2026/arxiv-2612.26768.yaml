@@ -1,0 +1,83 @@
+id: arxiv-2612.26768
+title: Technical overview and architecture of the FastNet Machine Learning weather prediction model, version
+  2.0 (global deterministic)
+authors:
+- Evangeline Corcoran
+- Simon Boardman
+- Matthew Burnand
+- Carlo Cafaro
+- James Chappell
+- Eric G. Daub
+- Tom Dunstan
+- Noushin Eftekhari
+- Anna-Louise Ellis
+- Roger Harbord
+- Chris Harris
+- Molly James
+- Manvendra Janmaijaya
+- Sam Madge
+- Joel Miller
+- Oliver T Strickson
+- Christos Vlahos
+- Beth J. Woodhams
+- Karina Bett-Williams
+- Jack Bowyer
+- Alejandro Coca-Castro
+- J. Scott Hosking
+- Julian T Heming
+- Soukayna Mouatadid
+- David Salvador-Jasin
+- Nathan Simpson
+- David Walters
+date: '2026-12-16'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.26768'
+  openalex: W7252697695
+links:
+  paper: https://arxiv.org/abs/2612.26768
+  pdf: https://arxiv.org/pdf/2612.26768
+orgs:
+- met-office
+- alan-turing-institute
+topic: global-medium-range
+type: model
+method:
+- transformer
+- gnn
+timescale:
+- medium
+spatial:
+- global
+data:
+- era5
+- nwp-analysis
+status: research
+summary: FastNet v2.0 uses a graph-transformer with one wavelet-based loss for 10-day forecasts, achieving
+  about 13% lower RMSE than the Met Office operational global model against ERA5.
+abstract: 'Machine learning weather prediction (MLWP) models can rival physics-based forecasts at a fraction
+  of the computational cost, but they tend to smooth out small-scale structure and damp extremes, and
+  efforts to address this, including in our own FastNet v1.1, have typically combined several specialised
+  loss terms, each of which adds tuning effort and training cost. Here we present FastNet version 2.0,
+  a global medium-range MLWP model developed jointly by the Alan Turing Institute and the Met Office.
+  FastNet v2.0 uses a graph-transformer encode-process-decode architecture to produce deterministic 10-day
+  forecasts at N320 ($\approx$31\,km) resolution, and now also predicts total precipitation, convective
+  precipitation and vertical velocity. Its central change is a single scale-aware training loss based
+  on the dual-tree complex wavelet transform. This one objective does the work of the specialised loss
+  terms that FastNet v1.1 used to reduce high-wind-speed errors and mesh-scale artefacts: adding those
+  terms back gives little or no improvement in headline metrics, while increasing training cost by about
+  45\%. On 2023 forecasts not seen in training, regridded to 1.5\degree, FastNet v2.0 substantially outperforms
+  v1.1, with the largest gains for geopotential height and upper-level fields, although 2-metre temperature
+  skill is reduced. Relative to the operational Met Office Unified Model (UM) Global Model forecast, it
+  achieves approximately 13\% lower root mean square error (RMSE) on average when FastNet v2.0 is verified
+  against ERA5 and UM Global forecast is verified against its own analyses. FastNet v2.0 is simpler, cheaper
+  to train and more skilful than its predecessor, and is the foundation for the FastNet ensemble and regional
+  forecasting models now in development'
+significance: 6
+score: 59
+highlight: true
+highlight_reason: Met Office/Turing FastNet v2.0 beats the UM with a single wavelet-based loss; a useful
+  operational-centre MLWP update.
+added: '2026-12-21'
+source: weekly

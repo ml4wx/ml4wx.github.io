@@ -1,0 +1,60 @@
+id: arxiv-2612.19357
+title: Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble
+  AI Weather Model
+authors:
+- Tianyi Xiong
+- Haonan Chen
+- Jingyin Tang
+- Warwick Norton
+date: '2026-12-11'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.19357'
+links:
+  paper: https://arxiv.org/abs/2612.19357
+  pdf: https://arxiv.org/pdf/2612.19357
+orgs:
+- nvidia
+- ecmwf
+- colorado-state-university
+topic: probabilistic-ensembles
+topics:
+- extremes-hazards
+- xai-uq-physics
+type: evaluation
+timescale:
+- medium
+spatial:
+- global
+data:
+- era5
+status: research
+summary: CSU-StratCast, a 1979–2017 ERA5-trained ensemble AI model, reproduces 2018–2026 sudden stratospheric
+  warming reversals up to two weeks ahead and their downward coupling to the NAO.
+abstract: Sudden stratospheric warmings (SSWs) disrupt the wintertime polar vortex and can affect surface
+  weather for several weeks. Although AI weather models now perform well at medium range, recent evaluations
+  show that deterministic medium-range models struggle to reproduce the wave-mean-flow interaction and
+  downward coupling of SSWs. We evaluate CSU-StratCast, an 18-level global ensemble AI weather model spanning
+  1000-1 hPa and trained on 1979-2017 ERA5 reanalysis without an SSW-specific objective, on all eight
+  post-2017 Northern Hemisphere SSWs (2018-2026) as out-of-sample tests alongside eight training-period
+  events (2004-2013) to verify generalization. Across the eight post-2017 events, CSU-StratCast reproduces
+  vortex reversals up to two weeks ahead, with all six non-marginal events reaching 100% reversing members
+  at 4-day lead. Free-running forecasts reproduce synoptic 850 K potential-vorticity evolution during
+  both wave-2 splits and wave-1 displacements, close the transformed Eulerian mean momentum balance across
+  5-100 hPa while matching ERA5's upper-stratospheric residual at 1-2 hPa, generate realistic spontaneous
+  SSWs with top-down easterly descent from 1 hPa, and carry polar-cap anomalies downward into the observed
+  negative North Atlantic Oscillation surface pattern, with no drop in skill relative to the training
+  period. Supplementary stratospheric nudging experiments provide a causal tropospheric control test and
+  confirm a statistically significant surface response, with a coupling efficiency of $η= 0.39$. In a
+  member-level case study of the February 2023 major SSW initialized two weeks before onset, reversing
+  and non-reversing members develop the same initial wave-1 buildup over the first eight forecast days,
+  then diverge depending on whether a mid-tropospheric wave-1 dipole sustains upward wave-1 heat flux
+  long enough to trigger top-down reversal from 1 hPa to 10 hPa.
+significance: 7
+score: 63
+highlight: true
+highlight_reason: Thorough out-of-sample evaluation shows an ensemble AI model reproducing SSW dynamics,
+  momentum balance and downward coupling, addressing a known weakness of AI weather models.
+added: '2026-12-21'
+source: weekly

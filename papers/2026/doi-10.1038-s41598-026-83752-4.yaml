@@ -1,0 +1,56 @@
+id: doi-10.1038-s41598-026-83752-4
+title: QPSO-optimized attention-BiGRU framework for meteorological forecasting
+authors:
+- Manikandan Sundaram
+- Ramachandro Majji
+- Gouse Baig Mohammad
+- K. Srihari
+date: '2026-12-16'
+year: 2026
+venue: Scientific Reports
+venue_type: journal
+ids:
+  doi: 10.1038/s41598-026-83752-4
+  openalex: W7252558780
+links:
+  paper: https://doi.org/10.1038/s41598-026-83752-4
+  pdf: https://www.nature.com/articles/s41598-026-83752-4_reference.pdf
+topic: local-forecasting
+type: model
+method:
+- rnn
+timescale:
+- short
+spatial:
+- local
+data:
+- stations
+status: research
+summary: Qe-BARN tunes an attention-BiGRU with quantum-inspired particle swarm optimisation for multivariate
+  meteorological forecasting, compared against ARIMA, XGBoost and LSTM baselines.
+abstract: 'Accurate weather forecasts matter for meteorology, agriculture, aviation and disaster management,
+  yet they are hard to obtain, because atmospheric variables interact nonlinearly, depend on their own
+  past values and vary considerably over time. This paper presents Qe-BARN, a multivariate meteorological
+  forecasting framework in which an Attention-Bidirectional Gated Recurrent Unit (Attention-BiGRU) is
+  tuned by Quantum-behaved Particle Swarm Optimization (QPSO). A BiGRU learns the temporal dependencies
+  inside historical observation windows, an additive temporal attention layer weights the hidden states
+  that carry the most useful information, and QPSO searches over selected network hyperparameters. Four
+  of them are tuned (learning rate, batch size, number of hidden units and dropout rate), with the validation
+  error acting as the fitness value. The quantum element is limited to the quantum-inspired mathematics
+  behind the QPSO search. Apart from that search, the network is a normal deep-learning model; quantum
+  hardware, quantum circuits and quantum-state feature extraction play no role in it. What the design
+  tries to do is couple the choice of hyperparameters more tightly to the way temporal representations
+  are learned. ARIMA, XGBoost, LSTM, BiGRU and PSO-LSTM serve as statistical, machine-learning and recurrent
+  baselines, and forecasting error is reported together with computational cost (both meaningful only
+  when measured under the same experimental protocol). The attention weights and the feature-importance
+  scores are inspected as well, to see what information the model actually uses. Any claim about the effectiveness
+  of Qe-BARN rests on reproducible experiments: named meteorological datasets, chronological splits, quantitative
+  comparison with the baselines and proper ablation. Seen this way, the framework is a testable answer
+  to one question, namely whether QPSO-driven hyperparameter search makes attention-enhanced recurrent
+  forecasting better.'
+significance: 2
+cited_by: 0
+score: 8
+highlight: false
+added: '2026-12-21'
+source: weekly
