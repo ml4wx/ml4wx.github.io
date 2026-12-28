@@ -5,10 +5,11 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/hybrid-parameterization/)
 
-425 papers (30 ⭐). Newest first.
+426 papers (30 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-18 | [JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model](https://arxiv.org/abs/2612.31711)<br><sub>Yilun Han, LaKeta Kemp, Guang J. Zhang et al.</sub> |  |  |
 | 2026-11-30 | [Learning the uncertain physics of weather and climate models](https://doi.org/10.21203/rs.3.rs-11457604/v1)<br><sub>Peter Ukkonen, Hannah M. Christensen · Research Square</sub> | University of Oxford |  |
 | 2026-11-24 | [Development of a Transformer‐based cloud‐fraction parametrization scheme for the Korean Integrated Model](https://doi.org/10.1002/qj.70365)<br><sub>Hyeon-Ju Jeon, Rae‐Seol Park, Gil Lee et al. · Quarterly Journal of the Royal Meteorological Society</sub> |  |  |
 | 2026-10-19 | [From Physics-Based Parameterization to Data-Driven Emulation of Planetary Boundary Layer Turbulence in BAM- 1D](https://doi.org/10.21203/rs.3.rs-10620663/v1)<br><sub>Antonio Vicente Pereira Neto, Enver Manuel Amador, Ramirez Gutierrez et al. · Research Square</sub> |  |  |
@@ -437,6 +438,7 @@ ML inside physical models: subgrid parameterizations (convection, clouds, radiat
 
 ## Also relevant
 
+- [A canopy-parameterized physics-informed neural network for high-resolution urban air-temperature reconstruction to support climate-resilient planning](https://doi.org/10.1016/j.scs.2026.108225) (2026)
 - [Towards Physically Coherent Machine Learning for Tropical Cyclone Storm Surge Emulation](https://hdl.handle.net/1983/91124d63-a597-48df-b8da-6841d00e8bd7) (2026)
 - [MPC-Net: A Physics-Coupled Deep Learning Framework for Boundary Layer Parameterization Correction in Radiation Fog](https://doi.org/10.1109/tpami.2026.3756982) (2026)
 - [An exact and differentiable rewrite of a coupled weather and fire model](https://arxiv.org/abs/2611.30866) (2026)

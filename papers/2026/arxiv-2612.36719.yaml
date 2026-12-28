@@ -1,0 +1,58 @@
+id: arxiv-2612.36719
+title: 'Anchor Collapse: Overfit Regressors Make Generative Downscaling Overconfident'
+authors:
+- Xi Wu
+- Xuekang Zhu
+- Hao Guo
+- Zetian Wang
+- Xianxuan Lin
+- Mengchu Zhao
+- Wangda Zhu
+date: '2026-12-21'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.36719'
+links:
+  paper: https://arxiv.org/abs/2612.36719
+  pdf: https://arxiv.org/pdf/2612.36719
+orgs:
+- nuist
+topic: downscaling
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+- cnn
+timescale:
+- s2s
+spatial:
+- regional
+data:
+- nwp-analysis
+- other
+status: research
+summary: Shows overfit regressors make CorrDiff-style generative downscaling overconfident; cross-fitted
+  anchoring cuts test CRPS by 8% for 1.5° to 0.0625° subseasonal forecasts.
+abstract: 'Two-stage generators, in which a regressor predicts an anchor and a diffusion or flow model
+  samples the residual around it, underpin CorrDiff-style weather downscaling and residual diffusion for
+  super-resolution. We identify a failure mode that appears when training data are scarce. The generator
+  learns how wrong the anchor can be from the training set, exactly where an overfit regressor is almost
+  never wrong. On new data it then collapses onto the anchor and produces sharp, plausible and badly overconfident
+  ensembles. We call this anchor collapse and show that it is predictable: across regressor checkpoints
+  and architectures, the generator''s spread-skill ratio tracks the regressor''s ratio of training to
+  held-out error, a diagnostic that costs one evaluation. The fix is to train the generator on anchors
+  that are wrong the way test-time anchors are. Cross-fitted anchoring gives every training year the anchor
+  of a regressor that never saw it; it sets aside no data, needs no error model, and leaves inference
+  unchanged. On DualPath-S2S, a testbed that downscales 1.5° subseasonal forecasts to 0.0625° observations
+  over China, directly or through a regional climate model (RCM), cross-fitting lowers the test CRPS of
+  a CorrDiff-style generator at the first lead by 8%, and anchor noise, scaled by the same diagnostic
+  and tuned on the validation year, by 11%, while at least doubling its spread-skill ratio. The collapse
+  also distorts an old question: once it is removed, generators here gain nothing from the costly RCM
+  at the leads we compare, although regression still benefits from it at short leads.'
+significance: 4
+score: 26
+highlight: false
+added: '2026-12-28'
+source: weekly

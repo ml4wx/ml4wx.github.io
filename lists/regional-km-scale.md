@@ -5,10 +5,11 @@ Limited-area and regional ML weather models, convection-permitting and km-scale 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/regional-km-scale/)
 
-94 papers (8 ⭐). Newest first.
+95 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-23 | [Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather](https://arxiv.org/abs/2612.38912)<br><sub>Shijin Yuan, Ao Li, Bin Mu et al.</sub> |  |  |
 | 2026-12-17 | [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822)<br><sub>Yifei Ding, Jindong Tian, Ronghui Xu et al.</sub> | ECMWF |  |
 | 2026-12-09 | [Training and Initialization Experiments with a Univariate Neural Network Atmospheric Cloud Prediction Model](https://doi.org/10.1175/aies-d-26-0026.1)<br><sub>Jason E. Nachamkin, Matthew Fernandez, Jacob Gull et al. · Artificial Intelligence for the Earth Systems</sub> |  |  |
 | 2026-12-04 | [Boundary-Aware Multi-Step Training for Regional AI Weather Forecasting: A Case Study over the Bohai and Yellow Seas](https://doi.org/10.3390/jmse14232343)<br><sub>Bin Wang, Wei Zhang, Song Gao et al. · Journal of Marine Science and Engineering</sub> |  |  |

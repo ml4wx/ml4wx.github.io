@@ -5,10 +5,15 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/post-processing/)
 
-701 papers (3 ⭐). Newest first.
+706 papers (3 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-24 | [A dual-strategy enhanced local perception method for precipitation forecast bias correction under spatial non-stationarity](https://doi.org/10.1016/j.ejrh.2026.104355)<br><sub>Xiaole Xu, Hui Qin, Wei Fang et al. · Journal of Hydrology: Regional Studies</sub> | Karlsruhe Institute of Technology (KIT) |  |
+| 2026-12-23 | [Can historical skill be trusted? Method uncertainty in machine- learning bias correction of CMIP6 projections over mountainous terrain](https://doi.org/10.21203/rs.3.rs-12213002/v1)<br><sub>THABANG Justice FUTHO · Research Square</sub> |  |  |
+| 2026-12-22 | [Physics-guided cascade correction for NWP wind speed: Diagnosing variance collapse and reconstructing distributions via physically-conditioned mapping](https://doi.org/10.1016/j.ecmx.2026.102551)<br><sub>Shi Dong, YunQiang Chen, Yaling Li et al. · Energy Conversion and Management: X</sub> |  |  |
+| 2026-12-20 | [A hybrid convolutional regression framework for enhancing extended‐range monsoon forecasts using intraseasonal‐oscillation‐constrained ensemble learning](https://doi.org/10.1002/qj.70378)<br><sub>S. V. Anirudh, Nirupam Karmakar, Susmitha Joseph et al. · Quarterly Journal of the Royal Meteorological Society</sub> |  |  |
+| 2026-12-18 | [Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations](https://arxiv.org/abs/2612.31047)<br><sub>Kianusch Vahid Yousefnia, Guido Schröder, Manuel Baumgartner et al.</sub> | Deutscher Wetterdienst (DWD) |  |
 | 2026-12-17 | [Combining vine copulas and machine learning for postprocessing of temperature forecasts](https://arxiv.org/abs/2612.29175)<br><sub>Ioannis Konstantinos Seisopoulos, Ferdinand Buchner, David Jobst et al.</sub> | Technical University of Munich (TUM) |  |
 | 2026-12-14 | [Machine learning surface wind predictions improve fire weather forecasts in Southern California](https://doi.org/10.1038/s41612-026-01660-w)<br><sub>Callum F. Thompson, Charles Jones, David M. Siuta et al. · npj Climate and Atmospheric Science</sub> |  |  |
 | 2026-12-10 | [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952)<br><sub>Wuyang Zhang, Jiahui Hang, Shuaiqi Niu et al.</sub> |  |  |
@@ -713,6 +718,10 @@ Statistical post-processing of NWP or ML forecasts: bias correction, ensemble ca
 
 ## Also relevant
 
+- [Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS](https://arxiv.org/abs/2612.40160) (2026)
+- [Artificial intelligence driven prediction of sub-daily temperature and wind using a 20-year multi-model comparison across 24 U.S. interior stations](https://doi.org/10.1186/s12302-026-01621-3) (2026)
+- [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316) (2026)
+- [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163) (2026)
 - [Climate change impacts on potato late blight and early blight risk in northwestern Spain: A bias-corrected regional climate and epidemiological modelling approach](https://doi.org/10.1016/j.cliser.2026.100768) (2026)
 - [Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model](https://arxiv.org/abs/2612.02711) (2026)
 - [Improving extreme rainfall forecasts over the Western Ghats through terrain-aware WRF ensembles and machine learning](https://doi.org/10.1007/s00704-026-06743-5) (2026)

@@ -125,6 +125,8 @@ ML models that produce ensembles or full forecast distributions: generative mode
 
 ## Also relevant
 
+- [Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation](https://arxiv.org/abs/2612.38227) (2026)
+- [Anchor Collapse: Overfit Regressors Make Generative Downscaling Overconfident](https://arxiv.org/abs/2612.36719) (2026)
 - [FD-MZNO: A Fluctuation-Dissipation Mori-Zwanzig Neural Operator for Stratospheric Aerosol Injection Climate Emulation](https://doi.org/10.5281/zenodo.25337837) (2026)
 - [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252) (2026)
 - [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169) (2026)

@@ -1,0 +1,58 @@
+id: doi-10.54302-mausam.v78i1.7264
+title: Assessment of solar radiation renewable energy potential for Vietnam's Central Highlands based
+  on Machine Learning Downscaling Framework using CMIP6 GCMs
+authors:
+- Truong An Dang
+- Duc Dung Tran
+- Do Quang Linh
+date: '2026-12-23'
+year: 2026
+venue: MAUSAM
+venue_type: journal
+ids:
+  doi: 10.54302/mausam.v78i1.7264
+  openalex: W7254201269
+links:
+  paper: https://doi.org/10.54302/mausam.v78i1.7264
+topic: downscaling
+topics:
+- applications-impacts
+type: application
+method:
+- classical-ml
+- cnn
+timescale:
+- climate
+spatial:
+- regional
+data:
+- cmip
+- era5
+- stations
+status: research
+summary: XGBoost downscales 11 CMIP6 GCMs to a 1 km solar irradiance atlas for Vietnam's Central Highlands,
+  reaching R 0.92 and outperforming ERA5 by about 27% in RMSE.
+abstract: Vietnam's Power Development Plan VIII (PDP8) establishes ambitious renewable energy targets,
+  necessitating accurate, high-resolution solar resource assessments, particularly for strategic yet complex
+  regions like the Central Highlands. Currently, this region faces a critical data gap, where sparse ground
+  observations and coarse-resolution Global Climate Models (GCMs) impede reliable investment and grid
+  planning. This study addresses this challenge by developing a robust machine learning downscaling framework
+  to produce a high-resolution (1 km × 1 km) daily solar irradiance atlas for the region. We integrated
+  daily data from an ensemble of 11 CMIP6 GCMs with long-term observational records (2001-2023) from nine
+  meteorological stations spanning diverse elevational gradients. A key innovation lies in the utilization
+  of Extreme Gradient Boosting (XGBoost), a gradient-boosted decision-tree algorithm, which we apply to
+  flattened 3 × 3 GCM grid patches to capture spatial context. We conducted a systematic comparison of
+  XGBoost against four other machine learning models (Random Forest, CNN, SVR, MLP) and the ERA5 reanalysis
+  data. On the testing dataset, XGBoost achieved a superior Pearson correlation coefficient (R) of 0.92
+  and the lowest Root Mean Square Error (RMSE) of 0.51 kWh/m²/day. Crucially, the model significantly
+  outperforms ERA5 (RMSE reduction of approximately 27%) by resolving micro-climatic features lost in
+  coarse reanalysis grids. Detailed analysis of specific GCMs (MPI-ESM1-2-HR and AWI-CM-1-1-MR) reveals
+  that while Random Forest offers competitive performance in specific sub-climates, XGBoost demonstrates
+  greater generalization stability across the region. The resulting atlas identifies solar "hotspots"
+  in the Gia Lai and Dak Lak plateaus (GHI > 5.2 kWh/m²/day), providing an evidence-based tool for sustainable
+  energy transitions.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-28'
+source: weekly

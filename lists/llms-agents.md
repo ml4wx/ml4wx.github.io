@@ -5,10 +5,13 @@ Language models and agents for weather and climate science: QA, data analysis, m
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/llms-agents/)
 
-100 papers (0 ⭐). Newest first.
+103 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-23 | [Deteclima: A Stateless Hexagonal Web Platform Integrating Meteorological APIs, Generative AI, and Lightweight Machine Learning for Climate Literacy in Basic Education](https://doi.org/10.26439/interfases2026.n024.9204)<br><sub>David André Guevara Moscoso, Sheila Karol Suárez Suárez · Interfases</sub> |  |  |
+| 2026-12-21 | [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333)<br><sub>Christoph Metzl, Kianusch Vahid Yousefnia, Tobias Bölle</sub> |  |  |
+| 2026-12-20 | [Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate](https://arxiv.org/abs/2612.33732)<br><sub>Jordan A. Caraballo-Vega, Mark L. Carroll, Jennifer A. Sleeman et al.</sub> | NVIDIA, NASA |  |
 | 2026-12-07 | [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637)<br><sub>Travis A. O'Brien, Ben Kravitz, Paul W. Staten et al.</sub> | Lawrence Berkeley National Laboratory / NERSC |  |
 | 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187)<br><sub>Xiang Zheng, Ning Xu</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-12-04 | [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644)<br><sub>Xiaoning Yu, Lei Liu, Wuyang Zhang et al.</sub> |  | [code](https://github.com/USTC-AI4EEE/StormDesk) |

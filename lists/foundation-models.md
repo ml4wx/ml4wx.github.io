@@ -5,10 +5,11 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/foundation-models/)
 
-53 papers (5 ⭐). Newest first.
+54 papers (5 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-22 | [GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models](https://arxiv.org/abs/2612.36999)<br><sub>Qisheng Xu, Liyuan Wang, Kanglei Zhou et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-11-27 | [Foundation models in weather forecasting and the emerging role of LLM-based decision support: a critical review](https://doi.org/10.1038/s41612-026-01595-2)<br><sub>Abdellah Ben Yahia, Iman Kadir, El Fadil El Harrak et al. · npj Climate and Atmospheric Science</sub> |  |  |
 | 2026-11-20 | [Adapting AI Weather Foundation Models to a Changing Climate](https://arxiv.org/abs/2611.27605)<br><sub>Xinlei Xiong, Wenbo Hu, Shuxun Zhou et al.</sub> | Huawei (Huawei Cloud) |  |
 | 2026-10-15 | [Atmospheric Chemistry-Climate Modeling with an AI Foundation Model](https://arxiv.org/abs/2610.22555)<br><sub>James Weber, Makoto Kelp</sub> | University of Reading |  |
@@ -65,6 +66,7 @@ Large pretrained models for the atmosphere or Earth system that are fine-tuned f
 
 ## Also relevant
 
+- [Representational Similarity Across AI Weather Models](https://arxiv.org/abs/2612.30599) (2026)
 - [Super-resolution global weather forecasting with a masked autoencoder backbone](https://doi.org/10.5194/egusphere-2026-6617) (2026)
 - [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825) (2026)
 - [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) (2026)

@@ -1,0 +1,59 @@
+id: doi-10.1016-j.ejrh.2026.104355
+title: A dual-strategy enhanced local perception method for precipitation forecast bias correction under
+  spatial non-stationarity
+authors:
+- Xiaole Xu
+- Hui Qin
+- Wei Fang
+- Li Tan
+- Chenghong Li
+- Tianlong Jia
+date: '2026-12-24'
+year: 2026
+venue: 'Journal of Hydrology: Regional Studies'
+venue_type: journal
+ids:
+  doi: 10.1016/j.ejrh.2026.104355
+  openalex: W7254362912
+links:
+  paper: https://doi.org/10.1016/j.ejrh.2026.104355
+orgs:
+- kit
+topic: post-processing
+type: model
+method:
+- transformer
+- rnn
+timescale:
+- short
+spatial:
+- regional
+data:
+- nwp-analysis
+- stations
+status: research
+summary: Informer-based bias correction of 24-h NWP precipitation in the Yalong basin; the DELPInformer
+  variant raises heavy-rain threat score by 52% over its predecessor.
+abstract: Study region The Yalong River basin is a high-elevation mountainous region in southwest China,
+  where complex terrain, pronounced elevation gradients, and marked wet-dry seasonality cause strong spatiotemporal
+  precipitation variability, complicating numerical weather prediction (NWP) precipitation correction.
+  Study focus To address this challenge, we develop an Enhanced Local Perception Informer (ELPInformer)
+  that incorporates a median filter and a residual bidirectional long short-term memory (ResBiLSTM) module
+  into Informer to enhance temporal feature learning. Building on this backbone, we propose a Dual-Strategy
+  Enhanced Local Perception Informer (DELPInformer) for offline bias correction of 24-hour NWP precipitation
+  forecasts, integrating spatial zoning with zone-specific dry/wet classification and wet-day precipitation
+  correction. DELPInformer is compared with seven deep-learning models and evaluated against gridded reference
+  precipitation and gauge observations. New hydrological insights for the region Spatial zoning mainly
+  improves detection of precipitation ≥ 10 mm/d, while dry/wet classification improves dry-day identification.
+  Gridded-reference evaluation shows DELPInformer reduces mean absolute error (MAE) and root mean square
+  error (RMSE) by 1.22% and 1.01% relative to ELPInformer. For heavy precipitation (≥ 20 mm/d), threat
+  score (TS) and probability of detection (POD) increase by 52.15% and 49.77%, while false alarm ratio
+  (FAR) decreases by 0.13. Additional gauge-based evaluation also confirms the improved correction performance.
+  Improvements are greater in the wetter southeastern basin, although heavy-precipitation skill remains
+  limited. These findings suggest its potential to provide improved precipitation inputs for hydrological
+  forecasting.
+significance: 2
+score: 18
+highlight: false
+added: '2026-12-28'
+source: weekly

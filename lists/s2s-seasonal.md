@@ -546,6 +546,10 @@ Forecasts from 2 weeks to about a year: sub-seasonal, seasonal and ENSO/MJO pred
 
 ## Also relevant
 
+- [Monthly tropical cyclone coastal entries along China's coast: seasonal baselines and multiscale forecast evaluation](https://doi.org/10.5281/zenodo.25643912) (2026)
+- [Subseasonal forecasting of fire weather using recurrent neural networks](https://doi.org/10.1016/j.agrformet.2026.111678) (2026)
+- [Combined climate-mode states and regional precipitation variability in North America: statistical inference and interpretable machine learning](https://doi.org/10.1016/j.jhydrol.2026.137051) (2026)
+- [A hybrid convolutional regression framework for enhancing extended‐range monsoon forecasts using intraseasonal‐oscillation‐constrained ensemble learning](https://doi.org/10.1002/qj.70378) (2026)
 - [Investigating seasonal forecasts of leptospirosis dynamics in the Pacific region for operational early warning systems](https://doi.org/10.1038/s41598-026-83408-3) (2026)
 - [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319) (2026)
 - [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637) (2026)

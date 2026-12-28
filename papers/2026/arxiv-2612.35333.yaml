@@ -1,0 +1,53 @@
+id: arxiv-2612.35333
+title: Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting
+  Experiment
+authors:
+- Christoph Metzl
+- Kianusch Vahid Yousefnia
+- Tobias Bölle
+date: '2026-12-21'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.35333'
+  openalex: W7253999458
+links:
+  paper: https://arxiv.org/abs/2612.35333
+  pdf: https://arxiv.org/pdf/2612.35333
+topic: llms-agents
+topics:
+- nowcasting
+type: evaluation
+method:
+- llm
+- cnn
+timescale:
+- nowcast
+spatial:
+- regional
+data:
+- other
+status: research
+summary: Tests whether LLM agents can improve a lightning nowcasting CNN by editing weights; the selected
+  edit fails to beat a simple two-parameter recalibration on an independent season.
+abstract: Large language model agents can read and edit the weights of a trained neural network directly,
+  without any training. This concept, called weight-space programming, has drawn rapid attention and broad
+  claims across multiple scientific fields. We therefore propose to investigate whether such edits can
+  improve thunderstorm nowcasting. This study gives agents from three vendors a published convolutional
+  network that nowcasts lightning 3~h ahead, under a protocol fixed in advance that excludes numerical
+  optimization. One edit is selected and evaluated on an independent season. All three agents build their
+  solution on the common practice that lightning events are overrepresented during the training of the
+  nowcasting model. Two of them infer that the network forecasts too much lightning specifically most
+  strongly away from existing storms, and wire a correction into the network. The selected edit clearly
+  improves on the unchanged network. On the independent season, however, it does not perform better than
+  a simple two-parameter recalibration, although it beats that recalibration on held-out days of the development
+  season. We draw three lessons. First, the agents recognize a known bias and combine established corrections
+  against it, which is not a new source of skill but the specific approach is new to nowcasting. Second,
+  gains over an unchanged network can overstate the added value of weight editing, so edits should be
+  compared against routine post-processing. Third, an improvement on held-out days may not persist across
+  seasons, so edits should be evaluated on several independent seasons.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-28'
+source: weekly

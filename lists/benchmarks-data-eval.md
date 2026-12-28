@@ -216,6 +216,8 @@ Benchmarks, ML-ready datasets, verification methods and model intercomparisons.
 
 ## Also relevant
 
+- [Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather](https://arxiv.org/abs/2612.38912) (2026)
+- [Benchmarking deep learning, transformer and foundation models for hour-ahead to day-ahead solar irradiance forecasting at three Indian sites](https://doi.org/10.1016/j.nxelec.2026.100013) (2026)
 - [NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting](https://arxiv.org/abs/2612.10303) (2026)
 - [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729) (2026)
 - [Validation of the atmospheric emulator AI2 Climate Emulator v2 (ACE2) for climate studies](https://doi.org/10.5194/egusphere-2026-5686) (2026)

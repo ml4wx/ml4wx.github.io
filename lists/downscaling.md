@@ -5,11 +5,16 @@ Statistical and generative downscaling of weather or climate fields to higher re
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/downscaling/)
 
-860 papers (8 ⭐). Newest first.
+865 papers (8 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-23 | [Assessment of solar radiation renewable energy potential for Vietnam's Central Highlands based on Machine Learning Downscaling Framework using CMIP6 GCMs](https://doi.org/10.54302/mausam.v78i1.7264)<br><sub>Truong An Dang, Duc Dung Tran, Do Quang Linh · MAUSAM</sub> |  |  |
+| 2026-12-22 | [DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution](https://arxiv.org/abs/2612.36570)<br><sub>Siyuan Zhang, Kenghong Lin, Baoquan Zhang et al.</sub> |  |  |
+| 2026-12-21 | [Anchor Collapse: Overfit Regressors Make Generative Downscaling Overconfident](https://arxiv.org/abs/2612.36719)<br><sub>Xi Wu, Xuekang Zhu, Hao Guo et al.</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
+| 2026-12-20 | [A canopy-parameterized physics-informed neural network for high-resolution urban air-temperature reconstruction to support climate-resilient planning](https://doi.org/10.1016/j.scs.2026.108225)<br><sub>Xiaoping Fu, Yueming Hu, Qingyan Meng et al. · Sustainable Cities and Society</sub> |  |  |
 | 2026-12-18 | [Artificial Neural Network-Based Statistical Downscaling of Mean Monthly Temperature and its Projection for Maiduguri, North-Eastern Nigeria](https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/241)<br><sub>Jazuli Abdullahi, Abdulazeez ROTIMI · UNIABUJA Journal of Engineering and Technology</sub> |  |  |
+| 2026-12-18 | [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163)<br><sub>Shivanshi Asthana, Erwan Koch, Sven Kotlarski et al.</sub> | MeteoSwiss, ETH Zurich |  |
 | 2026-12-15 | [Super-resolution global weather forecasting with a masked autoencoder backbone](https://doi.org/10.5194/egusphere-2026-6617)<br><sub>Li Wu, Zhibo Kong, Jiulong Jiao et al.</sub> | Tsinghua University (NowcastNet) |  |
 | 2026-12-15 | [Unveiling Paris’s Future Climate: Urban Heat Island and Temperature Extremes with Deep Learning Downscaling](https://doi.org/10.1175/aies-d-25-0116.1)<br><sub>Frederico Johannsen, Pedro M. M. Soares, Gaby S. Langendijk · Artificial Intelligence for the Earth Systems</sub> |  |  |
 | 2026-12-14 | [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252)<br><sub>Ophélia Miralles, John Bjørnar Bremnes, Aram Farhad Shafiq Salihi</sub> | ECMWF, Météo-France (incl. CNRM), MET Norway (Norwegian Meteorological Institute) |  |
@@ -932,7 +937,7 @@ Statistical and generative downscaling of weather or climate fields to higher re
 - [Field-Space Autoencoder for Scalable Climate Emulators](https://doi.org/10.1038/s44387-026-00116-z) (2026)
 - [Attention-Enhanced CNN-LSTM with Spatial Downscaling for Day-Ahead Photovoltaic Power Forecasting](https://doi.org/10.3390/s26020593) (2026)
 - [Increasing resolution and accuracy in sub-seasonal forecasting through 3D U-Net: the western US](https://doi.org/10.5194/gmd-19-27-2026) (2026)
-- [Solar-Net: Deep Learning Based Downscaling for Medium Range Hyperlocal Solar Power Forecasts](https://doi.org/10.2139/ssrn.7548601) (2026)
+- [Solar-Net: Deep Learning Based Downscaling for Medium Range Hyperlocal Solar Power Forecasts](https://doi.org/10.1016/j.egyai.2026.101007) (2026)
 - [Fire-Weather Extremes over the Iberian Peninsula: Intensification and Seasonal Reorganization in Deep-Learning Downscaled Projections](https://doi.org/10.1016/j.wace.2026.100970) (2026)
 - [Downscaling Heat-Related Mortality Risk Using a Hybrid Statistical and Machine Learning Framework](https://doi.org/10.2139/ssrn.6296607) (2026)
 - [Enhancing Spaceborne Precipitation Radar Detail: Diffusion-Based Super-Resolution With Weak-Echo Recovery](https://doi.org/10.1109/tgrs.2026.3702779) (2026)

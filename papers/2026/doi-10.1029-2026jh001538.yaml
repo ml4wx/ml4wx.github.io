@@ -1,0 +1,55 @@
+id: doi-10.1029-2026jh001538
+title: Evaluating Machine Learning Weather Prediction Models for Extreme Precipitation Across the Global
+  Mid‐to‐Low Latitudes
+authors:
+- Pankaj Lal Sahu
+- S. Sandeep
+- Hariprasad Kodamana
+date: '2026-12-21'
+year: 2026
+venue: 'Journal of Geophysical Research: Machine Learning and Computation'
+venue_type: journal
+ids:
+  doi: 10.1029/2026jh001538
+  openalex: W7253815773
+links:
+  paper: https://doi.org/10.1029/2026jh001538
+  pdf: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JH001538
+topic: extremes-hazards
+topics:
+- global-medium-range
+type: evaluation
+method:
+- transformer
+- gnn
+timescale:
+- short
+- medium
+spatial:
+- global
+data:
+- nwp-analysis
+- satellite
+status: research
+summary: Evaluates AIFS, GraphCast and FourCastNet on 58 extreme precipitation events; AIFS beats IFS
+  to day 4 by placing rainfall better, though it damps peak amounts.
+abstract: Extreme precipitation remains difficult to forecast at short‐to‐medium range for both physics‐based
+  (NWP) and machine‐learning (MLWP) systems. We evaluate four MLWP models (AIFS, GraphCast, FourCastNet,
+  FourCastNetv2) against IFS and GFS across 58 extreme events in the mid‐to‐low latitudes, 32 non‐tropical‐cyclone
+  (non‐TC) and 26 TC, at percentile thresholds (P75–P99) of IMERG precipitation over lead days 1–7, using
+  the Equitable Threat Score (ETS) and Fractions Skill Score. All six decline with rising threshold and
+  lead time, and all gain from TC forcing only at short range. AIFS leads in both regimes through day
+  4. Its non‐TC P95 ETS is 0.31 at day 1 against 0.24 for IFS, and 0.24 at day 3 where GFS falls to 0.09,
+  extending guidance by 1 to 2 days. The advantage is in placement, not intensity. At day 3 AIFS damps
+  peak rainfall more than IFS (domain‐maximum ratio 0.51 against 0.85) but locates it better (TC track
+  error 75 km against 110 km), and stays spatially skillful to ≈305 km at P95, against 139 km for IFS
+  and the grid scale for GFS and GraphCast. The FourCastNet configurations are the driest in the non‐TC
+  regime at every lead and threshold, forecasting heavy rain at day 3 over 42% (FCN) and 18% (FCNv2) of
+  the observed P90 area, and misplacing cyclones twice as far (151 km against 84 km). In an orographic
+  case AIFS gave the best day‐1 forecast of any model but lost the rainfall band by day 2, and no system
+  retained skill by day 3.
+significance: 4
+score: 16
+highlight: false
+added: '2026-12-28'
+source: weekly
