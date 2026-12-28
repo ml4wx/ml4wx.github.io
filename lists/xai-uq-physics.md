@@ -5,10 +5,11 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/xai-uq-physics/)
 
-204 papers (5 ⭐). Newest first.
+205 papers (5 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-18 | [Representational Similarity Across AI Weather Models](https://arxiv.org/abs/2612.30599)<br><sub>Kirsten I. Tempest, Matthias Beylich, Luis Peralt et al.</sub> |  |  |
 | 2026-12-10 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160)<br><sub>Philine L. Bommer, Marlene Kretschmer, Anna Hedström et al.</sub> | ETH Zurich |  |
 | 2026-12-05 | ⭐ [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test](https://arxiv.org/abs/2612.08463)<br><sub>William Yik, Dale Durran, Akshay Subramaniam et al.</sub> | NVIDIA, University of Washington |  |
 | 2026-12-02 | [Explainable Machine Learning for Climate Risk Forecasting: Interpretable Analysis of Extreme Climate Events Using SHAP and LIME](https://doi.org/10.63503/j.ijssic.2026.277)<br><sub>Nidhi Malik, Purab Gupta, Rujul Bakshi · International Journal on Smart & Sustainable Intelligent Computing</sub> |  |  |
@@ -216,6 +217,7 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 
 ## Also relevant
 
+- [Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance](https://arxiv.org/abs/2612.36256) (2026)
 - [Spatiotemporal characterization of meteorological extremeness across Ghana's agro-ecological zones using explainable machine learning](https://doi.org/10.1016/j.cliser.2026.100775) (2026)
 - [Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model](https://arxiv.org/abs/2612.19357) (2026)
 - [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) (2026)
@@ -290,7 +292,7 @@ Explainable AI for weather/climate, uncertainty quantification, and tests of phy
 - [Explainable machine learning for climate change attribution and hotspot identification: spatial cross-validation analysis in South Asian Region](https://doi.org/10.1038/s41598-026-57382-9) (2026)
 - [Pattern Recognition of West African Monsoon Extreme Rainfall Events Using Convolutional Neural Networks](https://doi.org/10.1029/2026gl124425) (2026)
 - [A trustworthy deep learning framework for urban climate downscaling via physics-informed diffusion and topology-aware graph neural operators](https://doi.org/10.1016/j.eswa.2026.133361) (2026)
-- [Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealised Isca Simulations](https://arxiv.org/abs/2606.18857) (2026)
+- [Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealised Isca Simulations](https://doi.org/10.1029/2026gl125017) (2026)
 - [Disentangling the effects of sea surface temperature and CO$_2$ in global machine learned weather-climate emulators](https://doi.org/10.1029/2026jh001571) (2026)
 - [Machine-learning-based approach for solar radiation model uncertainty identification, attribution and bias correction](https://doi.org/10.5194/amt-19-7627-2026) (2026)
 - [iTCTSL: Interpretable Tropical Cyclone Track and Intensity Forecasting via Task Sensitive Learning](https://doi.org/10.1109/cvprf71909.2026.00157) (2026)

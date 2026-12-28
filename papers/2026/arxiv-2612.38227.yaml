@@ -1,0 +1,60 @@
+id: arxiv-2612.38227
+title: Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation
+authors:
+- Melissa Adrian
+- Dibyajyoti Chakraborty
+- Laura Dailey
+- Himanshu Singh
+- Steven J. Greybush
+- Ricardo Todling
+- Romit Maulik
+date: '2026-12-23'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.38227'
+  openalex: W7254219258
+links:
+  paper: https://arxiv.org/abs/2612.38227
+  pdf: https://arxiv.org/pdf/2612.38227
+orgs:
+- nasa
+- argonne
+topic: data-assimilation
+topics:
+- probabilistic-ensembles
+type: model
+method:
+- diffusion
+timescale:
+- short
+spatial:
+- global
+data:
+- era5
+status: research
+summary: A diffusion model generates 6-hourly forecast ensembles whose flow-dependent covariances work
+  in hybrid ensemble-variational assimilation with synthetic observations.
+abstract: Generative modeling approaches have shown success in emulating physical systems at high resolutions.
+  The atmospheric sciences have particularly seen the successes of generative modeling for short-term
+  weather predictions. With these computationally efficient generative models, large ensembles can be
+  quickly generated, which has vast implications for accelerating ensemble-based data assimilation. In
+  this work, we draw upon the successes of generative modeling approaches for weather prediction to build
+  a diffusion-based generative model that constructs ensembles of 6-hourly forecasts for use in data assimilation.
+  The present work is particularly focused on using the generated ensemble to estimate flow-dependent
+  background error covariance required in hybrid ensemble-variational assimilation procedures. This work
+  demonstrates that 1) our diffusion model can effectively emulate the atmospheric dynamics underlying
+  NASA's GEOS-IT dataset at operational resolution (72 pressure levels on 0.5 $\times$ 0.625 degree resolution
+  for one surface and five vertically-varying fields), 2) the generated ensemble is able to construct
+  reasonable analysis increments, compared against those from NASA's GEOS-FP ensemble backgrounds, and
+  3) flow-dependent background covariance constructed from our diffusion-based ensembles can effectively
+  be used in a large-scale data assimilation setting when assimilating realistic, synthetically-generated
+  observations. This work provides preliminary evidence towards successful integration of AI-based flow-dependent
+  covariances in operational data assimilation systems.
+significance: 6
+score: 59
+highlight: true
+highlight_reason: Diffusion-generated ensembles supply flow-dependent background covariances for hybrid
+  DA at GEOS operational resolution; preliminary but relevant to ML-based DA.
+added: '2026-12-28'
+source: weekly

@@ -1,0 +1,50 @@
+id: arxiv-2612.36067
+title: 'Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework'
+authors:
+- Miguel Esparza
+- Ali Mostafavi
+date: '2026-12-22'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.36067'
+links:
+  paper: https://arxiv.org/abs/2612.36067
+  pdf: https://arxiv.org/pdf/2612.36067
+topic: extremes-hazards
+type: model
+method:
+- classical-ml
+timescale:
+- short
+spatial:
+- regional
+data:
+- nwp-analysis
+- satellite
+status: research
+summary: XGBoost on day-ahead HRRR forecasts ranks Texas wildfire ignition risk in 6-hour windows, catching
+  more fires than a daily model at every budget.
+abstract: Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for
+  them are issued as a single daily map. This creates a temporal mismatch as response resources are staged
+  hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts
+  are typically read in isolation from the intensity a fire would reach once it starts. This research
+  addresses these gaps by establishing a forecast-driven sub-daily framework that resolves ignition risk
+  into four 6-hour windows and pairs it with a static ignition intensity surface. The framework integrates
+  two predictive components. The detection component is an XGBoost model that uses day-ahead High-Resolution
+  Rapid Refresh (HRRR) weather forecasts with terrain, fuel, human access and calendar features to rank
+  cells by the likelihood of a first satellite fire detection in each window. The intensity component
+  estimates the fire radiative power a cell would produce if ignited. A bivariate local spatial association
+  analysis then links the two surfaces. The framework was applied to Texas using GOES first detections
+  from 2022 to 2026. The results demonstrate that the sub-daily model catches more fires than a daily
+  model at every flagged budget on the full Texas population, and that its risk surface moves within the
+  day, with over half of the hexagons changing cluster class in at least one window. Mechanism analysis
+  shows that landscape and human access carry the model's skill, while an hour-of-day prior carries its
+  movement, and that the fires it misses most fall overnight and on forecast-lightning days. By separating
+  where fires start from how hard they would burn and when, the framework supports decision-makers in
+  pre-positioning crews, timing patrols and identifying where the forecast should be trusted or supplemented.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-28'
+source: weekly

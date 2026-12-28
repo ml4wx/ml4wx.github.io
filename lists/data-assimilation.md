@@ -5,10 +5,12 @@ ML for data assimilation and state estimation, learned observation operators, an
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/data-assimilation/)
 
-268 papers (25 ⭐). Newest first.
+270 papers (26 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-23 | ⭐ [Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation](https://arxiv.org/abs/2612.38227)<br><sub>Melissa Adrian, Dibyajyoti Chakraborty, Laura Dailey et al.</sub> | NASA, Argonne National Laboratory |  |
+| 2026-12-22 | [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](https://arxiv.org/abs/2612.37501)<br><sub>Weibin Chen, Taos Transue, Bohan Chen et al.</sub> | California Institute of Technology (Caltech), Argonne National Laboratory | [code](https://github.com/totony4real/RDA) |
 | 2026-12-11 | ⭐ [Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation](https://arxiv.org/abs/2612.18269)<br><sub>Sencan Sun, Hongkai Guo, Wenhao Dong et al.</sub> | ECMWF, Tsinghua University (NowcastNet) |  |
 | 2026-12-09 | ⭐ [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734)<br><sub>Aayush Gupta, Alberto Carpentieri, Nicholas Geneva et al.</sub> | NVIDIA, ECMWF, NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
 | 2026-12-05 | [Recovering Unobserved Ocean States from Atmospheric Observations with Latent Strongly Coupled Data Assimilation](https://doi.org/10.3390/atmos17121206)<br><sub>Yi Li, Hao Liu, Shouwen Zhang et al. · Atmosphere</sub> |  |  |

@@ -5,10 +5,14 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/applications-impacts/)
 
-873 papers (1 ⭐). Newest first.
+877 papers (1 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-26 | [AI-Driven Hybrid Models for Solar Energy Forecasting: A Comparative Analysis](https://doi.org/10.25258/ijddt.16.79s.162)<br><sub>Kanchan Choudhary, Priyanka Vashisht, Anvesha Katti et al. · International Journal of Drug Delivery Technology</sub> |  |  |
+| 2026-12-23 | [Artificial Intelligence and Machine Learning for Climate Change: Physical Principles, Predictive Modelling and Applications in The himalayan Region](https://doi.org/10.51244/ijrsi.2026.1312000156)<br><sub>K. A. Singh · International journal of research and scientific innovation</sub> |  |  |
+| 2026-12-23 | [Spatial heterogeneity mechanisms and nonlinear response thresholds for the building collapse risk due to extreme rainfall: A hybrid framework combining deep learning and GeoDetector](https://doi.org/10.1016/j.ress.2026.114167)<br><sub>Yinan Wang, Zhenxiang Xing, Juan Nie et al. · Reliability Engineering & System Safety</sub> |  |  |
+| 2026-12-22 | [Benchmarking deep learning, transformer and foundation models for hour-ahead to day-ahead solar irradiance forecasting at three Indian sites](https://doi.org/10.1016/j.nxelec.2026.100013)<br><sub>Varaprasad Janamala · Next ElectroEngineering</sub> |  |  |
 | 2026-12-18 | [Investigating seasonal forecasts of leptospirosis dynamics in the Pacific region for operational early warning systems](https://doi.org/10.1038/s41598-026-83408-3)<br><sub>Léa Douchet, Cyrille Goarant, Morgan Mangeas et al. · Scientific Reports</sub> |  |  |
 | 2026-12-16 | [Evolving Threats: Understanding the Coupled Impact of Sea Level and Land Cover Changes on Hurricane-Induced Debris Risk](https://doi.org/10.1061/nhrefo.nheng-2917)<br><sub>Kooshan Amini, Mitchell M. Meads, Jamie Ellen Padgett et al. · Natural Hazards Review</sub> |  |  |
 | 2026-12-16 | [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174)<br><sub>Moein Darman, Sena Mursel, Rohit Vuppala et al.</sub> |  |  |
@@ -173,7 +177,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-04-24 | [From physical surfaces to human-centric heat stress: LST and UTCI heat mapping reveals nonlinear effects of urban morphology](https://doi.org/10.1016/j.scs.2026.107659)<br><sub>Yuan Wang, Shengao Yi, Xiaojiang Li et al. · Sustainable Cities and Society</sub> | University of Cambridge (Aardvark) |  |
 | 2026-04-22 | [ROLE OF ARTIFICIAL INTELLIGENCE IN CLIMATE CHANGE PREDICTION AND RISK MANAGEMENT](https://doi.org/10.63878/qrjs981)<br><sub>Liaquat Ali Magsi, Sajad Ahmed Magsi, Sonia bai · Qualitative Research Journal for Social Studies</sub> |  |  |
 | 2026-04-20 | [ENSO-driven climate variability and crop yield responses in contrasting Brazilian regions: insights from functional data analysis and machine learning](https://doi.org/10.1007/s00704-026-06794-8)<br><sub>Ludmilla Ferreira Justino, David Henriques da Matta, Marcos Vinício Cesario dos Santos et al. · Theoretical and Applied Climatology</sub> |  |  |
-| 2026-04-15 | [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/egusphere-2026-1996)<br><sub>Federico Moss, Yelena Mejova, Andreas Kaltenbrunner et al.</sub> |  |  |
+| 2026-04-15 | [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/nhess-26-6629-2026)<br><sub>Federico Moss, Yelena Mejova, Andreas Kaltenbrunner et al. · Natural hazards and earth system sciences</sub> |  |  |
 | 2026-04-14 | [Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns](https://arxiv.org/abs/2604.13028)<br><sub>Baris Sarper Tezcan, Hrishikesh Viswanath, Rubab Saher et al.</sub> |  |  |
 | 2026-04-11 | [Machine- and deep-learning models for wind turbine icing prediction across multiple horizons: the influence of ice sensors and weather forecasts](https://doi.org/10.1016/j.coldregions.2026.104940)<br><sub>Abhishek; id_orcid 0009-0003-6066-7958 Kallarappayi, J.D. Nixon, André Bégin‐Drolet et al. · Cold Regions Science and Technology</sub> |  |  |
 | 2026-04-10 | [Optimizing maize irrigation using weather forecast error correction and model predictive control: A case study in Shihezi, Xinjiang, China](https://doi.org/10.1016/j.atech.2026.102097)<br><sub>Jina Zhang, Qi feng Li, Jianrui Liu et al. · Smart Agricultural Technology</sub> |  |  |
@@ -190,7 +194,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-03-27 | [Characterization and forecasting of national-scale solar power ramp events](https://doi.org/10.1016/j.egyai.2026.100918)<br><sub>Luca Lanzilao, Angela Meyer · Energy and AI</sub> |  |  |
 | 2026-03-26 | [Weather Prediction for Farmers](https://doi.org/10.55041/ijsmt.v2i3.197)<br><sub>Elangovan N, VANITHA P · International Journal of Science Strategic Management and Technology</sub> |  |  |
 | 2026-03-26 | [Anchored-Branched Steady-state WInd Flow Transformer (AB-SWIFT): a metamodel for 3D atmospheric flow in urban environments](https://arxiv.org/abs/2603.25635)<br><sub>Armand de Villeroché, Rem-Sophia Mouradi, Vincent Le Guen et al.</sub> |  | [code](https://github.com/cerea-daml/abswift) |
-| 2026-03-25 | [Climate-change-driven shifts in the population dynamics of the invasive tiger mosquito (Aedes albopictus) in the Alps](https://doi.org/10.32942/x2t952)<br><sub>M. Blaha, Michael Matiu, Bruno Majone et al.</sub> |  |  |
+| 2026-03-25 | [Climate-change-driven shifts in the population dynamics of the invasive tiger mosquito (Aedes albopictus) in the Alps](https://doi.org/10.1111/gcb.71233)<br><sub>M. Blaha, Michael Matiu, Bruno Majone et al. · Global Change Biology</sub> |  |  |
 | 2026-03-25 | [Machine learning for temperature forecasting in weather derivatives](https://doi.org/10.1007/s10462-026-11539-0)<br><sub>Nee Barnor, Michael Kampouridis, P. Kanellopoulos · Artificial Intelligence Review</sub> |  |  |
 | 2026-03-24 | [Climate Events Impact Prediction and Economics Resilience Analysis](https://doi.org/10.22214/ijraset.2026.78392)<br><sub>Ms. Kokila · International Journal for Research in Applied Science and Engineering Technology</sub> |  |  |
 | 2026-03-23 | [Digital Twin–Driven Climate Resilience Modeling Using Multiscale Earth System Data Integration](https://link.vallway.org/index.php/index/article/view/214)<br><sub>Neeraj Khanna, Abigail Foster, Shuban Sinha · VW Applied Sciences</sub> |  |  |
@@ -259,7 +263,7 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 | 2026-01-01 | [Identifying Vulnerable Population under Heat Stress: A Data-Driven Urban Risk Assessment Using Remote Sensing, Citizen Science and Census Data](https://doi.org/10.48494/realcorp2026.0144)<br><sub>Marlene Kühnl, Tobias Leichtle, Saskia Rupp et al. · REAL CORP Repository (University of Southampton)</sub> |  |  |
 | 2026-01-01 | [Ward-Level Urban Climate Risk Intelligence Using Google Earth Engine and Hybrid Deep Learning Forecasting](https://doi.org/10.46610/joipai.2026.v12i03.001)<br><sub>Rohith Arsha, Dhruva K, Shanta Rangaswamy et al. · Journal of Image Processing and Artificial Intelligence</sub> |  |  |
 | 2026-01-01 | [Short-term wind power probabilistic forecasting via data-driven ensemble weather modeling](https://doi.org/10.23919/pcmp.2025.000191)<br><sub>Xiaochong Dong, Yilin Liu, Xuemin Zhang et al. · Protection and Control of Modern Power Systems</sub> | Tsinghua University (NowcastNet) |  |
-| 2026-01-01 | [Solar-Net: Deep Learning Based Downscaling for Medium Range Hyperlocal Solar Power Forecasts](https://doi.org/10.2139/ssrn.7548601)<br><sub>Junaid Dar, Raghu G. Murtugudde, Vivek Pandey et al. · SSRN Electronic Journal</sub> |  |  |
+| 2026-01-01 | [Solar-Net: Deep Learning Based Downscaling for Medium Range Hyperlocal Solar Power Forecasts](https://doi.org/10.1016/j.egyai.2026.101007)<br><sub>Junaid Dar, Raghu G. Murtugudde, Vivek Pandey et al. · Energy and AI</sub> |  |  |
 | 2026-01-01 | [A Climate-Compatible Machine Learning Framework for Rainfall Erosivity Projection Under Climate Change](https://doi.org/10.2139/ssrn.7459648)<br><sub>Kenan İnce, Günay Erpul · SSRN Electronic Journal</sub> |  |  |
 | 2026-01-01 | [Modeling the multi-scale temporal variability of fog harvesting potential in the coastal Atacama region](https://doi.org/10.2139/ssrn.7306987)<br><sub>Felipe Lobos Roco, Klaus Keim-Vera, Javiera Boada-Campos · SSRN Electronic Journal</sub> | Karlsruhe Institute of Technology (KIT) |  |
 | 2026-01-01 | [Regional Wind Power Forecasting with Transformer and Fixed-Share Hedge](https://doi.org/10.2139/ssrn.7292118)<br><sub>Stoyan Popov, Silvia Baeva, Nikolay Lyuboslavov Hinov · SSRN Electronic Journal</sub> |  |  |
@@ -885,6 +889,8 @@ ML weather or climate models applied to a sector: renewable energy, agriculture,
 
 ## Also relevant
 
+- [Assessment of solar radiation renewable energy potential for Vietnam's Central Highlands based on Machine Learning Downscaling Framework using CMIP6 GCMs](https://doi.org/10.54302/mausam.v78i1.7264) (2026)
+- [Grey Swan Tropical Cyclone Risk in an AI Climate Emulator](https://arxiv.org/abs/2612.31813) (2026)
 - [From cloud to edge: decentralized AI architectures and the governance of real-time climate hazard monitoring](https://doi.org/10.1016/j.cosust.2026.101762) (2026)
 - [Self-Supervised Long-Short-Term-Memory-Based Nowcasting of Surface Weather for Aviation Services](https://doi.org/10.2514/1.i011612) (2026)
 - [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](https://arxiv.org/abs/2612.25373) (2026)

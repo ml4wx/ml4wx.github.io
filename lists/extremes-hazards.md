@@ -5,12 +5,19 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/extremes-hazards/)
 
-1410 papers (11 ⭐). Newest first.
+1417 papers (12 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-26 | [Monthly tropical cyclone coastal entries along China's coast: seasonal baselines and multiscale forecast evaluation](https://doi.org/10.5281/zenodo.25643912)<br><sub>George Darko, Shuoben Bi, Aminu Dalhatu Datti et al. · Zenodo (CERN European Organization for Nuclear Research)</sub> | Nanjing University of Information Science & Technology (NUIST) |  |
+| 2026-12-24 | ⭐ [How well do machine learning weather forecast models simulate key characteristics of strong extratropical cyclones?](https://doi.org/10.5194/egusphere-2026-8059)<br><sub>Karina Williams, Duncan Ackerley, Anna-Louise Ellis et al.</sub> | Met Office |  |
+| 2026-12-23 | [Subseasonal forecasting of fire weather using recurrent neural networks](https://doi.org/10.1016/j.agrformet.2026.111678)<br><sub>J. Zerb, Karlee Zammit, Mike D. Flannigan et al. · Agricultural and Forest Meteorology</sub> |  |  |
+| 2026-12-22 | [Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework](https://arxiv.org/abs/2612.36067)<br><sub>Miguel Esparza, Ali Mostafavi</sub> |  |  |
+| 2026-12-21 | [Evaluating Machine Learning Weather Prediction Models for Extreme Precipitation Across the Global Mid‐to‐Low Latitudes](https://doi.org/10.1029/2026jh001538)<br><sub>Pankaj Lal Sahu, S. Sandeep, Hariprasad Kodamana · Journal of Geophysical Research: Machine Learning and Computation</sub> |  |  |
 | 2026-12-19 | [An autoencoder-based framework for detecting rare precipitation events over China](https://doi.org/10.1038/s41612-026-01618-y)<br><sub>Yang Zhang, Ya Wang, Weichen Tao et al. · npj Climate and Atmospheric Science</sub> | Institute of Atmospheric Physics, Chinese Academy of Sciences |  |
+| 2026-12-19 | [Grey Swan Tropical Cyclone Risk in an AI Climate Emulator](https://arxiv.org/abs/2612.31813)<br><sub>Jing-Yi Zhuo, Gabriel A. Vecchi, Wenchang Yang</sub> | Princeton University |  |
 | 2026-12-18 | [Impact of topography on CG lightning flash density and machine learning assisted classification over Uttarakhand region of the western Himalayan belt](https://doi.org/10.1038/s41598-026-76890-2)<br><sub>Geetanjali Pathak, Seema Pande, Raj Kumar et al. · Scientific Reports</sub> |  |  |
+| 2026-12-18 | [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316)<br><sub>Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede et al.</sub> |  |  |
 | 2026-12-16 | [Mapping Global Research on Tropical Cyclone Intensity Classification and Prediction: A Bibliometric and Thematic Evolution Analysis](https://doi.org/10.21203/rs.3.rs-12116294/v1)<br><sub>Barnali Goswami, Shubhangi Vitalkar · Research Square</sub> |  |  |
 | 2026-12-16 | [Forecasting rapid intensity changes and inner-core evolution in tropical cyclones](https://arxiv.org/abs/2612.26315)<br><sub>Xinhai Han, Zeyi Niu, Wei Huang et al.</sub> | China Meteorological Administration (CMA) |  |
 | 2026-12-15 | [Discriminating Between Tornadic and Nontornadic Supercell Synoptic Environments Using Self-Organizing Maps](https://doi.org/10.1175/waf-d-25-0158.1)<br><sub>Brandon Garcia, Kevin A. Bowley, Paul Markowski et al. · Weather and Forecasting</sub> |  |  |
@@ -1422,6 +1429,10 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 
 ## Also relevant
 
+- [CNN‐Transformer Retrieval of 3D Latent Heating in Tropical Cyclones From Ground‐Based Polarimetric Radar](https://doi.org/10.1029/2026jh001423) (2026)
+- [Spatial heterogeneity mechanisms and nonlinear response thresholds for the building collapse risk due to extreme rainfall: A hybrid framework combining deep learning and GeoDetector](https://doi.org/10.1016/j.ress.2026.114167) (2026)
+- [Physics-guided cascade correction for NWP wind speed: Diagnosing variance collapse and reconstructing distributions via physically-conditioned mapping](https://doi.org/10.1016/j.ecmx.2026.102551) (2026)
+- [Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations](https://arxiv.org/abs/2612.31047) (2026)
 - [Large-scale circulation and thermodynamic drivers of western European heatwaves in HighResMIP climate models](https://doi.org/10.21203/rs.3.rs-12108760/v1) (2026)
 - [Evolving Threats: Understanding the Coupled Impact of Sea Level and Land Cover Changes on Hurricane-Induced Debris Risk](https://doi.org/10.1061/nhrefo.nheng-2917) (2026)
 - [Unveiling Paris’s Future Climate: Urban Heat Island and Temperature Extremes with Deep Learning Downscaling](https://doi.org/10.1175/aies-d-25-0116.1) (2026)
@@ -1637,7 +1648,7 @@ Prediction and detection of extremes: tropical cyclones, heatwaves, heavy rain, 
 - [Comparative Analysis of GRU and MLP Models for Extreme Rainfall Nowcasting Using AWS](https://doi.org/10.66314/joresd.v3i2.421) (2026)
 - [Meteorology-Net: A Deep Learning Framework for Multi-class Weather Phenomenon Detection, Classification and Forecasting Using Remote Sensing Data](https://doi.org/10.1007/s40009-026-02124-8) (2026)
 - [Explainable AI for Regional Climate and Extreme Rainfall Analysis in Karnataka](https://doi.org/10.1109/aimla67915.2026.11522410) (2026)
-- [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/egusphere-2026-1996) (2026)
+- [Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches](https://doi.org/10.5194/nhess-26-6629-2026) (2026)
 - [Framework for global emulation of extreme precipitation along global warming trajectories](https://doi.org/10.1088/1748-9326/ae5fad) (2026)
 - [Physics-guided score-based diffusion for 3D reconstruction of tropical cyclones from sparse observations](https://doi.org/10.1038/s41612-026-01413-9) (2026)
 - [AI-Enhanced Detection and Comparative Analysis of Tropical Cyclones Across Global Ocean Basins](https://doi.org/10.1016/j.tcrr.2026.04.007) (2026)

@@ -5,10 +5,12 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/climate-analysis-attribution/)
 
-585 papers (4 ⭐). Newest first.
+587 papers (4 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-22 | [Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance](https://arxiv.org/abs/2612.36256)<br><sub>Senne Van Loon, Maria Rugenstein, Norman G. Loeb</sub> | NASA, Colorado State University (incl. CIRA) |  |
+| 2026-12-20 | [Combined climate-mode states and regional precipitation variability in North America: statistical inference and interpretable machine learning](https://doi.org/10.1016/j.jhydrol.2026.137051)<br><sub>Fabrício Polifke da Silva · Journal of Hydrology</sub> |  |  |
 | 2026-12-16 | [Large-scale circulation and thermodynamic drivers of western European heatwaves in HighResMIP climate models](https://doi.org/10.21203/rs.3.rs-12108760/v1)<br><sub>Lorenzo Sangelantoni · Research Square</sub> |  |  |
 | 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319)<br><sub>Kexuan Zhang, Feini Huang, Paolo Frazzetto et al.</sub> |  |  |
 | 2026-12-14 | [Spatially Weighted K-means++: an updated regionalization approach for climate data](https://doi.org/10.5194/egusphere-2026-6641)<br><sub>Antonello Squintu, Jorge Pérez‐Aracil, Ronan McAdam et al.</sub> |  |  |
@@ -597,6 +599,8 @@ ML for climate science questions: causal discovery, teleconnections, pattern det
 
 ## Also relevant
 
+- [Artificial Intelligence and Machine Learning for Climate Change: Physical Principles, Predictive Modelling and Applications in The himalayan Region](https://doi.org/10.51244/ijrsi.2026.1312000156) (2026)
+- [Can historical skill be trusted? Method uncertainty in machine- learning bias correction of CMIP6 projections over mountainous terrain](https://doi.org/10.21203/rs.3.rs-12213002/v1) (2026)
 - [An autoencoder-based framework for detecting rare precipitation events over China](https://doi.org/10.1038/s41612-026-01618-y) (2026)
 - [Impact of topography on CG lightning flash density and machine learning assisted classification over Uttarakhand region of the western Himalayan belt](https://doi.org/10.1038/s41598-026-76890-2) (2026)
 - [Sources of subseasonal predictability for South Asian summer monsoon precipitation revealed by interpretable machine learning](https://doi.org/10.1007/s00382-026-08512-6) (2026)

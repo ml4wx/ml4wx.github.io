@@ -1,0 +1,66 @@
+id: doi-10.1016-j.ecmx.2026.102551
+title: 'Physics-guided cascade correction for NWP wind speed: Diagnosing variance collapse and reconstructing
+  distributions via physically-conditioned mapping'
+authors:
+- Shi Dong
+- YunQiang Chen
+- Yaling Li
+- Jin Liang
+- 何永清
+- Xiao Ma
+date: '2026-12-22'
+year: 2026
+venue: 'Energy Conversion and Management: X'
+venue_type: journal
+ids:
+  doi: 10.1016/j.ecmx.2026.102551
+  openalex: W7253992904
+links:
+  paper: https://doi.org/10.1016/j.ecmx.2026.102551
+  pdf: https://www.sciencedirect.com/science/article/pii/S2590174526010342/pdf
+topic: post-processing
+topics:
+- extremes-hazards
+type: model
+method:
+- classical-ml
+- physics-constrained
+timescale:
+- short
+spatial:
+- local
+data:
+- stations
+- nwp-analysis
+status: research
+summary: Two-stage LightGBM and physically conditioned quantile mapping correct NWP wind speed at a Chinese
+  valley wind farm, restoring extreme peaks that MSE models collapse.
+abstract: 'Accurate wind speed forecasting in complex terrain is crucial for wind power integration and
+  grid stability. However, coarse-grid Numerical Weather Prediction (NWP) models often exhibit severe
+  systematic biases and phase errors due to unresolved sub-grid topographic forcing. While Machine Learning
+  (ML) post-processing models have successfully minimized the overall Root Mean Square Error (RMSE), they
+  exhibit a systematic tendency known as “variance collapse.” Driven by Mean Squared Error (MSE) optimization,
+  pure ML models systematically truncate extreme high-wind peaks, creating a “metric illusion” that masks
+  their inability to predict critical wind events. To overcome this bottleneck, this study proposes a
+  novel Physics-Informed Cascade Correction Framework, validated using one-year high-resolution data from
+  a large-scale valley wind farm in Southwest China. The framework elegantly decouples phase alignment
+  from variance reconstruction. In Stage 1, a LightGBM model is employed to correct pointwise phase errors.
+  In Stage 2, a Physically-Conditioned Regional Quantile Mapping (PC-RQM) mechanism is introduced. Unlike
+  traditional hybrid methods relying on rigid temporal tags, PC-RQM conditions the mapping on physical
+  and thermodynamic predictors (in the fitted configuration, wind shear, the temperature–wind interaction
+  and the pressure gradient) rather than on temporal tags, activating heavy-tailed distributions only
+  under physically supportive conditions. Results demonstrate that MSE-trained corrections systematically
+  contract the predictive distribution: four independent methods (LightGBM, Random Forest, gradient boosting
+  and linear bias correction) all yield variance ratios between 0.21 and 0.41 and underestimate the 99th
+  percentile by 2.5–3.5 m/s. Applying quantile mapping after phase alignment restores the variance ratio
+  to 1.04 and reduces the Wasserstein distance to the observed distribution from 0.82 to 0.06 m/s, at
+  a significant but quantified cost in pointwise accuracy (+0.36 m/s RMSE). Within the two-stage family,
+  however, physical conditioning confers no statistically resolvable advantage over global quantile mapping,
+  and no configuration detects the single observed event above 15 m/s. We therefore present the framework
+  as an input to probabilistic power forecasting and distributional risk assessment, rather than as a
+  means of improving pointwise accuracy or extreme-wind detection.'
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-28'
+source: weekly

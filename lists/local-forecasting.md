@@ -5,10 +5,12 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/local-forecasting/)
 
-1176 papers (0 ⭐). Newest first.
+1178 papers (0 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-22 | [Artificial intelligence driven prediction of sub-daily temperature and wind using a 20-year multi-model comparison across 24 U.S. interior stations](https://doi.org/10.1186/s12302-026-01621-3)<br><sub>Mirza Md Tasnim Mukarram, Quazi Umme Rukiya, Marc A. Linderman et al. · Environmental Sciences Europe</sub> |  |  |
+| 2026-12-19 | [Stacked FFNN–LSTM network for rainfall prediction using bias-corrected satellite-gauge fusion data](https://doi.org/10.1016/j.pce.2026.105072)<br><sub>Oyarekhua Precious Atemoagbo, Anshuka Anshuka · Physics and Chemistry of the Earth, Parts A/B/C</sub> |  |  |
 | 2026-12-17 | [Machine Learning-Based Modelling of Rainfall Prediction: A Comparative Analysis of Classification Algorithms](https://sjcs.isp.edu.pk/index.php/SJCS/article/view/32)<br><sub>Muhammad Osama, Syed Muhammad Zeeshan, Muhammad Salman et al. · Southern Journal of Computer Science</sub> |  |  |
 | 2026-12-16 | [HPC-Accelerated Machine Learning Framework for Weather Forecasting and Real-Time Monitoring](https://doi.org/10.51584/ijrias.2026.11110160)<br><sub>Parthib Mandal, Archita Hore · International Journal of Research and Innovation in Applied Science</sub> |  |  |
 | 2026-12-16 | [Self-Supervised Long-Short-Term-Memory-Based Nowcasting of Surface Weather for Aviation Services](https://doi.org/10.2514/1.i011612)<br><sub>Anand Shankar, Ashish Kumar · Journal of Aerospace Information Systems</sub> |  |  |
@@ -1188,6 +1190,7 @@ ML forecasts for a point, station, city or small area, mostly from observed time
 
 ## Also relevant
 
+- [Deteclima: A Stateless Hexagonal Web Platform Integrating Meteorological APIs, Generative AI, and Lightweight Machine Learning for Climate Literacy in Basic Education](https://doi.org/10.26439/interfases2026.n024.9204) (2026)
 - [Real-Time Weather Prediction Using an Edge-Enabled Hybrid CNN–LSTM Model with Multisensor Data Fusion](https://doi.org/10.14445/23497157/ijres-v13i6p101) (2026)
 - [Explainable machine and deep learning for minimal-input reference evapotranspiration prediction and projection under climate change scenarios](https://doi.org/10.1007/s00704-026-06806-7) (2026)
 - [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952) (2026)

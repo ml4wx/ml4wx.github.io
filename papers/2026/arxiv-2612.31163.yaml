@@ -1,0 +1,62 @@
+id: arxiv-2612.31163
+title: 'ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections
+  over Switzerland'
+authors:
+- Shivanshi Asthana
+- Erwan Koch
+- Sven Kotlarski
+- Tom Beucler
+date: '2026-12-18'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.31163'
+  openalex: W7253897439
+links:
+  paper: https://arxiv.org/abs/2612.31163
+  pdf: https://arxiv.org/pdf/2612.31163
+orgs:
+- meteoswiss
+- eth-zurich
+topic: downscaling
+topics:
+- post-processing
+type: model
+method:
+- diffusion
+- cnn
+timescale:
+- climate
+spatial:
+- regional
+- local
+data:
+- cmip
+- other
+status: research
+summary: Finds that bias correction of RCM inputs, not paired benchmarks, decides whether ML super-resolution
+  works for Swiss climate projections; univariate bias correction is most robust.
+abstract: 'Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale
+  dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could
+  bridge this gap, but SR is mostly evaluated in idealised ''paired'' settings, with coarse inputs derived
+  from fine-scale observations. However, climate projections often require applying SR to bias-corrected
+  (BC) runs with no daily correspondence to observations (''unpaired'' setup). It is unclear what BC,
+  SR and their interaction each contribute, and how the result compares with gridwise BC methods. Our
+  ALP-FINEv1.0 framework separates the two: BC of RCM projections at their native ~12 km resolution, followed
+  by SR trained on 1 km MeteoSwiss Spatial Analysis. For daily temperature and precipitation over Switzerland,
+  we demonstrate our approach using three BC methods in combination with a deterministic U-Net and two
+  generative SR models (residual diffusion and full-field conditional flow matching). We apply this BC+SR
+  approach to three CMIP6 EUROCORDEX RCM simulations (SSP3-7.0), and undertake evaluation in both setups
+  using a nine-year independent test set (2015--2023). While in the ''paired'' setting, SR models outperform
+  interpolation, the relative performance depends on the BC method in the ''unpaired'' setup, with univariate
+  BC providing the most robust inputs to SR models. ''Paired'' benchmarks are thus an incomplete test
+  of SR for climate projections, for which testing robustness to bias-corrected inputs, not only to warming,
+  should become the standard. On trend preservation, all BC-SR chains stay within ~ 0.1 deg. of warming
+  simulated by the RCM, whereas precipitation changes are largely affected by the BC method. Overall,
+  combining univariate BC with SR offers an affordable route to km-scale projections where well-tuned
+  km-scale dynamical ensembles remain unavailable.'
+significance: 5
+score: 55
+highlight: false
+added: '2026-12-28'
+source: weekly

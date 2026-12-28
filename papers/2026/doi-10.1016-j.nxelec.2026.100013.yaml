@@ -1,0 +1,61 @@
+id: doi-10.1016-j.nxelec.2026.100013
+title: Benchmarking deep learning, transformer and foundation models for hour-ahead to day-ahead solar
+  irradiance forecasting at three Indian sites
+authors:
+- Varaprasad Janamala
+date: '2026-12-22'
+year: 2026
+venue: Next ElectroEngineering
+venue_type: journal
+ids:
+  doi: 10.1016/j.nxelec.2026.100013
+  openalex: W7253884957
+links:
+  paper: https://doi.org/10.1016/j.nxelec.2026.100013
+topic: applications-impacts
+topics:
+- benchmarks-data-eval
+type: evaluation
+method:
+- transformer
+- rnn
+- classical-ml
+timescale:
+- short
+spatial:
+- local
+data:
+- satellite
+- era5
+status: research
+summary: Benchmarks classical, deep and foundation models for 1-24 h solar irradiance at three Indian
+  sites; a stacked ensemble gains about 20% over smart persistence.
+abstract: 'Reliable solar irradiance forecasts are needed to integrate India''s rapidly growing photovoltaic
+  capacity, yet published benchmarks rarely compare classical, deep learning, transformer and pretrained
+  foundation models under one chronologically consistent protocol at sites with contrasting climates.
+  This study benchmarks hourly global horizontal irradiance (GHI) forecasts 1-24 h ahead for the NASA
+  POWER grid cells containing Chennai (tropical coastal), Bengaluru (tropical plateau) and Delhi (semi-arid,
+  winter fog and haze), using eleven years (2015-2025) of satellite-derived and reanalysis data. Models
+  predict the clear-sky index and are trained on 2015-2022, tuned on 2023-2024 and tested once on 2025.
+  The benchmark covers persistence, climatology and CLIPER references; Ridge regression, random forest,
+  histogram gradient boosting and a multilayer perceptron; a non-negative stacked ensemble; six deep sequence
+  networks; compact re-implementations of five recent forecasting architectures (N-HiTS, TiDE, PatchTST,
+  iTransformer and the Temporal Fusion Transformer, TFT); and the zero-shot, univariate Chronos-Bolt foundation
+  models. Averaged over horizons, the stacked ensemble improved on smart persistence by 21.1%, 24.4% and
+  20.1% (95% block-bootstrap intervals about ±4 points) and on CLIPER by 6-7%. After Holm correction,
+  it was not significantly more accurate than gradient boosting or random forest, and the leading networks
+  (TFT, GRU and the Transformer encoder) did not differ significantly from it at 6 and 24 h; every network
+  was significantly less accurate at 1 h. Skill depended as much on the issue hour as on the horizon:
+  the largest gains over persistence came from night-time origins, when persistence relies on stale daylight
+  observations. Zero-shot Chronos-Bolt improved on smart persistence by 11-19% but not on CLIPER. Conformal
+  intervals calibrated on a year not used for model fitting gave close to nominal marginal coverage, but
+  coverage varied from 66% to 88% across seasons for nominal 80% intervals; conformalised quantile regression
+  was the most uniform and had the lowest interval score. For a next-day product issued at 09:30 IST,
+  gradient boosting was no more accurate than CLIPER (skill -1.8% to +0.9%), which indicates that weather-forecast
+  inputs are needed for further day-ahead improvement.'
+significance: 2
+cited_by: 0
+score: 8
+highlight: false
+added: '2026-12-28'
+source: weekly

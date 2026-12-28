@@ -5,10 +5,11 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/global-medium-range/)
 
-320 papers (24 ⭐). Newest first.
+321 papers (24 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-21 | [PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting](https://arxiv.org/abs/2612.37399)<br><sub>Keonvin Park, Yeonseok Lee</sub> |  |  |
 | 2026-12-16 | ⭐ [Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)](https://arxiv.org/abs/2612.26768)<br><sub>Evangeline Corcoran, Simon Boardman, Matthew Burnand et al.</sub> | Met Office, The Alan Turing Institute |  |
 | 2026-12-11 | [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825)<br><sub>Liu Zai, Iraklis Klampanos</sub> |  |  |
 | 2026-12-10 | ⭐ [Comparison of AIFS with Operational NWP Models over CONUS and Europe](https://doi.org/10.1175/aies-d-26-0065.1)<br><sub>Jared A. Lee, Stefano Alessandrini, Thomas Brummet et al. · Artificial Intelligence for the Earth Systems</sub> | NSF NCAR / UCAR |  |
@@ -59,7 +60,7 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 | 2026-06-24 | [Otter Weather: Skillful and Computationally Efficient Medium-Range Weather Forecasting](https://arxiv.org/abs/2606.26421)<br><sub>Cristiana Diaconu, Jonas Scholz, Aliaksandra Shysheya et al.</sub> | University of Cambridge (Aardvark) |  |
 | 2026-06-22 | [Graph-Based Learning for Multi-Horizon Martian Atmospheric Forecasting](https://doi.org/10.1186/s40537-026-01582-7)<br><sub>Gary Myler, James Andrew Holmes, M I and Ansari Patel et al. · Journal Of Big Data</sub> |  |  |
 | 2026-06-17 | [Weather Forecasting using Hybrid Machine Learning Framework](https://doi.org/10.55041/ijcope.v2i6.235)<br><sub>Pradip Paithane Pradip Paithane, Deepika Dombe Deepika Dombe, Maithili Huske Maithili Huske et al. · International Journal of Creative and Open Research in Engineering and Management</sub> |  |  |
-| 2026-06-17 | [Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealised Isca Simulations](https://arxiv.org/abs/2606.18857)<br><sub>Oskar Bohn Lassen, Simon Driscoll, Stephen I. Thomson et al.</sub> | University of Cambridge (Aardvark) |  |
+| 2026-06-17 | [Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealised Isca Simulations](https://doi.org/10.1029/2026gl125017)<br><sub>Oskar Bohn Lassen, Simon Driscoll, Stephen I. Thomson et al. · Geophysical Research Letters</sub> | University of Cambridge (Aardvark) |  |
 | 2026-06-14 | [Aircast-Mars: A Mars Foundation Model for Global Weather Forecasting with HEALPix-Aware Convolutions](https://arxiv.org/abs/2607.19370)<br><sub>Manmeet Singh, Saptarishi Dhanuka, Naveen Sudharsan et al.</sub> | California Institute of Technology (Caltech), NASA |  |
 | 2026-06-10 | [Machine Learning and Data Analytics for Weather Prediction Systems: A Review](https://doi.org/10.5281/zenodo.20687586)<br><sub>Mr. Sukhdeep Singh, Er. Sukhwinder Kaur, Dr. Rajinder Kumar · Zenodo (CERN European Organization for Nuclear Research)</sub> |  |  |
 | 2026-06-10 | [Next-Generation Weather Prediction](https://doi.org/10.17148/ijarcce.2026.15629)<br><sub>Ayush Chandel, Manjeet Kaur · IJARCCE</sub> |  |  |
@@ -332,6 +333,10 @@ Data-driven global weather models for 1 to 15 days, usually trained on reanalysi
 
 ## Also relevant
 
+- [How well do machine learning weather forecast models simulate key characteristics of strong extratropical cyclones?](https://doi.org/10.5194/egusphere-2026-8059) (2026)
+- [Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather](https://arxiv.org/abs/2612.38912) (2026)
+- [DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution](https://arxiv.org/abs/2612.36570) (2026)
+- [Evaluating Machine Learning Weather Prediction Models for Extreme Precipitation Across the Global Mid‐to‐Low Latitudes](https://doi.org/10.1029/2026jh001538) (2026)
 - [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822) (2026)
 - [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734) (2026)
 - [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (2026)

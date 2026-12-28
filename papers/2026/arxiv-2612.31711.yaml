@@ -1,0 +1,49 @@
+id: arxiv-2612.31711
+title: 'JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics
+  of a Differentiable General Circulation Model'
+authors:
+- Yilun Han
+- LaKeta Kemp
+- Guang J. Zhang
+- Duncan Watson-Parris
+date: '2026-12-18'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.31711'
+  openalex: W7253928357
+links:
+  paper: https://arxiv.org/abs/2612.31711
+  pdf: https://arxiv.org/pdf/2612.31711
+topic: hybrid-parameterization
+topics:
+- climate-emulation
+type: model
+method:
+- cnn
+- differentiable
+timescale:
+- s2s
+spatial:
+- global
+data:
+- era5
+status: research
+summary: Fine-tunes a neural convection emulator online through a differentiable GCM, improving precipitation
+  in 60-day hindcasts and stable five-year runs using gradient clipping and longer windows.
+abstract: Neural network parameterizations of moist physics are usually trained offline, and their errors
+  appear only after coupling. Online training through a differentiable model could reduce such biases,
+  but unstable gradients have hindered it. We couple ResCu, a convection emulator trained on superparameterized
+  simulations, to the differentiable JAX Circulation Model with ECHAM physics and fine-tune it online
+  against ERA5 with the adjoint through its dynamics and physics. To our knowledge, this is the first
+  such fine-tuning of an offline-trained convection emulator. Lengthening the window from 1 to 4 days,
+  clipping gradients and small learning rates mitigated the gradient explosion and made the training work
+  here. With prescribed ERA5 surface fluxes, online training improves precipitation in 60-day hindcasts
+  and stable five-year integrations. These fluxes preclude a like-for-like comparison with coupled forecast
+  systems. Temperature and moisture biases remain in the free troposphere, although longer windows reduce
+  them.
+significance: 4
+score: 16
+highlight: false
+added: '2026-12-28'
+source: weekly

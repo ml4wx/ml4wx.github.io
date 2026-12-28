@@ -871,6 +871,7 @@ Forecasts from minutes to about 6 hours, mostly precipitation and convection, le
 
 ## Also relevant
 
+- [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333) (2026)
 - [Probabilistic heatmap regression with deep learning for tropical cyclone genesis-location forecasting up to two days ahead](https://doi.org/10.21203/rs.3.rs-11825655/v1) (2026)
 - [UniCast: a universal model for multi-lead-time and modality-specific predictions](https://doi.org/10.1038/s41612-026-01591-6) (2026)
 - [CorrectCast: Selective Multimodal Context for Scale-Aware Residual Correction in Precipitation Nowcasting](https://arxiv.org/abs/2611.22178) (2026)

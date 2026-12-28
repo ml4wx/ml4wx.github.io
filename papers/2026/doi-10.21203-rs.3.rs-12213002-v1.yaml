@@ -1,0 +1,51 @@
+id: doi-10.21203-rs.3.rs-12213002-v1
+title: Can historical skill be trusted? Method uncertainty in machine- learning bias correction of CMIP6
+  projections over mountainous terrain
+authors:
+- THABANG Justice FUTHO
+date: '2026-12-23'
+year: 2026
+venue: Research Square
+venue_type: preprint
+ids:
+  doi: 10.21203/rs.3.rs-12213002/v1
+  openalex: W7254196660
+links:
+  paper: https://doi.org/10.21203/rs.3.rs-12213002/v1
+  pdf: https://www.researchsquare.com/article/rs-12213002/v1.pdf?c=1798026594000
+topic: post-processing
+topics:
+- climate-analysis-attribution
+type: evaluation
+method:
+- classical-ml
+- gan-vae
+timescale:
+- climate
+spatial:
+- regional
+data:
+- cmip
+- stations
+status: research
+summary: Tests ML bias correction of CMIP6 rainfall over Lesotho, finding a direct forest and a normalizing
+  flow distort projected change, and that historical skill poorly predicts future reliability.
+abstract: Machine-learning (ML) bias correction of climate model output is usually judged by how well
+  it reproduces past observations, yet risk estimates depend on what it does to projected change. We tested
+  whether the first predicts the second. A quantile regression forest, a CycleGAN and a conditional normalizing
+  flow were each applied directly and inside a trend-preserving wrapper, and compared with quantile delta
+  mapping and the multivariate MBCn method. Five Coupled Model Intercomparison Project Phase 6 (CMIP6)
+  models were corrected over Lesotho, a mountainous country in southern Africa. Historical skill was measured
+  by cross-validation and future fidelity by treating each model in turn as truth. No ML method beat MBCn
+  in the past. In the future, the direct forest could not extrapolate and cut the projected rise in annual
+  maximum daily rainfall from 20% to 5%, while the direct flow turned warming into spurious rainfall (mean
+  increase 125%). The wrapper removed both failures but could not repair the biased CycleGAN. The model-as-truth
+  test understated the failure of the flow. Among trend-preserving methods, the choice of method still
+  explained 25% of the variance in projected change of annual maximum daily rainfall. Historical skill
+  is therefore a weak guide to projection reliability, and correction method should be sampled as a source
+  of uncertainty in rainfall risk.
+significance: 4
+score: 16
+highlight: false
+added: '2026-12-28'
+source: weekly

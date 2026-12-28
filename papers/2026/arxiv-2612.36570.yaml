@@ -1,0 +1,52 @@
+id: arxiv-2612.36570
+title: 'DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution'
+authors:
+- Siyuan Zhang
+- Kenghong Lin
+- Baoquan Zhang
+- Shaocong Wu
+- Yaqi Liu
+- Yunming Ye
+- Zhe Wu
+date: '2026-12-22'
+year: 2026
+venue_type: preprint
+ids:
+  arxiv: '2612.36570'
+links:
+  paper: https://arxiv.org/abs/2612.36570
+  pdf: https://arxiv.org/pdf/2612.36570
+topic: downscaling
+topics:
+- global-medium-range
+type: model
+method:
+- neural-operator
+spatial:
+- global
+data:
+- era5
+status: research
+summary: Direction-aware global-local spectral model reconstructs intermediate ERA5 atmospheric states,
+  reducing latitude-weighted RMSE by 10.5% versus ModAFNO.
+abstract: Atmospheric temporal super-resolution aims to recover intermediate states from low-temporal-resolution
+  endpoint atmospheric fields, enabling finer-grained characterization of weather evolution. We observe
+  that intermediate atmospheric states follow the global evolution of the atmospheric field while their
+  local structures vary across regions in the direction of structural change and morphology. Intermediate-state
+  reconstruction can therefore benefit from joint global-local modeling and local interactions conditioned
+  jointly on center-neighbor state relationships and relative directions. However, the local interaction
+  mechanisms of existing atmospheric temporal super-resolution methods typically do not explicitly integrate
+  local state information and relative directions when modeling center-neighbor interactions, which may
+  limit their ability to capture directional variations in local evolution. Accordingly, we propose DAGL,
+  a direction-aware global-local modeling method for atmospheric temporal super-resolution. DAGL models
+  overall evolution through global spectral mixing, adaptively aggregates neighborhood information from
+  different directions through state-conditioned direction-aware local interactions, and reuses the learned
+  directional weights to guide global-local correction, thereby reconstructing intermediate atmospheric
+  fields. In 6-hour endpoint-constrained reconstruction experiments on ERA5, DAGL achieves the best performance
+  among all compared methods, reducing the normalized variable-averaged latitude-weighted RMSE by 10.5%
+  compared with ModAFNO.
+significance: 3
+score: 12
+highlight: false
+added: '2026-12-28'
+source: weekly

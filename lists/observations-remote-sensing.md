@@ -5,10 +5,13 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 [← All topics](../README.md) · [Search this topic on the site](https://ml4wx.github.io/topics/observations-remote-sensing/)
 
-1162 papers (2 ⭐). Newest first.
+1165 papers (2 ⭐). Newest first.
 
 | Date | Paper | From | Code |
 |---|---|---|:-:|
+| 2026-12-24 | [Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS](https://arxiv.org/abs/2612.40160)<br><sub>Levi Harris, Danish Mansoor, Auroop Ganguly</sub> | NOAA (incl. GFDL, PSL, GSL, NCEP/EMC) |  |
+| 2026-12-23 | [CNN‐Transformer Retrieval of 3D Latent Heating in Tropical Cyclones From Ground‐Based Polarimetric Radar](https://doi.org/10.1029/2026jh001423)<br><sub>Wenqi Li, Shipeng Zhang, Haotian Tan et al. · Journal of Geophysical Research: Machine Learning and Computation</sub> |  |  |
+| 2026-12-21 | [Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer](https://arxiv.org/abs/2612.34764)<br><sub>Viktor Walter, Andreas Wagner · 4th International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA 2027)</sub> | ECMWF, Deutscher Wetterdienst (DWD) |  |
 | 2026-12-19 | [A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change](https://doi.org/10.1016/j.rse.2026.115831)<br><sub>Laifu Zhang, Sensen Wu, Peng Fu et al. · Remote Sensing of Environment</sub> |  |  |
 | 2026-12-18 | [Regime-Aware Machine Learning for Camera-Based Fog Detection and Visibility Estimation](https://doi.org/10.22541/essoar.15014432/v1)<br><sub>Marwa Majdi, David James Delene, Mounir Chrit · ESS Open Archive</sub> |  |  |
 | 2026-12-16 | [Enhancing Temporal Consistency of FY-3D/MERSI-II Monthly Land Surface Temperature Through a MODIS-Anchored Dual-Pathway Framework](https://doi.org/10.3390/rs18244364)<br><sub>Shufeng An, Fuzhong Weng, Xiuzhen Han et al. · Remote Sensing</sub> | Nanjing University of Information Science & Technology (NUIST), China Meteorological Administration (CMA) |  |
@@ -1174,6 +1177,7 @@ ML on satellite, radar and in-situ observations for weather and climate: retriev
 
 ## Also relevant
 
+- [Stacked FFNN–LSTM network for rainfall prediction using bias-corrected satellite-gauge fusion data](https://doi.org/10.1016/j.pce.2026.105072) (2026)
 - [GNSS-PWV Rainfall Prediction via a Pre-Trained Transformer: Multi-Station Application and Verification](https://doi.org/10.3390/w18243151) (2026)
 - [Tropical Cyclone Intensity Estimation Using Convolutional Neural Networks With WRF-Simulated and Doppler Weather Radar Datasets](https://doi.org/10.1007/s12524-026-02636-2) (2026)
 - [Terrain-guided attention for wind speed downscaling simultaneously improves grid-scale and station-scale accuracy over complex terrain](https://doi.org/10.1038/s41612-026-01604-4) (2026)
